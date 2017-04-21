@@ -4,8 +4,8 @@
 * An XML editor (preferably one that can validate against Relax NG schemas)
 * Optional
   * The _make_ utility
-  * The _xsltproc_ XSL Engine
-  * The _hunspell_ spellchecker
+  * An XSL Engine
+  * The [_hunspell_](https://github.com/hunspell/hunspell) spellchecker
 
 ## Starting a New Project From Scratch
 ### Cloning the Skeleton
@@ -33,6 +33,11 @@ have operatingsystem.xml and application.xml input files respectively. If **_som
 ````
 git mv input/pp-template.xml input/something.xml
 ````
+### Getting the Project To Build.
+At this point if you followed the instructions correctly from the previous section, the skeleton should build on a properly configured system, which you may or may not have.
+If you're on a Unix-like system, getting your system to a state that properly builds should be trivial.
+If you're on a MS Windows system, this might take some work.  
+
 
 ### Tweaking Make values
 
