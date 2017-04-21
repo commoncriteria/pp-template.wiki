@@ -6,9 +6,9 @@
   * The _make_ utility
   * The _xsltproc_ XSL Engine.
 ## Starting a New Project From Scratch
-1. To make a new protection profile create a new repo on the git server (i.e. github.com), probably through the web interface. 
+1. To make a new protection profile create a new repo on the git server (i.e. github.com), probably through the web interface. Note the value of its git URL which is displayed when you click the _Clone or Download_ button on the upper left. We refer to this value as **_$NEW_REPO_GIT_URL_**.
 
-2. Copy the URL to the projects git file to the clipboard. Run the following script, pasting the value copied into where you see $NEW_REPO_GIT_URL.
+2. Run the following script (with the appropriate value for $NEW_REPO_GIT_URL).
 
 ````
 git clone --bare https://github.com/commoncriteria/pp-template.git
@@ -35,7 +35,7 @@ If something was the project name it would be,
 git mv input/pp-template.xml input/something.xml
 ````
 
-5. And start Editing.
+5. And start editing.
 
 
 ## References
