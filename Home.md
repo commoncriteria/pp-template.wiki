@@ -35,7 +35,7 @@ If something was the project name it would be,
 git mv input/pp-template.xml input/something.xml
 ````
 
-5. Remove this content from the readme, up to the line below and customize. 
+5. And start Editing.
 
 
 ## References
