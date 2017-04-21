@@ -35,6 +35,11 @@ If **_something_** was the project name it would be,
 git mv input/pp-template.xml input/something.xml
 ````
 
+5. Building for the first time. At the projects home directory run _make_
+````
+make
+````
+
 5. And start editing. The template project contains some boilerplate text. Besides adding the content, several values that are project specific are called out with the _QQQQ_ character sequence.
 
 
