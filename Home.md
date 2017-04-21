@@ -29,13 +29,13 @@ rm -rf pp-template.git
 of the project with xml added to it; for example, operatingsystem and application
 have operatingsystem.xml and application.xml input files respectively.
 
-If something was the project name it would be,
+If **_something_** was the project name it would be,
 
 ````
 git mv input/pp-template.xml input/something.xml
 ````
 
-5. And start editing. The template project contains some boilerplate text. Besides adding the content
+5. And start editing. The template project contains some boilerplate text. Besides adding the content, several values that are project specific are called out with the _QQQQ_ character sequence.
 
 
 ## References
