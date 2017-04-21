@@ -41,7 +41,7 @@ git mv input/pp-template.xml input/something.xml
 6. And start editing. The template project contains some boilerplate text. Besides adding the content, several values that are project specific are called out with the _QQQQ_ character sequence.
 
 ### Common Make Targets
-* <default> : Builds all HTML documents
+* _empty_ : Builds all HTML documents
 * clean : Deletes all HTML documents
 * spellcheck : Runs _hunspell_ spellchecker
 * git-safe-push : Pulls changes from the master copy (github). Builds document and if successful pushes your changes to master.
