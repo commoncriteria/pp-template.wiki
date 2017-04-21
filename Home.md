@@ -6,7 +6,9 @@
   * The _make_ utility
   * The _xsltproc_ XSL Engine.
 ## Starting a New Project From Scratch
+### Cloning the Skeleton
 1. To make a new protection profile create a new repo on the git server (i.e. github.com), probably through the web interface. Note the value of its git URL which is displayed when you click the _Clone or Download_ button on the upper left. We refer to this value as **_$NEW_REPO_GIT_URL_**.
+
 2. Run the following script (with the appropriate value for $NEW_REPO_GIT_URL).
 ````
 git clone --bare https://github.com/commoncriteria/pp-template.git
@@ -20,18 +22,24 @@ cd ..
 rm -rf pp-template.git
 # Remove our temporary local repository
 ````
+
 3. Do a full clone of your new project
+
 4. Rename the input file, currently named, input/pp-template.xml to the name
 of the project with xml added to it; for example, operatingsystem and application
 have operatingsystem.xml and application.xml input files respectively. If **_something_** was the project name it would be,
 ````
 git mv input/pp-template.xml input/something.xml
 ````
+
+### Tweaking Make values
+
 5. Building for the first time. At the projects home directory run _make_
 ````
 make
 ````
-5. And start editing. The template project contains some boilerplate text. Besides adding the content, several values that are project specific are called out with the _QQQQ_ character sequence.
+
+6. And start editing. The template project contains some boilerplate text. Besides adding the content, several values that are project specific are called out with the _QQQQ_ character sequence.
 
 
 ## References
