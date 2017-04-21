@@ -35,9 +35,10 @@ If something was the project name it would be,
 git mv input/pp-template.xml input/something.xml
 ````
 
-5. And start editing.
+5. And start editing. The template project contains some boilerplate text. Besides adding the content
 
 
 ## References
-* [RelaxNG Homepage](http://relaxng.org/)
-* [Protection Profile XML Structure Description](http://common-criteria.rhcloud.com/operatingsystem/transforms/schemas/CCProtectionProfile.html)
+* [RelaxNG Homepage](http://relaxng.org/) - It's a little dated, but lists lots of good Relax NG resources.
+* [Protection Profile XML Structure Description](http://common-criteria.rhcloud.com/operatingsystem/transforms/schemas/CCProtectionProfile.html) - This is a _Javadoc_ style documentation for all the CommonCriteria XML elements that we defined. 
+* [Protection Profile Automatic Builds](http://common-criteria.rhcloud.com) - This server continuously builds known github projects. To get yours on the list please notify our team.
