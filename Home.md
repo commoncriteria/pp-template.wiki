@@ -46,6 +46,11 @@ git mv input/pp-template.xml input/something.xml
 * spellcheck : Runs _hunspell_ spellchecker
 * git-safe-push : Pulls changes from the master copy (github). Builds document and if successful pushes your changes to master.
 
+## Examples
+If you get into trouble, it might be helpful to view other examples such as:
+* [Mobile Device](https://github.com/commoncriteria/mobile-device/blob/master/input/mobile-device.xml)
+* [Application Software](https://github.com/commoncriteria/application/blob/master/input/application.xml)
+
 ## References
 * [RelaxNG Homepage](http://relaxng.org/) - It's a little dated, but lists lots of good Relax NG resources.
 * [Protection Profile XML Structure Description](http://common-criteria.rhcloud.com/operatingsystem/transforms/schemas/CCProtectionProfile.html) - This is a _Javadoc_ style documentation for all the CommonCriteria XML elements that we defined. 
