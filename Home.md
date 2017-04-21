@@ -4,7 +4,9 @@
 * An XML editor (preferably one that can validate against Relax NG schemas)
 * Optional
   * The _make_ utility
-  * The _xsltproc_ XSL Engine.
+  * The _xsltproc_ XSL Engine
+  * The _hunspell_ spellchecker
+
 ## Starting a New Project From Scratch
 ### Cloning the Skeleton
 1. To make a new protection profile create a new repo on the git server (i.e. github.com), probably through the web interface. Note the value of its git URL which is displayed when you click the _Clone or Download_ button on the upper left. We refer to this value as **_$NEW_REPO_GIT_URL_**.
@@ -38,6 +40,11 @@ git mv input/pp-template.xml input/something.xml
 
 6. And start editing. The template project contains some boilerplate text. Besides adding the content, several values that are project specific are called out with the _QQQQ_ character sequence.
 
+### Common Make Targets
+* <default> : Builds all HTML documents
+* clean : Deletes all HTML documents
+* spellcheck : Runs _hunspell_ spellchecker
+* git-safe-push : Pulls changes from the master copy (github). Builds document and if successful pushes your changes to master.
 
 ## References
 * [RelaxNG Homepage](http://relaxng.org/) - It's a little dated, but lists lots of good Relax NG resources.
