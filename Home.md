@@ -5,3 +5,6 @@
 * Optional
   * The _make_ utility
   * The _xsltproc_ XSL Engine.
+## References
+* [RelaxNG Homepage](http://relaxng.org/)
+* [Protection Profile XML Structure Description](http://common-criteria.rhcloud.com/operatingsystem/transforms/schemas/CCProtectionProfile.html)
