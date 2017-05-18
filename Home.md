@@ -38,7 +38,7 @@ For example, for the File Encryption PP, you'd run the following command:
     git clone --recursive https://github.com/commoncriteria/fileencryption.git
 
 This will create the project in your current working directory.
-To build it, change your current working directory to the projects root directory and
+To build it, change your current working directory to the project's root directory and
 run _make_. This should create the final, human-readable HTML documents in the _output_ directory.
 This should viewed with a JavaScript-enabled browser.
 
