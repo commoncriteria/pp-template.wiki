@@ -21,18 +21,34 @@ Installation instructions are described [here](https://msdn.microsoft.com/en-us/
 Once this is successfully installed you need to follow the instructions listed above in the UNIX-derivative distribution section.
 
 
-## Editing
+## Adding to an Existing Project
+### Cloning 
 To edit an existing product, you must first clone the project locally.
 Click the green clone button on the desired project's page, as illustrated in the picture below.
 ![Clone Button Picture](wiki/Clone.png)
+This should open a small window with the _git_ URL (also illustrated in the picture).
+Use this to clone your project.
+If using the command line git client, type
+
+    git clone --recursive $GIT_URL
+
+where _$GIT_URL_ is the value noted above, and not the literal string.
+For example, for the File Encryption PP, you'd run the following command:
+
+    git clone --recursive https://github.com/commoncriteria/fileencryption.git
+
+After cloning the project, you should be able to build it (hopefully).
+Typing 
+    make
+should build the HTML documents.
+The HTML documents and should now be in the _output_ directory and should be viewed with a JavaScript-enabled browser.
+
+### Editing
 
 
 
 #### Tweaking Make values
 
-### Editing
-
-6. And start editing. The template project contains some boilerplate text. Besides adding the content, several values that are project specific are called out with the _QQQQ_ character sequence.
 
 ### Common Make Targets
 * _empty_ : Builds all HTML documents
@@ -66,6 +82,8 @@ have operatingsystem.xml and application.xml input files respectively. If **_som
 ````
 git mv input/pp-template.xml input/something.xml
 ````
+
+5. And start editing. The template project contains some boilerplate text. Besides adding the content, several values that are project specific are called out with the _QQQQ_ character sequence.
 
 
 ## Examples
