@@ -103,13 +103,8 @@ When this happens the conflict sections will generally be noted thusly:
     >>>>>>>>>>>>>>
 
 To resolve the conflict(s), delete everything except the text that is appropriate (and sometimes there are many sections that must be resolved). 
-Once all conflicts are resolved, commit the changes, and attempt to build the project. 
-If this is successful, you can now push the changes by running:
-
-    git push origin
-
-Occasionally, someone may have updated since you last pull and you'll have to repeat the merge process again.
-It is important to remember to **ALWAYS ENSURE YOUR PROJECT BUILDS BEFORE PUSHING CHANGES**.
+Once all conflicts are resolved, commit the changes, and attempt to build the project.
+If these are successful attempt to push your changes, and repeat the subsequent steps.
 Running
 
     make git-safe-push
