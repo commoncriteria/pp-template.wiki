@@ -79,8 +79,13 @@ should bring up an editor where a short description the intent of your edits sho
 After you write this and close the editor, git will save the changes in the files noted above with your _git add_ and _git rm_ commands to your local directory. 
 Running it with an _-a_ flag will cause all files tracked by git (i.e. Not new files) that were changed to be committed. 
 
-After doing a couple of commits, the changes should be pushed back to the original; however it is important to do a couple of things before this.
-The first is to pull changes from the master repository and merge them with your content.
+After doing a couple of commits, the changes should be pushed back to the original; however it is important to **ALWAYS ENSURE YOUR PROJECT BUILDS BEFORE PUSHING IT TO THE MASTER**. 
+Once you're confident it builds correctly, you can attempt to push your changes by running:
+
+    git push origin
+
+Sometimes git will complain that commits have been made since your last pull.
+In which case you'll have to pull changes from the master repository and merge them with your content.
 This is done by running
 
     git pull origin
