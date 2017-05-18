@@ -104,7 +104,7 @@ If this is successful, you can now push the changes by running:
     git push origin
 
 Occasionally, someone may have updated since you last pull and you'll have to repeat the merge process again.
-It is important to remember to always **SUCCESSFULLY BUILD YOUR PROJECT BEFORE PUSHING CHANGES**.
+It is important to remember to **ALWAYS ENSURE YOUR PROJECT BUILDS BEFORE PUSHING CHANGES**.
 Running
 
     make git-safe-push
