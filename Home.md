@@ -58,8 +58,11 @@ Under this root directory are several files and directories.
 
 ### Editing
 Contributing to your project will require a shallow, but working knowledge of git.
-The basic work flow is something like make a couple of small changes to your document, and then committing the changes. 
+The basic work flow is a cycle of making a couple of small changes to your document, building the document, committing the changes, pulling code from the master, and finally pushing your code.
 The following git commands can be run in any directory in the project with the exception of the _transform_ directory.
+
+The first step is actually making some changes in the document using your preferred editor.
+Once you're satisfied with your changes, you can stage your files for a commit.
 This is done by marking the edited files as those to be committed for the next commit by running 
 
 <code> git add <i>list-of-files-to-be-committed</i> </code>
@@ -70,7 +73,6 @@ Files that are to be removed from the git project can be removed by running
 <code>git rm <i>list-of-files-to-be-removed</i></code>. 
 
 **Careful**---this command will remove the projects from commit and also delete them from the local filesystem (though if you had previously committed them, those versions should be recoverable). 
-After a few, small edits, changes should be committed, and in general you can't commit too often. 
 Running 
 
     git commit
@@ -78,6 +80,7 @@ Running
 should bring up an editor where a short description the intent of your edits should be captured.
 After you write this and close the editor, git will save the changes in the files noted above with your _git add_ and _git rm_ commands to your local directory. 
 Running it with an _-a_ flag will cause all files tracked by git (i.e. Not new files) that were changed to be committed. 
+In general, you can't do too many commits.
 
 After doing a couple of commits, the changes should be pushed back to the original; however it is important to **ALWAYS ENSURE YOUR PROJECT BUILDS BEFORE PUSHING IT TO THE MASTER**. 
 Once you're confident it builds correctly, you can attempt to push your changes by running:
@@ -90,7 +93,7 @@ This is done by running
 
     git pull origin
 
-Sometimes this will result it a merge, which is really just another commit.
+Sometimes this will result it a merge, which is really just another commit, after which you can attempt to push again.
 Occasionally this merge will contain conflicts, when your edits and the edits that were committed to the master since you last pulled affect the same section. 
 When this happens the conflict sections will generally be noted thusly:
 
