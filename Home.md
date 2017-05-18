@@ -24,7 +24,7 @@ Once this is successfully installed you need to follow the instructions listed a
 ## Editing
 To edit an existing product, you must first clone the project locally.
 Click the green clone button on the desired project's page, as illustrated in the picture below.
-![Clone Button Picture](Clone.png)
+![Clone Button Picture](wiki/Clone.png)
 
 
 
