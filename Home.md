@@ -18,11 +18,13 @@ For example, on a yum-based distribution, you would simply enter the following c
 
 There are a couple of options for installing the necessary requirements on a Windows 10 platform, but the easiest is probably using the Linux subsystem.
 Installation instructions are described [here](https://msdn.microsoft.com/en-us/commandline/wsl/install_guide).
-Once this is successfully installed you need to follow the instructions listed above in the UNIX-derivative distribution.
+Once this is successfully installed you need to follow the instructions listed above in the UNIX-derivative distribution section.
 
 
 ## Editing
 To edit an existing product, you must first clone the project locally.
+Click the green clone button on the desired project's page, as illustrated in the picture below.
+![Clone Button Picture](Clone.png)
 
 
 
