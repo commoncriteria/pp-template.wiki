@@ -40,7 +40,7 @@ For example, for the File Encryption PP, you'd run the following command:
 This will create the project in your current working directory.
 To build it, change your current working directory to the project's root directory and
 run _make_. This should create the final, human-readable HTML documents in the _output_ directory.
-This should viewed with a JavaScript-enabled browser.
+These documents should be viewed with a JavaScript-enabled browser.
 
 ### Project Structure
 The PP projects in the _commoncriteria_ group all have the same basic structure.
