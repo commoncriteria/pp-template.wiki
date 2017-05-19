@@ -93,7 +93,7 @@ This is done by running
 
     git pull origin
 
-Sometimes this will result it a merge, which is really just another commit, after which you can attempt to push again.
+Sometimes this will result in a merge, which is really just another commit, after which you can attempt to push again.
 Occasionally this merge will contain conflicts, when your edits and the edits that were committed to the master since you last pulled affect the same section. 
 When this happens the conflict sections will generally be noted thusly:
 
