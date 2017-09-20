@@ -12,6 +12,7 @@
 
 Creating the right environment on a UNIX-derivative platform, such as macOS, Solaris, or Linux-based, is relatively straight-forward---you just need to install the packages that correspond to the requirements listed above.
 For example, on a yum-based distribution, you would simply enter the following command:
+
     sudo yum install git make emacs hunspell xsltproc
 
 ### Windows 10
