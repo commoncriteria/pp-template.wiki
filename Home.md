@@ -115,6 +115,16 @@ Running
 
 in the project's root directory will attempt the _pull_, _make_, _push_, sequence and should prevent you from inadvertently pushing broken code.
 
+### Spellchecking
+Spellchecking can be done by running
+
+    make spellcheck
+
+which runs _hunspell_ against the HTML outputs (if your project doesn't build, you can't run spellcheck).
+To cut down on false positives, put words that you recognize as being valid in your project's local dictionary, which is usually a file called *Dictionary.txt* in your project's root directory.
+Each valid word should be on it's own line. 
+Hunspell does not know how to pluralize words, so both the singular and plural version of valid words might have to be entered in the dictionary.
+
 
 ### Common Make Targets
 * _empty_ : Builds all HTML documents
