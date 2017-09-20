@@ -169,5 +169,5 @@ If you get into trouble, it might be helpful to view other examples such as:
 
 ## References
 * [RelaxNG Homepage](http://relaxng.org/) - It's a little dated, but lists lots of good Relax NG resources.
-* [Protection Profile XML Structure Description](http://common-criteria.rhcloud.com/operatingsystem/transforms/schemas/CCProtectionProfile.html) - This is a _Javadoc_ style documentation for all the CommonCriteria XML elements that we defined. 
+* [Protection Profile XML Structure Description](http://common-criteria.rhcloud.com/transforms/schemas/CCProtectionProfile.html) - This is a _Javadoc_ style documentation for all the CommonCriteria XML elements that we defined. 
 * [Protection Profile Automatic Builds](http://common-criteria.rhcloud.com) - This server continuously builds known github projects. To get yours on the list please notify our team.
