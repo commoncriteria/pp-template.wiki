@@ -16,6 +16,19 @@ to hide all assurance activities. For example,
 * https://commoncriteria.github.io/pp/operatingsystem/operatingsystem.html?expand=on
 * https://commoncriteria.github.io/pp/operatingsystem/operatingsystem.html?expand=off
 
+## Per-person Makefile Settings
+Q: Helper.make provides many hooks. Is there a way that I could make hooks specific to my system?
+
+A: Yes. In your project's Makefile add `-include _SomeMakefile_` before the `include $TRANS/Helper.make`
+It should look something like the following:
+```
+TRANS?=transforms
+-include LocalUser.make
+include $(TRANSFORMS)/Helper.make
+```
+In this case there should exist a file LocalUser where your system-specific settings should go.
+It should also be added to the .gitignore file so that your settings are pushed out to everyone.
+
 ## Different Transformer
 Q: I don't have `xsltproc` on my system. Can I use a different XSL transformer?
 
