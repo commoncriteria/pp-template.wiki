@@ -51,4 +51,4 @@ done
 java -cp /opt/xalan/xalan-j_2_7_2/xalan.jar:/opt/xalan/xalan-j_2_7_2/xercesImpl.jar org.apache.xalan.xslt.Process -param debug p $parametizer -xsl $1 -in $2 -out $OUT
 ```
 
-You'd then put this wrapper in your path and set the _XSL_EXE_ variable to point to the wrapper (either in an environment variable).
+You'd then put this wrapper in your path and set the _XSL_EXE_ variable to point to the wrapper (either in an environment variable or in the makefile).
