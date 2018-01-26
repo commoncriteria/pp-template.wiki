@@ -65,3 +65,8 @@ java -cp /opt/xalan/xalan-j_2_7_2/xalan.jar:/opt/xalan/xalan-j_2_7_2/xercesImpl.
 ```
 
 You'd then put this wrapper in your path and set the _XSL_EXE_ variable to point to the wrapper (either in an environment variable or in the makefile).
+
+## Section Ordering
+Q: How are sections, requirements, components, ordered?
+
+A: Besides special categorizations (like grouping optional components together in an appendix), items are generally ordered in the same order as the input XML document.
