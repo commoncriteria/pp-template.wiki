@@ -27,7 +27,7 @@ TRANS?=transforms
 include $(TRANSFORMS)/Helper.make
 ```
 In this case there should exist a file LocalUser where your system-specific settings should go.
-It should also be added to the .gitignore file so that your settings are pushed out to everyone.
+It should also be added to the .gitignore file so that your settings are not pushed out to everyone.
 
 ## Different Transformer
 Q: I don't have `xsltproc` on my system. Can I use a different XSL transformer?
