@@ -1,3 +1,8 @@
+## Style Guide
+Q: What style guide is used for Protection Profiles?
+
+A: [Wikipedia's style guide](https://en.wikipedia.org/wiki/Wikipedia:Manual_of_Style)
+
 ## HTML Entity References
 Q: How can an HTML non-breaking space (and other HTML Entity References) be entered in the input XML document? `&nbsp;` doesn't work.
 
