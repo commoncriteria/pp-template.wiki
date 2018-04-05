@@ -1,3 +1,33 @@
+## Spacing around selections and assignments
+Q: Why do I get spurious spacing around selections and assignments?
+
+A: Because you put them there! 
+Actually, it's not all your fault, basic XML formatting is to blame.
+The simple solution is to make sure there is no whitespace (unless you want one) after the
+```xml
+<selectable>
+```
+start tags and before the
+```xml
+</selectable>
+```
+end tags.
+For example, this 
+```xml
+ <selectable>This is the correct 
+ way to do this even if it looks ugly in
+ the input xml document</selectable>
+```
+is correct and this
+```xml
+ <selectable>
+    This looks better, but
+    will cause extra spaces
+    when transformed to html.
+  </selectable> 
+```
+is [probably] **wrong**.
+
 ## Style Guide
 Q: What style guide is used for Protection Profiles?
 
@@ -6,7 +36,11 @@ A: [Wikipedia's style guide](https://en.wikipedia.org/wiki/Wikipedia:Manual_of_S
 ## HTML Entity References
 Q: How can an HTML non-breaking space (and other HTML Entity References) be entered in the input XML document? `&nbsp;` doesn't work.
 
-A: You'll have to use the raw entity reference (hex or decimal). For non-breaking spaces, it's `#x90;`
+A: HTML references (e.g. `&nbsp;`, `&lt;`) are only valid in HTML. 
+You're editing XML.
+You'll have to use the raw entity reference (hex or decimal).
+For non-breaking spaces, it's `#x90;`.
+For less-than characters, it's `#x3c;`.
 
 ## Expand/Collapse All Assurance Activities Boxes
 Q: How can you expand/collapse all assurance activities in a PP
