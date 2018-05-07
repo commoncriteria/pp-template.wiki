@@ -105,6 +105,8 @@ java -cp /opt/xalan/xalan-j_2_7_2/xalan.jar:/opt/xalan/xalan-j_2_7_2/xercesImpl.
 
 You'd then put this wrapper in your path and set the _XSL_EXE_ variable to point to the wrapper (either in an environment variable or in the makefile).
 
+Obviously you'd still need a `make` utility AND, not so obvious, you still need some sort of Unix shell emulation as the paths are all formatted with Unix slashes('/').
+
 ## Section Ordering
 Q: How are sections, requirements, components, ordered?
 
