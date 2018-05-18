@@ -128,10 +128,12 @@ Hunspell does not know how to pluralize words, so both the singular and plural v
 
 
 ### Common Make Targets
-* _empty_ : Builds all HTML documents
+* _[empty]_ : Builds all HTML documents
 * clean : Deletes all HTML documents
 * spellcheck : Runs _hunspell_ spellchecker
 * git-safe-push : Pulls changes from the master copy (github). Builds document and if successful pushes your changes to master.
+* linkcheck : Attempts to find broken links in the HTML documents
+* worksheet : Attempts to build the HTML worksheet (requires python v.3)
 
 ### Starting a New Project From Scratch
 #### Cloning the Skeleton
