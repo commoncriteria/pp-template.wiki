@@ -1,6 +1,6 @@
 # DIFFing #
 ## Automated Builds ##
-The Git PP Development Framework now has the ability to 'diff' previous tagged releases against the current development release, but it takes a couple of tiny, but significant steps to add it to your project. 
+The Git PP Development Framework now has the ability to 'diff' previous tagged (see [here](https://git-scm.com/book/en/v2/Git-Basics-Tagging) for more information about tagging) releases against the current development release, but it takes a couple of tiny, but significant steps to add it to your project. 
 
 There are basically two files that must be edited, the *.travis.yml* and the *Makefile*.
 
