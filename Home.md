@@ -6,7 +6,8 @@
   * An XML editor (preferably one that can validate against Relax NG schemas)
 * **Local Builds** - Allows you to build locally, but not spell check
   * The _make_ utility
-  * An XSL Engine
+  * _bash_ or compatible shell
+  * An XSL Engine, preferably _xsltproc_
   * Python version 3
 * **Complete** - Everything
   * The [_hunspell_](https://github.com/hunspell/hunspell) spellchecker
