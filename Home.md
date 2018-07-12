@@ -1,11 +1,14 @@
 # Protection Profile Development Getting Started
 ## Environment Preparation
 ### Requirements
-* A _git_ client
-* An XML editor (preferably one that can validate against Relax NG schemas)
-* Optional (but highly recommended)
+* **Bare Minimum** - Allows you to edit and synchronize with master, but you won't be able to build locally.
+  * A _git_ client
+  * An XML editor (preferably one that can validate against Relax NG schemas)
+* **Local Builds** - Allows you to build locally, but not spell check
   * The _make_ utility
   * An XSL Engine
+  * Python version 3
+* **Complete** - Everything
   * The [_hunspell_](https://github.com/hunspell/hunspell) spellchecker
 
 ### UNIX-derivative distribution
