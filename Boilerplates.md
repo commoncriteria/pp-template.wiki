@@ -22,4 +22,4 @@ For example:
 ```xml
 <cc:bibliography boilerplate="no">....</cc:bibliography>
 ```
-
+would stop boilerplate text from being included in the bibliography section.
