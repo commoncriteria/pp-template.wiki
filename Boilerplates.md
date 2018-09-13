@@ -14,3 +14,12 @@ For example:
 ```
 
 If this attribute is set, the transform mechanism will insert the standardized text at the beginning of certain sections. 
+
+For various reason you might not want the boilerplate text in certain sections, while wanting it in others. 
+To inhibit text from being inserted, merely include the _boilerplate_ attribute with a 'no' value in the element for the section. 
+For example:
+
+```xml
+<cc:bibliography boilerplate="no">....</cc:bibliography>
+```
+
