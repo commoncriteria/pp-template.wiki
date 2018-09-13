@@ -10,7 +10,7 @@ As such, to create a new one, simply clone the pp-template as described in the
 [PP Getting Started Page](https://github.com/commoncriteria/pp-template/wiki).
 The major differences are the Makefile that is used and the format of the input XML document.
 
-# Makefile
+## Makefile
 The only significant difference between a Protection Profile Makefile and Module Makefile is the include line.
 A PP Makefile includes _$(TRANS)/Helper.make_
 ````
@@ -27,5 +27,10 @@ TRANS?=transforms
 include $(TRANS)/module/Module.make
 ````
 
-As far as the Makefile and the generic PP framework, that's it.
+As far as the Makefile and the generic layout of the PP Git framework, that's it.
 
+## Input Format
+The format of the Module's input file differs quite drastically from a PP's input file.
+This is because the format used by a PP is descriptive---relatively free-formed text marked-up with CC-specific tags and occasionally containing CC-defined structures
+while on the other hand, the format used by a Module is prescriptive---a tightly defined structure with that guides (or depending on your perspective, limits) PP developers to filling in certain areas.
+The Schema for the module is named CCModule.rng and is located in the project's _transforms_ directory within the _schemas_  subdirectory.
