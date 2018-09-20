@@ -13,14 +13,14 @@ The major differences are the Makefile that is used and the format of the input 
 ## Makefile
 The only significant difference between a Protection Profile Makefile and Module Makefile is the include line.
 A PP Makefile includes _$(TRANS)/Helper.make_
-````
+````Make
 TRANS?=transforms
 # Include if it exists (so people could do set their own settings
 -include LocalUser.make
 include $(TRANS)/Helper.make
 ````
 while a Module Makefile includes _$(TRANS)/module/Module.make_
-````
+````Make
 TRANS?=transforms
 # Include if it exists (so people could do set their own settings
 -include LocalUser.make
