@@ -1,5 +1,14 @@
 # Protection Profile Development Getting Started
 ## Environment Preparation
+
+### Docker Image [BETA]
+A Docker image that handles all the PP requirements has been developed and uploaded to the Docker repository.
+To run it on a Linux system ensure that Docker is installed, navigate to a directory that contains (or will contain) the PP projects and issue the following command
+   docker run -it --rm -v $PWD:/pp:z -w /pp -u $(id -u):$(id -g) commoncriteria/pp-xml-dev
+
+To run it on a different OS, consult the Docker documentation relating to your system.
+
+
 ### Requirements
 * **Bare Minimum** - Allows you to edit and synchronize with the master, but you won't be able to build locally.
   * A _git_ client
