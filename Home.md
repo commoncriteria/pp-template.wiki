@@ -186,4 +186,4 @@ If you get into trouble, it might be helpful to view other examples such as:
 ## References
 * [RelaxNG Homepage](http://relaxng.org/) - It's a little dated, but lists lots of good Relax NG resources.
 * [Protection Profile XML Structure Description](https://commoncriteria.github.io/pp/transforms/CCProtectionProfile.html) - This is a _Javadoc_ style documentation for all the CommonCriteria XML elements that we defined. 
-* [Protection Profile Automatic Builds](https://commoncriteria.github.io/) - This server continuously builds known github projects. To get yours on the list please notify our team.
+* [Protection Profile Automatic Builds](https://commoncriteria.github.io/) - This server continuously builds known github projects. To get yours on the list please notify our [team](mailto:commoncriteria@eclipse.ncsc.mil).
