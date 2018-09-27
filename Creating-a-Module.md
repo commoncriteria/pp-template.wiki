@@ -31,7 +31,7 @@ As far as the Makefile and the generic layout of the PP Git framework, that's it
 
 ## Input Format
 The format of the Module's input file differs quite drastically from a PP's input file.
-This is because the format used by a PP is descriptive---relatively free-formed text marked-up with CC-specific tags and occasionally containing CC-defined structures---while the format used by a Module is prescriptive---a tightly defined structure with that guides (or depending on your perspective, limits) PP developers to filling in certain areas.
+This is because the format used by a PP is descriptive---relatively free-formed text marked-up with CC-specific tags and occasionally containing CC-defined structures---while the format used by a Module is prescriptive---a tightly defined structure that guides (or depending on your perspective, limits) PP developers to filling in certain areas.
 The Schema for the module is named CCModule.rng and is located in the project's _transforms_ directory within the _schemas_  subdirectory.
-If you're using a RelaxNG-aware editor (such as Oxygen or emacs) you'll be able to associate the schema with the input document and leverage the editor's tab-completion to figure out what comes next.
+If you're using a RelaxNG-aware editor (such as _Oxygen_ , _emacs_, or _atom_) you'll be able to associate the schema with the input document and leverage the editor's tab-completion to figure out what comes next.
 If you're not using a RelaxNG-aware editor (and this makes it more difficult) you can use the generated [SchemaDocs](https://commoncriteria.github.io/pp/transforms/CCModule.rng.html).   
