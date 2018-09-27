@@ -7,7 +7,7 @@ To run it on a Linux system ensure that Docker is installed, navigate to a direc
    docker run -it --rm -v $PWD:/pp:z -w /pp -u $(id -u):$(id -g) commoncriteria/pp-xml-dev
 
 To run it on a different OS, consult the Docker documentation relating to your system.
-
+##  == OR ==
 
 ### Requirements
 * **Bare Minimum** - Allows you to edit and synchronize with the master, but you won't be able to build locally.
