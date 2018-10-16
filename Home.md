@@ -1,7 +1,7 @@
 # Protection Profile Development Getting Started
 ## Environment Preparation
 
-### Docker Image [BETA]
+### Docker Image
 A Docker image that handles all the PP requirements has been developed and uploaded to the Docker repository.
 To run it on a Linux system ensure that Docker is installed, navigate to a directory that contains (or will contain) the PP projects and issue the following command
 
