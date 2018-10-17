@@ -1,7 +1,7 @@
 # Protection Profile Modules
 In the past NIAP used _Extended Packages_ to add requirements to specific functionality that was built on top of a NIAP-recognized base product. 
 Extended Packages were useful, but were not considered standard by the Common Criteria community.
-For this reason, requirements specific to functionality are now defined using _PP Modules_.
+For this reason, requirements specific to additional functionality are now defined using _PP Modules_.
 
 
 # Getting Started
