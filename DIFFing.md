@@ -51,3 +51,6 @@ Or by setting it on the command line. For example, :
 ````
 DAISY_DIR=/path/to/ExecuteDaisy make diff
 ````
+## Converting To PDF ##
+When printing diffed html representations make sure that the "Include Background Graphics" option is selected or you won't get the colors that indicate whether text has been added or removed.
+
