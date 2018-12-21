@@ -27,6 +27,10 @@ git commit -a &&\
 git push
 ```
 
+Don't worry too much (but do worry some) about messing up other people's project:
+other developers have to actually pull the changes transforms into their project before using the updated transforms 
+and they should test their project before pushing their project with the link to the new transforms.
+
 ## Pointing to an unadvertised version of the transforms submodule ##
 Taken from here:
 https://stackoverflow.com/questions/36301758/git-fatal-reference-is-not-a-tree-local-submodule-directory-deleted
