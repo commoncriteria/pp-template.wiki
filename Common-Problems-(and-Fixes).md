@@ -7,7 +7,27 @@ cd transforms
 git submodule update --init --recursive
 ```
 
-## Pointing to an unadvertised version of the transfroms submodule ##
+## Pushing changes to the transforms submodule ##
+There's a couple of different ways to make changes to the transforms project.
+One way is to clone it in isolation, and make changes as you would for a normal github project.
+To test it, you'd have another PP project somewhere and just point the TRANS variable to the transforms project:
+
+```bash
+TRANS=/path/to/tranforms make
+```
+
+The other way is to tinker with it when it's treated as a submodule in another project (this is probably a better way).
+It's pretty simple, you'd make your edits to the transforms sudmodule and test it as part of the larger project.
+Then when you want to push the changes, you'd do  the following:
+
+```bash
+cd transforms &&\
+git checkout master &&\
+git commit -a &&\
+git push
+```
+
+## Pointing to an unadvertised version of the transforms submodule ##
 Taken from here:
 https://stackoverflow.com/questions/36301758/git-fatal-reference-is-not-a-tree-local-submodule-directory-deleted
 $_variable_ refers to a value in your specific case.
