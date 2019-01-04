@@ -17,14 +17,8 @@ edit in the editor GitHub provides), clone the codenvy-tools project:
 > git clone https://github.com/commoncriteria/codenvy-tools
 
 (You'll need to do this b/c codenvy does not come with _make_ or _xsltproc_).
-The executable to build the tools is codenvy-tools/bin/build-module (right now you can only build modules).
-You'll probably need to make it an executable
-
-> chmod u+x codenvy-tools/bin/*
-
-and add it to your path
-
-> PATH+=:$(pwd)/codenvy-tools/bin
+After cloning, change into the directory and source the _setup.sh_ file:
+> cd codenvy-tools && source setup.sh
 
 After doing this, you should be able to invoke the tool by running
 
