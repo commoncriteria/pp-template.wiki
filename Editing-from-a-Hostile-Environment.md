@@ -25,4 +25,4 @@ After doing this, you should be able to invoke the tool by running
 > build-module path/to/input/file.xml
 
 If all goes correctly, this should build your project's HTML file and put it in the output directory of you project.
-Unfortunately, I haven't found a way to display it nicely in a browser (but there's probably an easy solution), so you just have to inspect the raw html with your eyes.
+You can then download the directory by right-clicking on the output folder, then pressing escape to clear away the browser's right-click menu, and selecting the _download_ menu item.
