@@ -12,11 +12,7 @@ Instead use the terminal and issue the regular git instructions to clone your pr
 and commit/push your modifications.
 
 To build PP projects (which is really the point of using codenvy, otherwise you'd just 
-edit in the editor GitHub provides), clone the codenvy-tools project:
-
-> git clone https://github.com/commoncriteria/codenvy-tools
-
-(You'll need to do this b/c codenvy does not come with _make_ or _xsltproc_).
+edit in the editor GitHub provides), download and unzip the [codenvy-tools](https://github.com/commoncriteria/codenvy-tools/releases/download/v1.0/codenvy-tools.zip)(You'll need to do this b/c codenvy does not come with _make_ or _xsltproc_).
 After cloning, change into the directory and source the _setup.sh_ file:
 > cd codenvy-tools && source setup.sh
 
