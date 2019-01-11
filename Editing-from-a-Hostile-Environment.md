@@ -36,4 +36,4 @@ To install _jing_ run the following command from the _/projects_ directory:
 
 Then you should set the JING_JAR in your Config.sh file in codenvy-tools to the absolute path to the jing jar file in 
 
-> find /path/to/jing/bin/jing.jar >> /path/to/codenvy-tools/Config.sh
+> echo "JING_JAR=/path/to/jing/bin/jing.jar" >> /path/to/codenvy-tools/Config.sh
