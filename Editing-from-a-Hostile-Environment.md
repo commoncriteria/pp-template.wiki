@@ -17,6 +17,7 @@ and commit/push your modifications.
 To build PP projects (which is really the point of using codenvy, otherwise you'd just 
 edit in the editor GitHub provides), download and unzip the codenvy-tools:
 > wget -O - https://github.com/commoncriteria/codenvy-tools/releases/download/v1.2/CodenvyTools.zip | jar -x
+
 (You'll need to do this b/c codenvy does not come with _make_ or _xsltproc_).
 After unzip, change into the directory and source the _setup.sh_ file:
 > cd codenvy-tools && source setup.sh
