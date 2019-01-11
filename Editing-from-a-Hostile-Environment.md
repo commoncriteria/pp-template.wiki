@@ -34,6 +34,6 @@ To install _jing_ run the following command from the _/projects_ directory:
 
 > wget -O - https://github.com/relaxng/jing-trang/releases/download/V20181222/jing-20181222.zip | jar -x
 
-Then you should set the JING_JAR in your Config.sh file in codenvy-tools to the absolute path to the jing jar file in 
+Then you should set the JING_JAR in your config.sh file in codenvy-tools to the absolute path to the jing jar file in 
 
-> echo "JING_JAR=/path/to/jing/bin/jing.jar" >> /path/to/codenvy-tools/Config.sh
+> echo "JING_JAR=/path/to/jing/bin/jing.jar" >> /path/to/codenvy-tools/config.sh
