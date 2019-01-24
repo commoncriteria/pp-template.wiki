@@ -17,13 +17,28 @@ TRANS=/path/to/tranforms make
 ```
 
 The other way is to tinker with it when it's treated as a submodule in another project (this is probably a better way).
-It's pretty simple, you'd make your edits to the transforms sudmodule and test it as part of the larger project.
-Then when you want to push the changes, you'd do  the following:
+Before tinkering with it, make sure you checkout the master (or you could lose your transforms edits):
 
 ```bash
 cd transforms &&\
 git checkout master &&\
+```
+
+Then edit and test ad nauseam. 
+Once you're finished, in the transform directory commit and push as you'd normally do for any project:
+
+```bash
 git commit -a &&\
+git push
+```
+
+At this point, you've only updated the transforms.
+The primary project, which is using your updated transforms is only using them locally. 
+You still have to commit that you've pulled in the new transforms:
+
+```bash
+git add transforms &&\
+git commit -m "Updated transforms" &&\
 git push
 ```
 
