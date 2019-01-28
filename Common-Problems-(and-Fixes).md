@@ -21,7 +21,7 @@ Before tinkering with it, make sure you checkout the master (or you could lose y
 
 ```bash
 cd transforms &&\
-git checkout master &&\
+git checkout master
 ```
 
 Then edit and test ad nauseam. 
