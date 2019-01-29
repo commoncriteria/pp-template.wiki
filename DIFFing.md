@@ -13,13 +13,12 @@ added to the *before_script* target(probably at the end) and the line
 ````
   - DAISY_DIR=ExecuteDaisy  make diff
 ````
-added to the *script* target.
-It must be put above the 
+added to the *script* target. 
+Put it directly after the 
 ````
-  - ./ci-scripts/generate_pdfs.sh
+make
 ````
-line. 
-Putting it after the other make targets is preferable.
+line.
 
 The Makefile should be edited to specify which tags the current development should be diffed against.
 To do this, set the make variable, *DIFF_TAGS*, to string space-separated with the appropriate tags.
