@@ -5,7 +5,7 @@ Modifying documents in this scenario is tough, but not impossible thanks to Clou
 There are many Cloud IDE providers. 
 One that has been found to offer decent support is [codenvy](https://codenvy.com).
 
-The free account comes with a 3 Gig limit and should work just fine for editing PPs.
+The free account comes with like a 10 Gig limit and should work just fine for editing PPs.
 You can sign up with your GitHub account.
 After logging in, *do not* explicitly import the PP projects.
 Instead use the terminal and issue the regular git instructions to clone your project 
