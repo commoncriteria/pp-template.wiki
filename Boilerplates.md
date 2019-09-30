@@ -1,6 +1,6 @@
 # Boilerplates
 Each PP has some amount of standardized text.
-The PP mechanism was developed to reduce the size and complexity of PP input documents while also minimizing some simple errors.
+The Boilerplates mechanism was developed to reduce the size and complexity of PP input documents while also minimizing some simple errors.
 
 For a [terrible] summary of the current boilerplate text sections, see this 
 [page](https://commoncriteria.github.io/pp/transforms/BoilerplateSummary.html).
