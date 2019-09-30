@@ -18,16 +18,21 @@ To build PP projects (which is really the point of using codenvy, otherwise you'
 edit in the editor GitHub provides), download and unzip the codenvy-tools:
 > wget -O - https://github.com/commoncriteria/codenvy-tools/releases/download/v1.2/CodenvyTools.zip | jar -x
 
-(You'll need to do this b/c codenvy does not come with _make_ or _xsltproc_).
+(You'll need to do this b/c codenvy does not come with _xsltproc_).
 After unzip, change into the directory and source the _setup.sh_ file:
-> cd codenvy-tools && source setup.sh
+> . /path/to/codenvy-tools/setup.sh
 
-After doing this, you should be able to invoke the tool by running
+After this, you're almost ready to begin making projects.
+You just have to ensure that _make_ knows how to run the codenvy-tools xslt engine.
+To do this, copy the _User.make_ in codenvy-tools directory to your projects root directory.
+Ensure that it is included by the project's makefile.
+Usually it has a line like
+> -include User.make
+in it.
 
-> build-module path/to/input/file.xml
+You may have to tweak the XSL_EXE and JING_JAR values to point to the codenvy-tools/bld directory and where jing.jar is respectively (though the JING_JAR values is only used for optional validation and isn't required.).
 
-If all goes correctly, this should build your project's HTML file and put it in the output directory of you project.
-You can then download the directory by right-clicking on the output folder, then pressing escape to clear away the browser's right-click menu, and selecting the _download_ menu item from _codenvy_'s menu.
+After doing this, you should be able to invoke _make_ as normal.
 
 ### Schema Validation
 
