@@ -1,3 +1,11 @@
+## 2019-10-18
+Two updates to make things easier or "easier" for PP developers:
+* f-elements are automatically assigned a CC ID. You don't need to put a CC ID attribute. You can have an id\
+attribute on the f-element xml element, but that's only to reference the f-element within the document. \
+The schema won't allow traditional f-element ID's there to stop people from using it as it was.
+* You don't need to call out abbreviations and terms within the document. The framework will find them and link
+them. (This is still being worked).
+
 ## 2019-09-26
 THe Appendicies for PP's has been reshuffled.
 * Appendix A (In release) now combines "strictly optional", objective, and implementation-based requirements.
