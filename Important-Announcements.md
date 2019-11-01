@@ -1,3 +1,8 @@
+## 2019-11-1
+f-components and f-elements are automatically discovered and linked---you don't have to explicitly link them.
+As such, the _component-refers_ tags in the _objectives_ section has been replaced by a free-formed _addressed-by_ section.
+
+
 ## 2019-10-18
 Two updates to make things easier or "easier" for PP developers:
 * f-elements are automatically assigned a CC ID. You don't need to put a CC ID attribute. You can have an id
