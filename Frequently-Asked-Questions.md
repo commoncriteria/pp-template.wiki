@@ -1,3 +1,11 @@
+## Stop the automatic discovery and linkink
+If there is text you don't want to be turned into a link, surround it with *no-link* tags
+
+```xml
+<no-link>TOE</no-link>
+```
+
+
 ## Spacing around selections and assignments
 Q: Why do I get spurious spacing around selections and assignments?
 
