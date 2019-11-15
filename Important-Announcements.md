@@ -1,3 +1,6 @@
+## 2019-11-15
+An audit-event can be specified per f-component. They then can be gathered up and displayed using *audit-events*.
+
 ## 2019-11-1
 f-components and f-elements are automatically discovered and linked---you don't have to explicitly link them.
 As such, the _component-refers_ tags in the _objectives_ section has been replaced by a free-formed _addressed-by_ section.
