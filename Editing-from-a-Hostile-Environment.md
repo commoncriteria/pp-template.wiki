@@ -5,43 +5,49 @@ Modifying documents in this scenario is tough, but not impossible thanks to Clou
 There are many Cloud IDE providers. 
 One that has been found to offer decent support is [codenvy](https://codenvy.com).
 
+
 The free account comes with like a 10 Gig limit and should work just fine for editing PPs.
-You can sign up with your GitHub account.
-After logging in, *do not* explicitly import the PP projects.
-Instead use the terminal and issue the regular git instructions to clone your project 
-and commit/push your modifications.
+You need a RedHat account, which is free.
+The "Java Gradle" workspace has [barely] enough tools to make this work.
 
-
-### Setup
+### Initial Setup
 
 To build PP projects (which is really the point of using codenvy, otherwise you'd just 
-edit in the editor GitHub provides), download and unzip the codenvy-tools:
-> wget -O - https://github.com/commoncriteria/codenvy-tools/releases/download/v1.2/CodenvyTools.zip | jar -x
+edit in the editor GitHub provides), clone the codenvy-tools project:
 
-(You'll need to do this b/c codenvy does not come with _xsltproc_).
-After unzip, change into the directory and source the _setup.sh_ file:
+> git clone https://github.com/commoncriteria/codenvy-tools
+
+From time to time, you should update the project to see if improvements have been made.
+
+> git pull
+
+### Each Session
+
+Everytime you start the workspace, source the codenvy-tools' _setup.sh_ file:
 > . /path/to/codenvy-tools/setup.sh
 
 After this, you're almost ready to begin making projects.
-You just have to ensure that _make_ knows how to run the codenvy-tools xslt engine.
-To do this, copy the _User.make_ in codenvy-tools directory to your projects root directory.
-Ensure that it is included by the project's makefile.
-Usually it has a line like
-> -include User.make
-in it.
 
-You may have to tweak the XSL_EXE and JING_JAR values to point to the codenvy-tools/bld directory and where jing.jar is respectively (though the JING_JAR values is only used for optional validation and isn't required.).
+### Starting a project
 
-After doing this, you should be able to invoke _make_ as normal.
+To edit a project, clone it in the "/projects/" directory.
+codenvy's workspaces are ephemeral---they'll remember which projects you've checked out, but that's it.
+If you've downloaded tools or cloned projects with submodules (e.g. almost all CC projects), codenvy will forget about them. 
+You'll have your cloned project, but not the submodule.
+codenvy tools will rediscover all 'transforms' submodules if the project is in the to level '/projects' directory.
+It also downloads and extracts the 'jing' project to do RelaxNG validations.
+To build PP projects, run
 
-### Schema Validation
+> build-pp /path/to/input/file.xml
 
-Unfortunately Codenvy's editor is limited and does not support live schema validation, so
-you have to use a separate validation tool: _jing_.
-To install _jing_ run the following command from the _/projects_ directory:
+To build modules, run
 
-> wget -O - https://github.com/relaxng/jing-trang/releases/download/V20181222/jing-20181222.zip | jar -x
+> build-module /path/to/input/file.xml
 
-Then you should set the JING_JAR in your config.sh file in codenvy-tools to the absolute path to the jing jar file in 
+One last nightmare, downloading the output files doesn't seem to work right now.
+Right clicking on files in the file explorer will allow you to 'preview' them, at least some file types.
+For other file types that you cannot preview, a workaround is to base64 encode the files to a file with a markdown extension
 
-> echo "JING_JAR=/path/to/jing/bin/jing.jar" >> /path/to/codenvy-tools/config.sh
+> base64 /some/file > /some/other/file.md
+
+and then preview that file and then copy and paste it to an editor on your personal workstation, where it will have to be base64 decoded.
