@@ -1,3 +1,6 @@
+## 2020-01-15
+Added equation tag which allows users to define an equation with MathML and a label for it which will appear next to the equation.
+
 ## 2019-11-15
 An audit-event can be specified per f-component. They then can be gathered up and displayed using *audit-events*.
 
