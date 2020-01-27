@@ -1,3 +1,8 @@
+## 2020-01-20
+PP-Template is now also the prototyping project.
+It showcases existing (and impending) functionality.
+
+
 ## 2020-01-15
 Added equation tag which allows users to define an equation with MathML and a label for it which will appear next to the equation.
 
