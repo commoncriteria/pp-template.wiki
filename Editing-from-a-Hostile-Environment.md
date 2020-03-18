@@ -6,8 +6,10 @@ There are many Cloud IDE providers.
 Two that have been found to offer decent support is [goorm](https://goorm.io) and [codenvy](https://codenvy.com).
 
 
-The free account comes with like a 10 Gig limit and should work just fine for editing PPs.
-You need a RedHat account, which is free.
+Both provide free accounts that come with about 10 Gigs of temporary space which should work just fine for editing PPs.
+
+
+For codenvy, you need a RedHat account, which is free.
 The "Java Gradle" workspace has [barely] enough tools to make this work.
 
 ### Initial Setup
@@ -21,12 +23,13 @@ From time to time, you should update the project to see if improvements have bee
 
 > git pull
 
-### Each Session
 
+### Each Session
 Everytime you start the workspace, source the codenvy-tools' _setup.sh_ file:
 > . /path/to/codenvy-tools/setup.sh
 
-After this, you're almost ready to begin making projects.
+After this, you're ready to begin editing projects.
+
 
 ### Starting a project
 
