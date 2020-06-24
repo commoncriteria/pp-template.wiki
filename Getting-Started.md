@@ -175,9 +175,9 @@ have operatingsystem.xml and application.xml input files respectively. If **_som
 ````
 git mv input/pp-template.xml input/something.xml
 ````
-5. If creating a Protection Profile Module rename Module.make to Makefile otherwise rename ProtectionProfile.make to Makefile and delete the other .make file.
+5. If creating a Protection Profile Module rename Module.make to Makefile. If you're make a regular Protection Profile, you can just delete it.
 
-6. And start editing. The template project contains some boilerplate text. Besides adding the content, several values that are project specific are called out with the _QQQQ_ character sequence.
+6. And start editing. The template project contains some boilerplate text. Besides adding the content, several values that are project-specific are called out with the _QQQQ_ character sequence.
 
 
 ## Examples
