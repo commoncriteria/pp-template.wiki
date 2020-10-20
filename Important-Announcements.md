@@ -9,6 +9,8 @@ To include it as part of the continuous build add the line  to your .travis.yml 
 - DAISY_DIR=ExecuteDaisy make little-diff
 ```
 
+See [here](https://github.com/commoncriteria/pp-template/blob/2eda67a5eeae98200b35c5062bb6b197af742f6e/.travis.yml#L24) for an example.
+
 ## 2020-01-20
 PP-Template is now also the prototyping project.
 It showcases existing (and impending) functionality.
