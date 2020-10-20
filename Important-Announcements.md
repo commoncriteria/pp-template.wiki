@@ -1,3 +1,14 @@
+## 2020-10-20
+New make target: little-diff. The little-diff make target attempts to diff the current release against the last  release before yesterday. To use it type:
+```
+make little-diff
+```
+To include it as part of the continuous build add the line  to your .travis.yml file
+
+```
+- DAISY_DIR=ExecuteDaisy make little-diff
+```
+
 ## 2020-01-20
 PP-Template is now also the prototyping project.
 It showcases existing (and impending) functionality.
