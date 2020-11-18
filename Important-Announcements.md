@@ -1,3 +1,7 @@
+## 2020-11-18
+The transforms seem incompatible with Xalan due to a bug with how they process external document references, so use libxslt-based transformers like _xsltproc_ if possible.
+
+
 ## 2020-10-20
 New make target: little-diff. The little-diff make target attempts to diff the current release against the last  release before yesterday. To use it type:
 ```
