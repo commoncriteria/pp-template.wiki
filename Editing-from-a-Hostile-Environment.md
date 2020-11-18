@@ -8,6 +8,11 @@ Two that have been found to offer decent support is [goorm](https://goorm.io) an
 
 Both provide free accounts that come with about 10 Gigs of temporary space which should work just fine for editing PPs.
 
+Goorm's environment does not come preloaded with with libxslt, but they allow you to install it using the following commands (I think):
+```
+apt-get update
+apt-get install libxslt1-dev
+```
 
 For codenvy, you need a RedHat account, which is free.
 The "Java Gradle" workspace has [barely] enough tools to make this work.
