@@ -2,6 +2,7 @@
 Q: I don't have `xsltproc` on my system. Can I use a different XSL transformer?
 
 A: Yes, it requires some additional configuration. We'll demonstrate it below with the free Apache Xalan XSL Engine (https://xalan.apache.org).
+(NOTE: Xalan seems to have a bug when referencing an external document multiple times, so libxslt-based transformers are recommended right now).
 
 ### Wrap the engine
 The PP projects expect that the engine be called using the `xsltproc` calling convension namely
