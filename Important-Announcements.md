@@ -1,3 +1,10 @@
+## 2021-01-20
+Two big changes:
+1. Replaced many cross-referencing mechanisms (e.g. _linkref_, _secref_, _ctr-ref_, _fig-ref_) with a single xref.
+2. Removed 'chapter' and 'subsection' elements. Everything is now a 'section'. In addition\
+there are flexible sections.
+
+
 ## 2020-11-18
 The transforms seem incompatible with Xalan due to a bug with how they process external document references, so use libxslt-based transformers like _xsltproc_ if possible.
 
