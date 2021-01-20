@@ -151,33 +151,42 @@ Hunspell does not know how to pluralize words, so both the singular and plural v
 
 ### Starting a New Project From Scratch
 #### Cloning the Skeleton
-1. To make a new protection profile create a new repo on the git server (i.e. github.com), probably through the web interface. Note the value of its git URL which is displayed when you click the _Clone or Download_ button on the upper left. We refer to this value as **_$NEW_REPO_GIT_URL_**.
 
-2. Run the following script (with the appropriate value for $NEW_REPO_GIT_URL).
-````
-git clone --bare https://github.com/commoncriteria/pp-template.git
-# Make a bare clone of the repository
 
-cd pp-template.git
-git push --mirror $NEW_REPO_GIT_URL
-# Mirror-push to the new repository
+1. To make a new protection profile create a new repo on the git server (i.e. github.com),
+   probably through the web\ interface. Note the value of its git URL which is displayed 
+   when you click the _Clone or Download_ button on the upper left.
+   We refer to this value as **_$NEW_REPO_GIT_URL_**.
+1. Run the following script (with the appropriate value for $NEW_REPO_GIT_URL).
+   ````
+   git clone --bare https://github.com/commoncriteria/pp-template.git
+   # Make a bare clone of the repository
+   cd pp-template.git
+   git push --mirror $NEW_REPO_GIT_URL
+   # Mirror-push to the new repository
 
-cd ..
-rm -rf pp-template.git
-# Remove our temporary local repository
-````
-
+   cd ..
+   rm -rf pp-template.git
+   # Remove our temporary local repository
+   ````
 3. Do a full clone of your new project
-
 4. Rename the input file, currently named, input/pp-template.xml to the name
-of the project with xml added to it; for example, operatingsystem and application
-have operatingsystem.xml and application.xml input files respectively. If **_something_** was the project name it would be,
-````
-git mv input/pp-template.xml input/something.xml
-````
-5. If creating a Protection Profile Module rename Module.make to Makefile. If you're make a regular Protection Profile, you can just delete it.
-
-6. And start editing. The template project contains some boilerplate text. Besides adding the content, several values that are project-specific are called out with the _QQQQ_ character sequence.
+   of the project with xml added to it; for example, operatingsystem and application
+   have operatingsystem.xml and application.xml input files respectively.
+   If **_something_** was the project name it would be,
+   ````
+   git mv input/pp-template.xml input/something.xml
+   ````
+5. Remove the
+   ````
+   make -f Module.make
+   ````
+   line in _.travis.yml_.
+6. If creating a Protection Profile Module rename Module.make to Makefile.
+   If you're make a regular Protection Profile, you can just delete it.
+7. And start editing. The template project contains some boilerplate text.
+   Besides adding the content, several values that are project-specific are
+   called out with the _QQQQ_ character sequence.
 
 
 ## Examples
