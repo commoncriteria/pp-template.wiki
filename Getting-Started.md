@@ -188,6 +188,9 @@ Hunspell does not know how to pluralize words, so both the singular and plural v
    Besides adding the content, several values that are project-specific are
    called out with the _QQQQ_ character sequence.
 
+## Live Builds with Github Pages
+1. Copy .github/workflows/manual.yml to your project .github/workflows/build_documents.yml
+2. In your settings, turn on Github pages and set the source to gh-pages
 
 ## Examples
 If you get into trouble, it might be helpful to view other examples such as:
