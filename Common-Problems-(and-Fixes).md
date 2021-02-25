@@ -64,3 +64,10 @@ git checkout $commit-of-transforms
 # Update to latest
 git pull origin master
 ```
+
+## _error: src refspec master matches more than one_ ##
+This error is probably not your fault. 
+We were testing a couple of different build actions with the Github Pages actions and one of them adds a "master" tag even when there's already a master tag. To fix, run:
+```
+git tag -d master
+```
