@@ -21,13 +21,13 @@ For example suppose the following module had the following characteristics:
   </implements>
 ```
 
-Using _depends would look something like this:
+Using depends might look something like this:
 ```xml
 <h:div> 
-<depends first="base-foo"/>
-<depends second="sel-orange" also="sel-apple"/>
-<depends feature-trigger="a-feature-id"/>
-A block that optionally applies
+  <depends first="base-foo"/>
+  <depends second="sel-orange" also="sel-apple"/>
+  <depends feature-trigger="a-feature-id"/>
+  A block that optionally applies
 </h:div>
 ```
 
