@@ -1,0 +1,34 @@
+# Updated _depends_ elements
+
+## Description
+As of March 2021, the structure of the _depends_ and _selection-depends- element has changed. 
+The new format is much more concise: 
+It's a _depends_ element followed by a number of arbitrarily named attributes(the names don't matter). 
+The values of the attributes should correspond to the IDs the that the larger element is dependent on.
+For example suppose the following module had the following characteristics:
+
+```xml
+
+<base-pp id="base-foo">...
+</base-pp>
+...
+<selectables><selectable id="sel-orange">orange</selectable><selectable id="sel-apple">apple</selectable></selectables>
+...
+ <implements>
+    <feature id="a-feature-id" title="Widget Thing">
+      <description> This is a super description of this certain feature.</description>
+    </feature>
+  </implements>
+```
+
+Using _depends would look something like this:
+```xml
+<h:div> 
+<depends first="base-foo"/>
+<depends second="sel-orange" also="sel-apple"/>
+<depends feature-trigger="a-feature-id"/>
+A block that optionally applies
+</h:div>
+```
+
+
