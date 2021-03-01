@@ -29,8 +29,14 @@ Using depends might look something like this:
   <depends first="base-foo"/>
   <depends second="sel-orange" also="sel-apple"/>
   <depends feature-trigger="a-feature-id"/>
-  A block that optionally applies
+  A block that optionally applies if 
+  * The 'base-foo' is chosen as the base, or
+  * 'orange' or 'apple' are selected, or
+  * The TOE implements 'Widget Thing'
 </h:div>
 ```
+
+## Updating from the old way
+
 
 
