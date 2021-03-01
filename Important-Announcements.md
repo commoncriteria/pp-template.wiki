@@ -1,3 +1,9 @@
+## 2021-02-27
+Reimplemented the _depends_ element to make it simpler.
+
+## 2021-02-03
+Updated usecase so that decision trees can be built automatically.
+
 ## 2021-01-20
 Two big changes:
 1. Replaced many cross-referencing mechanisms (e.g. _linkref_, _secref_, _ctr-ref_, _fig-ref_) with a single xref.
