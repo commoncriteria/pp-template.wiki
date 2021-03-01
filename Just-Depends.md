@@ -3,7 +3,9 @@
 ## Description
 As of March 2021, the structure of the _depends_ and _selection-depends_ element has changed. 
 The new format is much more concise: 
-It's a _depends_ element followed by a number of arbitrarily named attributes(the names don't matter). 
+It's a _depends_ element followed by a number of arbitrarily named attributes.
+In other words, the names of the attributes generally don't matter with the exception of the attribute name 'id'. 
+The _id_ attribute is special.
 The values of the attributes should correspond to the IDs the that the larger element is dependent on.
 For example suppose the following module had the following characteristics:
 
