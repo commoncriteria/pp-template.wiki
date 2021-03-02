@@ -3,7 +3,7 @@ The schema has expunged all references to "chapter" and "subsection" elements.
 They're all now sections: either the tradition "cc:section" element or the new form described below.
 
 # _sec:section_ elements
-An xml document with a singled nested element becomes unreadable by humans and difficult.
+An xml document with a singled nested element becomes unreadable by humans and difficult to manage.
 The following is valid, but (a little) discouraged:
 ```xml
 <section title="abc" id="abc">
