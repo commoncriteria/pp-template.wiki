@@ -17,12 +17,13 @@ The following is valid, but (a little) discouraged:
 
 The following is functionally equivalent to the snippet above, but more readable.
 ```xml
-<cc:pp xmlns:sec="https://niap-ccevs.org/cc/v1/section"...>
+<cc:PP xmlns:sec="https://niap-ccevs.org/cc/v1/section"...>
+...
 <sec:abc>
    <sec:anId title="def">
-     <sec:with_spaces>
+     <sec:with_space>
        ...
-     </sec:with_spaces>
+     </sec:with_space>
    </sec:def>
 </sec:abc>
 ```
