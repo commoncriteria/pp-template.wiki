@@ -19,7 +19,7 @@ The following is functionally equivalent to the snippet above, but more readable
 ```xml
 <cc:pp xmlns:sec="https://niap-ccevs.org/cc/v1/section"...>
 <sec:abc>
-   <sec:an-id title="def">
+   <sec:anId title="def">
      <sec:with_spaces>
        ...
      </sec:with_spaces>
