@@ -1,5 +1,24 @@
-## Stop the automatic discovery and linkink
-If there is text you don't want to be turned into a link, surround it with *no-link* tags
+## Live Build Validation
+Q: How do I add a validation as a step in the Live Build process
+
+A: Add the following lines to your build file located in your project's _.github/workflows_ directory:
+
+```yml
+      - name: Install Jing
+        run: wget -O - https://github.com/relaxng/jing-trang/releases/download/V20181222/jing-20181222.zip | jar -x
+
+      - name: Schema Validation
+        run: JING_JAR=jing*/bin/jing.jar make validate
+```
+These lines should be inserted write the project is downloaded.
+For more information, see 
+[here](https://github.com/commoncriteria/operatingsystem/blob/c70afc8300a2750aeff378b87e175925a5a18a35/.github/workflows/build.yml#L22)
+
+
+## Stop the automatic discovery and linking
+Q: Is there a way to stop text from being turned into a link
+
+A: If there is text you don't want to be turned into a link, surround it with *no-link* tags:
 
 ```xml
 <no-link>TOE</no-link>
