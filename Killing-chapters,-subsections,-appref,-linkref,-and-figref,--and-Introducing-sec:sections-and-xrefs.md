@@ -24,7 +24,7 @@ The following is functionally equivalent to the snippet above, but more readable
      <sec:with_space>
        ...
      </sec:with_space>
-   </sec:def>
+   </sec:anId>
 </sec:abc>
 ```
 
