@@ -35,7 +35,7 @@ The title of the section, if not explicitly assigned with a title attribute, is 
 All specific cross-reference elements--_fig-ref_, _secref_, _ctr-ref_, _appref_, etc-- have been converted to the generic _xref_.
 Similiarly the _linkref_ attribute was converted to the _to_ attribute or the _g_ attribute.
 The _to_ attribute references things in the PP that have an _id_ attribute in the XML form.
-The _g_ attribute references items that get **g**enerated by the frame. 
+The _g_ attribute references items that are dynamically **g**enerated by the framework.
 The schema should help you out with what's allowable, but it doesn't list everything currently. 
 Let us know if we overlooked a value.
 
