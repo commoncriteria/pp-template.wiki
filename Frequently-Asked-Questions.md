@@ -10,9 +10,15 @@ A: Add the following lines to your build file located in your project's _.github
       - name: Schema Validation
         run: JING_JAR=jing*/bin/jing.jar make validate
 ```
-These lines should be inserted write the project is downloaded.
+These lines should probably be inserted right after the project is downloaded.
+If you want the live build to continue even after a failure simply convert the second run line to:
+```yml
+        run: JING_JAR=jing*/bin/jing.jar make validate || true
+```
+
 For more information, see 
 [here](https://github.com/commoncriteria/operatingsystem/blob/c70afc8300a2750aeff378b87e175925a5a18a35/.github/workflows/build.yml#L22)
+
 
 
 ## Stop the automatic discovery and linking
