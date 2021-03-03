@@ -21,7 +21,7 @@ The following is functionally equivalent to the snippet above, but more readable
 ...
 <sec:abc>
    <sec:anId title="def">
-     <sec:with_space>
+     <sec:with_space> The title of this section is "with space"
        ...
      </sec:with_space>
    </sec:anId>
