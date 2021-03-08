@@ -19,7 +19,7 @@ Thus the Xalan wrapper might look something like the following:
 ```
 #!/bin/sh
 # xalan-transform
-while [ "$#" != 2 ]; do
+while [ "$#" -gt 2 ]; do
     if [ "$1" == "--stringparam" ];then
 	parametizer="-param $2 $3"
 	shift
