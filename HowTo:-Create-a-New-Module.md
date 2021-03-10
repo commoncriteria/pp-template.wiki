@@ -31,8 +31,8 @@ As far as the Makefile and the generic layout of the PP Git framework, that's it
 
 ## Live Build Script
 Whether you are building a PP, package, or module, you must remove the lines that build the Module (Assuming you cloned the pp-template project to get started).
-The lines are
-:[here](https://github.com/commoncriteria/pp-template/blob/46b718cac09568c9c9d8fdad80ebf64dde9724b3/.github/workflows/build.yml#L28). 
+The lines are:
+[here](https://github.com/commoncriteria/pp-template/blob/46b718cac09568c9c9d8fdad80ebf64dde9724b3/.github/workflows/build.yml#L28). 
 
 
 ## Input Format
