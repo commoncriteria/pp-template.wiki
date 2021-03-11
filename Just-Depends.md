@@ -36,7 +36,12 @@ Using depends might look something like this:
 </h:div>
 ```
 
-## Updating from the old way
-
-
-
+## Updating from...
+### _selection-depends_ elements
+```xml
+  <selection-depends on="abc_def.1" ids="ghi,jkl,mno"/>
+```
+becomes
+```xml
+  <depends on1="ghi" on2="jkl" on3="mno"/>
+```
