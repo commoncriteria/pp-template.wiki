@@ -1,3 +1,9 @@
+## 2021-08-19
+github does not accept _https_ urls.
+Not only does this affect how users clone projects, but also how the transforms are updated.
+To change your projects transforms url open ".gitmodules", ".git/config", and ".git/modules/transforms/config" and change
+all `https://github.com/commoncriteria/transforms` to `git@github.com:commoncriteria/transforms`.
+
 ## 2021-02-27
 Reimplemented the _depends_ element to make it simpler.
 
