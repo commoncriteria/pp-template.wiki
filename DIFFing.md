@@ -11,7 +11,7 @@ The .travis.yml must have the line
 ````
 added to the *before_script* target(probably at the end) and the line
 ````
-  - DAISY_DIR=ExecuteDaisy  make diff
+  - DAISY_DIR=path/to/ExecuteDaisy  make diff
 ````
 added to the *script* target. 
 Put it directly after the 
