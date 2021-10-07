@@ -8,7 +8,7 @@ The following is valid, but (a little) discouraged:
 ```xml
 <section title="abc" id="abc">
    <section title="def" id="anId">
-     <section title="with_space">
+     <section title="with space">
        ...
      </section>
    </section>
