@@ -6,6 +6,20 @@ The QuickBuild workflow is a work in progress, so there might be mistakes and fi
 QuickBuild requires that your project's gh-pages is turned on.
 To do this open your project's "Settings" and select "Pages" from the menu on the left.
 Make sure that the "Source" branch is set to "gh-pages". 
+If you don't see a "gh-pages" option, you'll have to make this branch.
+Make a fresh clone of your project
+```
+git clone git@github.com/commoncriteria/<project-name>
+```
+And then run the following script:
+```
+git checkout --orphan gh-pages
+git reset --hard
+git commit --allow-empty -m "Initializing gh-pages branch"
+git push origin gh-pages
+git checkout master
+```
+Then delete this copy of the project.
 
 ### Workflow
 Now that you have your new branch, you can get the QuickBuild workflow.
