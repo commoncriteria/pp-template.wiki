@@ -41,4 +41,6 @@
 * ssh
 * tls
 * ipsec
+* vpnclient
+* vpngw
 * bluetooth
