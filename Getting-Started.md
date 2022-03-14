@@ -158,7 +158,7 @@ Hunspell does not know how to pluralize words, so both the singular and plural v
    when you click the _Clone or Download_ button on the upper left.
    We refer to this value as **_$NEW_REPO_GIT_URL_**.
 1. Run the following script (with the appropriate value for $NEW_REPO_GIT_URL).
-   If creating a new module, change the _pp-template_ to _module_ everywhere
+   If creating a new module, change the _pp-template_ to _module-template_ everywhere
    in the following instructions.
    ````
    git clone --bare https://github.com/commoncriteria/pp-template.git
