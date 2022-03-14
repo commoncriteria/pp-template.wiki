@@ -1,4 +1,3 @@
-# Instructions
 Publishing a document is fairly straight-forward.
 Before, NIAP plucks the documents from the main publishing page [main build site](https://commoncriteria.github.io), 
 there's one other action that must be taken:
