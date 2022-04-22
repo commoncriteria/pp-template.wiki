@@ -57,7 +57,10 @@ You can also use [CDATA](https://en.wikipedia.org/wiki/CDATA) sections.
 For example
 
 ```
+  <?xml?>
+  <example>
   You can put <![CDATA[ & and < ]]> in CDATA sections!
+  </example>
 ```
 ## Expand/Collapse All Assurance Activities Boxes
 Q: How can you expand/collapse all assurance activities in a PP
