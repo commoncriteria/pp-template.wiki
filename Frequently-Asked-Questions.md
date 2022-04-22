@@ -1,26 +1,3 @@
-## Live Build Validation
-Q: How do I add a validation as a step in the Live Build process
-
-A: Add the following lines to your build file located in your project's _.github/workflows_ directory:
-
-```yml
-      - name: Install Jing
-        run: wget -O - https://github.com/relaxng/jing-trang/releases/download/V20181222/jing-20181222.zip | jar -x
-
-      - name: Schema Validation
-        run: JING_JAR=jing*/bin/jing.jar make validate
-```
-These lines should probably be inserted right after the project is downloaded.
-If you want the live build to continue even after a failure simply convert the second run line to:
-```yml
-        run: JING_JAR=jing*/bin/jing.jar make validate || true
-```
-
-For more information, see 
-[here](https://github.com/commoncriteria/operatingsystem/blob/c70afc8300a2750aeff378b87e175925a5a18a35/.github/workflows/build.yml#L22)
-
-
-
 ## Stop the automatic discovery and linking
 Q: Is there a way to stop text from being turned into a link
 
@@ -69,12 +46,19 @@ A: [Wikipedia's style guide](https://en.wikipedia.org/wiki/Wikipedia:Manual_of_S
 ## HTML Entity References
 Q: How can an HTML non-breaking space (and other HTML Entity References) be entered in the input XML document? `&nbsp;` doesn't work.
 
-A: HTML references (e.g. `&nbsp;`, `&lt;`) are only valid in HTML. 
+A: HTML references (e.g. `&nbsp;`) are only valid in HTML. 
 You're editing XML.
 You'll have to use the raw entity reference (hex or decimal).
 For non-breaking spaces, it's `#x90;`.
 For less-than characters, it's `#x3c;`.
+Less thans ('<') and ampersands ('&') do have built-in entity references, namely `&lt;` and `&amp;` respectively.
 
+You can also use [CDATA](https://en.wikipedia.org/wiki/CDATA) sections.
+For example
+
+```
+  You can put <![CDATA[ & and < ]]> in CDATA sections!
+```
 ## Expand/Collapse All Assurance Activities Boxes
 Q: How can you expand/collapse all assurance activities in a PP
 
