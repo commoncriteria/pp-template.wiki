@@ -71,3 +71,8 @@ We were testing a couple of different build actions with the Github Pages action
 ```
 git tag -d master
 ```
+
+## _HTML files missing from gh-pages_
+This error has occurred when the _output_ directory has its own _.gitignore_ file which includes "*.html" files.
+
+
