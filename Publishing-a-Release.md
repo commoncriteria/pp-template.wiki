@@ -1,5 +1,5 @@
 Publishing a document is fairly straight-forward.
-Before, NIAP plucks the documents from the main publishing page [main build site](https://commoncriteria.github.io), 
+Before NIAP plucks the documents from the main publishing page [main build site](https://commoncriteria.github.io), 
 there's one other action that must be taken:
 you *must* create a dedicated branch for the release.
 For instance, if you're releasing version 2.0 or a document, you should create a new branch called "release-2.0".
