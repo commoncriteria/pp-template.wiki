@@ -1,6 +1,18 @@
 # Protection Profile Development Getting Started
-## Environment Preparation
+## Welcome
+So you want (or are forced) to make a Protection Profile document?
+You're in the right spot.
+NIAP's Protection Profile documents are housed in github repositories and defined in XML.
+The basic workflow is:
+1. You edit the XML
+2. You upload it to github
+3. Magic
+4. Readable Protection Profile document
 
+I assure you that this is not difficult. 
+The following topics should assist you in guiding you through this process.
+
+## Environment Preparation
 ### Docker Image
 A Docker image that handles all the PP requirements has been developed and uploaded to the Docker repository.
 To run it on a Linux system ensure that Docker is installed, navigate to a directory that contains (or will contain) the PP projects and issue the following command
@@ -34,6 +46,19 @@ For example, on a yum-based distribution, you would simply enter the following c
 There are a couple of options for installing the necessary requirements on a Windows 10 platform, but the easiest is probably using the Linux subsystem.
 Installation instructions are described [here](https://msdn.microsoft.com/en-us/commandline/wsl/install_guide).
 Once this is successfully installed you need to follow the instructions listed above in the UNIX-derivative distribution section.
+
+### Web Interface
+
+Github does provide a web interface through which you can theoretically edit Protection Profile documents.
+While it might be tempting for you to use it to circumvent the installation steps listed above, you are highly advised not to (beyond perhaps to fix a couple of typos).
+The XML specification that defines a PP-document is very complex but is defined with a documented [RelaxNG](https://relaxng.org/) schema.
+Using a RelaxNG-aware editor (e.g.,
+[emacs](https://www.gnu.org/s/emacs/),
+[intelli-j](https://www.jetbrains.com/idea/)
+[Oxygen](https://www.oxygenxml.com/),
+[Visual Studio](https://visualstudio.microsoft.com/) w/ [Scholarly XML](https://marketplace.visualstudio.com/items?itemName=raffazizzi.sxml)
+)  can do schema validation and probably provide tab-complete functionality.
+In the long run, this will almost certainly save you a lot of time and frustration.
 
 
 ## Adding to an Existing Project
