@@ -57,7 +57,7 @@ Using a RelaxNG-aware editor (e.g.,
 [intelli-j](https://www.jetbrains.com/idea/)
 [Oxygen](https://www.oxygenxml.com/),
 [Visual Studio](https://visualstudio.microsoft.com/) w/ [Scholarly XML](https://marketplace.visualstudio.com/items?itemName=raffazizzi.sxml)
-)  can do schema validation and probably provide tab-complete functionality.
+)  will allow you to do real-time schema validation and will probably provide tab-complete functionality.
 In the long run, this will almost certainly save you a lot of time and frustration.
 
 
