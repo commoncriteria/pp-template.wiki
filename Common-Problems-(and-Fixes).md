@@ -68,7 +68,7 @@ git pull origin master
 ## HTML files missing from _gh-pages_
 This error has occurred when the _output_ directory has its own _.gitignore_ file which includes "*.html" files.
 
-### Project Validates Against the Wrong Schema
+## Project Validates Against the Wrong Schema
 The project's _makefile_, specifically the line
 ```
 include $(TRANS)/...
