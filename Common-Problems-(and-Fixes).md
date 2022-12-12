@@ -65,14 +65,22 @@ git checkout $commit-of-transforms
 git pull origin master
 ```
 
+## HTML files missing from _gh-pages_
+This error has occurred when the _output_ directory has its own _.gitignore_ file which includes "*.html" files.
+
+### Project Validates Against the Wrong Schema
+The project's _makefile_, specifically the line
+```
+include $(TRANS)/...
+```
+determines what kind of document is generated.
+Protection Profiles should include "$(TRANS)/Helper.make", PP-Modules "$(TRANS)/module/Module.make, and PP-Packages "$(TRANS)/package/Package.make".
+
+
+
 ## _error: src refspec master matches more than one_ ##
 This error is probably not your fault. 
 We were testing a couple of different build actions with the Github Pages actions and one of them adds a "master" tag even when there's already a master tag. To fix, run:
 ```
 git tag -d master
 ```
-
-## HTML files missing from _gh-pages_
-This error has occurred when the _output_ directory has its own _.gitignore_ file which includes "*.html" files.
-
-
