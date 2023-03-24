@@ -1,0 +1,68 @@
+== Project's Anatomy
+
+.Directory Listing
+----
+.github/workflows/
+input/
+output/
+diff-archive/
+Dictionary.txt
+README.adoc
+Makefile
+@transforms
+
+----
+
+=== .github/workflows/
+* Contains scripts that github runs when projects are updated.
+* _quick_build.yml_ is really the only one that matters
+** Each branch for each project has one
+** Build script for github triggered on pushes or on 
+** Does all the things a user would do
+*** Build HTMLs
+*** Run diffs
+*** Run checks
+** Does some extra things
+*** Constructs Badges that can be used in Dashboards.
+*** Constructs a mini-dashboard that can be put in a README.adoc by hand
+*** Saves _output_ folder to the _gh-pages_ branch with the name of the branch. 
+*** gh-pages is a special branch in github.com projects that is published to the live directory.
+
+
+=== input/
+* Contains the XML that must be transformed: main documents, TDs (in “tds” directory), ESR xml files. 
+* (default)_docname_ = ${projectname}+”.xml”
+
+=== output/
+* Contains sub-dirctories with files that are not transformed (eg. “images”). 
+* Populated with generated files (HTML, PDF, effective XML files for included projects).
+
+=== diff-archive/
+* Optional
+* Contains HTML files that are diffed, with _make diff_ command
+
+=== Dictionary.txt
+* Whitelisted words, one per line.
+=== README.adoc
+* Front page for a branch. 
+* Front page for the default branch (“master”) is the default for the project.
+* You should copy and paste contents of each branch’s _Minidash.adoc_ (built by QuickBuild) into _README.adoc_
+* Some legacy files still use _README.md_, but AsciiDoc is a better format
+** convert using https://pandoc.org/try/[try pandoc]
+
+=== Makefile
+* Usually pretty tiny.
+* Sets any configuration values that need to deviate from defaults
+* Includes User’s local makefiles
+* Includes Makefiles from transforms.
+* Indicates whether this project is a 
+** PP: $TRANS/Helper.make
+** Module:  $TRANS/module/Module.make
+** Package: $TRANS/package/Package.make
+** cPP: $TRANS/cPP.make
+
+
+
+=== @transforms
+
+
