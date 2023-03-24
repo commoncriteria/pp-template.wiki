@@ -10,13 +10,12 @@ Dictionary.txt
 README.adoc
 Makefile
 @transforms
-
 ----
 
 === .github/workflows/
 * Contains scripts that github runs when projects are updated.
 * _quick_build.yml_ is really the only one that matters
-** Each branch for each project has one
+** Each branch for each project has one (Must be updated by hand)
 ** Build script for github triggered on pushes or on 
 ** Does all the things a user would do
 *** Build HTMLs
@@ -43,6 +42,7 @@ Makefile
 
 === Dictionary.txt
 * Whitelisted words, one per line.
+
 === README.adoc
 * Front page for a branch. 
 * Front page for the default branch (“master”) is the default for the project.
@@ -61,8 +61,32 @@ Makefile
 ** Package: $TRANS/package/Package.make
 ** cPP: $TRANS/cPP.make
 
-
-
 === @transforms
+* Use _https_ link and not _git_ form.
+Use https://github.com/commoncriteria/cloud-ide-tools/blob/master/bin/[push-transforms] 
+if you want to push transforms using _ssh_.
+* Points to a specific version of the 
+https://github.com/commoncriteria/transforms[transforms] 
+subproject
+* Version must be updated automatically:
 
+To update:
 
+.Update Steps
+----
+cd transforms && 
+git pull origin master &&
+cd .. &&
+git commit -m “Updated transforms” -a
+git push
+----
+
+.Editing Transforms Steps
+----
+cd transforms &&
+git checkout master &&
+git pull origin master &&
+EDIT,EDIT,EDIT
+git commit -m "Suitable message" -a
+git push
+----
