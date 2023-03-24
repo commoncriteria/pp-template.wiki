@@ -81,6 +81,87 @@ git commit -m “Updated transforms” -a
 git push
 ----
 
+== _transforms_
+=== Anatomy
+
+dictionaries/
+module/
+package/
+py/
+schemas/
+xsl/
+Helper.make
+Makefile
+README.md
+cPP.make
+
+==== _dictionaries/_
+* Common allowlists
+* Logically separated, but ultimately turned into a single file for spellchecking.
+
+==== wrapper makefiles
+* Files:
+** _package/Package.make_
+** _module/Module.make_
+** _cPP.make_
+* Purpose (smalls)
+** Amends hooks
+** Includes _Helper.make_
+
+==== _Helper.make_
+* Orchestrates the building
+* First part consists of 'hooks'
+* Second part consists of 'targets'
+* Reasonably commented
+
+==== _Makefile_
+* Ignoreable
+* Makes HTML page that displayes some of the boilerplate text that's inserted into PPs
+
+==== _README.md_
+* Front page of transforms subproject
+
+==== _xsl/_
+* add-element-index-as-comments.xsl - Convenience script that adds effective element numbers as comments
+* css-content.xsl - Contains the CSS content used in all the 
+
+* make-ref.xsl
+* pp2table.xsl
+* audit.xsl
+* debug.xsl
+* module2html.xsl
+* ppcommons.xsl
+* esr2html.xsl
+* boilerplates.xml
+* module2sd.xsl
+* sanity_checks.xsl
+* boilerplates.xsl
+* ext-comp-defs.xsl
+* module-commons.xsl
+* SFRs.xml
+* comma-splitter.xsl
+* functions.xsl
+* pp2html.xsl
+* use-case.xsl
+* configannex2html.xsl
+* js-content.xsl
+* pp2simplified.xsl
+
+
+==== _py/_
+Python scripts that do various things
+
+* _anchorize-periods.py_ - Transforms an xHTML document such that each period becomes an anchor so that reviewers can refer and link to specific sentences.
+* _get_spell_allowlist.py_ - Reads in a PP document and outputs an allowlist that contains all the acronyms, components, elements, assumptions, threats, security objectives, and securtiy objectives of the envrionment so that they would not have to be individually added to a project's allowlist.
+* _retrieve-included-docs.py_ - Reads in a PP document and git clones all the natively included documents (i.e. the ones with 'git' tags), corrects to the exact version (i.e. the latest version of a specific branch), and builds an effective document.
+* _bp-documentor.py_ - Ignoreable. Called from transforms' _Makefile_ to build an HTML page that describes boilerplate text inserted into PP documents.
+* _post-process.py_ - Called to fix up all the sequential numbering that is expected in a PP document.
+Also discovers and links keywords that are defined and referenced to the document.
+* _show_xpath.py_ - Test utility that allows users to test their xpath definitions. Usually used when creating TDs.
+* _cc_apply_tds.py_ - Applies TDs to an XML definition of a PP document.
+
+
+
 .Editing Transforms Steps
 ----
 cd transforms &&
