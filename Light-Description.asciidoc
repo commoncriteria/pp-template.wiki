@@ -84,9 +84,11 @@ git push
 == _transforms_
 === Anatomy
 
+.Directory Listing
+----
 dictionaries/
-module/
-package/
+module/Module.make
+package/Package.make
 py/
 schemas/
 xsl/
@@ -94,6 +96,7 @@ Helper.make
 Makefile
 README.md
 cPP.make
+----
 
 ==== _dictionaries/_
 * Common allowlists
