@@ -124,25 +124,64 @@ cPP.make
 ==== _README.md_
 * Front page of transforms subproject
 
+==== schemas/
+
+
+
+
+
+.Directory Listing
+----
+CCModule.rng
+CCPackage.rng
+CCProtectionProfile.rng
+Commons.rng
+ConfigAnnex.rng
+LaxProtectionProfile.rng
+Makefile
+rng-to-html
+SecurityTarget.rng
+Selection.rng
+StrictCommons.rng
+TechnicalDecisions.rng
+
+
+
+   --------    	---------      -------------------        		     
+  |CCModule|   |CCPackage|    |CCProtectionProfile|		     
+   --------    	---------      -------------------        		     
+       |       	      |		       |       	   		     
+       |       	    -------            |
+       ------------|Commons|------------   	     			            
+                    -------         		     		     
+              	       |					     
+              	    ---------        		     		     
+              	   |Selection|			     	     	     
+              	    ---------       		     		     
+
+
+
+
+
 ==== _xsl/_
 
 --------------------------------------------------
-
-				     V 		V      	      V
-				     | 	       	|	      |
-       	       	       	       	     | 	    -----------    ---------  	
-       	       	       	       	     |     |module2html|  |module2sd|  
+											    
+				     V 		V      	      V				    
+				     | 	       	|	      |				    
+       	       	       	       	     | 	    -----------    ---------  			    
+       	       	       	       	     |     |module2html|  |module2sd|  			    
        	       	       	       	     | 	    -----------    ---------   	       	       	       	     
-       	       	       	       	     |     |        |  	    | 	      	  
- 		       	       	     -------    --------------	  
-       	       	       	       	    |pp2html|  |module-commons|
-		   		     -------    --------------        
-				        |         |          
-				    ---------     |    
-       	       	       	       	   |ppcommons|---        	
-		       	       	    ---------
-    _____________________________________|__________________________________  
-   |   	   |   	      |	       	       |       	     | 	       	|	    |	    
+       	       	       	       	     |     |        |  	    | 	      	  		    
+ 		       	       	     -------    --------------	  			    
+       	       	       	       	    |pp2html|  |module-commons|				    
+		   		     -------    --------------        			    
+				        |         |          				    
+				    ---------     |    					    
+       	       	       	       	   |ppcommons|---        				    
+		       	       	    ---------						    
+    _____________________________________|_________________________________________________ 
+   |   	   |   	      |	       	       |       	     | 	       	|	    |	    	   |
  ----- 	 ----- 	 ------------- 	 ------------- 	 ---------   --------  	----------   -------------      
 |audit| |debug| |boilerplaters| |ext-comp-defs| |functions| |use-case| |js-content| |sanity_checks|
  ----- 	 ----- 	 ------------- 	 ------------- 	 ---------   --------  	----------   -------------    
