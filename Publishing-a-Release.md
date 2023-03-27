@@ -1,7 +1,7 @@
 # Branching
 
 Publishing a document is fairly straight-forward and completed using the new QuickBuild Github Action.
-The first you *must* create a dedicated branch for the release.
+The first step is creating a dedicated branch for the release.
 For instance, if you're releasing version 2.0 or a document, you should create a new branch called "release-2.0".
 It's important to include a digit in the branch name, as this is the trigger that tells QuickBuild to create a PDF version
 of the HTML documents.
@@ -33,6 +33,6 @@ in the 'gh-pages' branch of the operatinsystem project.
 The mini-dashboard is called "Minidash.adoc". 
 Click the button labeled 'Raw' and copy all the "long" lines (i.e. those after the line beginning with '8+|' until the line consisting of '|===').
 Then [edit the PP Dashboard](https://github.com/commoncriteria/.github/edit/master/profile/README.adoc), by finding your project within the AsciiDoc table and paste the contents appropriately.
-
+You can also paste this row in the _README.adoc_ in corresponding branch and add it to the row the project's default branches' _README.adoc_.  
 
 
