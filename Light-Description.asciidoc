@@ -132,34 +132,41 @@ cPP.make
 
 .Directory Listing
 ----
-CCModule.rng
-CCPackage.rng
-CCProtectionProfile.rng
-Commons.rng
-ConfigAnnex.rng
-LaxProtectionProfile.rng
-Makefile
-rng-to-html
-SecurityTarget.rng
-Selection.rng
-StrictCommons.rng
-TechnicalDecisions.rng
 
+   --------     -------------------    ---------      
+  |CCModule|   |CCProtectionProfile|  |CCPackage|          
+   --------     -------------------    ---------      	     	   
+       |       	              |        |
+       |       	           --------    | 	
+       ---------------------|Commons|    |   	      				     
+                                   --------    |     
+       	       	                       |        |	       
+ 		        	  -------------        	
+		                 |StrictCommons|       
+               	        	  -------------	      		     
+		 	              |
+                               ---------         		     		     
+              	             |Selection|	      		     	     	      
+                               ---------       		     		     		     
 
-
-   --------    	---------      -------------------        		     
-  |CCModule|   |CCPackage|    |CCProtectionProfile|		     
-   --------    	---------      -------------------        		     
-       |       	      |		       |       	   		     
-       |       	    -------            |
-       ------------|Commons|------------   	     			            
-                    -------         		     		     
-              	       |					     
-              	    ---------        		     		     
-              	   |Selection|			     	     	     
-              	    ---------       		     		     
 
 ----
+
+
+* CCModule.rng             - Top level RelaxNG schema for PP-Modules.
+* CCPackage.rng            - Top level RelaxNG schema for PP-Packages
+* CCProtectionProfile.rng  - Top level RelaxNG schema for PPs
+* Commons.rng              - Schema for lower level mechanisms.
+* ConfigAnnex.rng          - Schema for Configuration Annexes.
+* LaxProtectionProfile.rng - Bar
+* Makefile
+* rng-to-html
+* SecurityTarget.rng
+* Selection.rng
+* StrictCommons.rng
+* TechnicalDecisions.rng   - Schema for Technical Decisions.
+
+
 
 
 
