@@ -62,14 +62,10 @@ Makefile
 ** cPP: $TRANS/cPP.make
 
 === @transforms
-* Use _https_ link and not _git_ form.
-Use https://github.com/commoncriteria/cloud-ide-tools/blob/master/bin/[push-transforms] 
-if you want to push transforms using _ssh_.
 * Points to a specific version of the 
 https://github.com/commoncriteria/transforms[transforms] 
 subproject
-* Version must be updated automatically:
-
+* Each branch must have its version of _tranforms_ updated manually.
 To update:
 
 .Update Steps
@@ -80,6 +76,11 @@ cd .. &&
 git commit -m “Updated transforms” -a
 git push
 ----
+
+* When creating a new project from scratch (and not cloning pp-template), use the _https_ link and not _git_ form.
+* Use https://github.com/commoncriteria/cloud-ide-tools/blob/master/bin/[push-transforms] 
+if you want to push transforms using _ssh_.
+
 
 == _transforms_
 === Anatomy
