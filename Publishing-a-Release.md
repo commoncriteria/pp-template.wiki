@@ -1,9 +1,7 @@
 # Branching
 
-Publishing a document is fairly straight-forward.
-Before NIAP plucks the documents from the main publishing page [main build site](https://commoncriteria.github.io), 
-there's one other action that must be taken:
-you *must* create a dedicated branch for the release.
+Publishing a document is fairly straight-forward and completed using the new QuickBuild Github Action.
+The first you *must* create a dedicated branch for the release.
 For instance, if you're releasing version 2.0 or a document, you should create a new branch called "release-2.0".
 It's important to include a digit in the branch name, as this is the trigger that tells QuickBuild to create a PDF version
 of the HTML documents.
