@@ -34,7 +34,7 @@ QuickBuild pushes all the output files to a directory called
 in the 'gh-pages' branch of the operatinsystem project.
 The mini-dashboard is called "Minidash.adoc". 
 Click the button labeled 'Raw' and copy all the "long" lines (i.e. those after the line beginning with '8+|' until the line consisting of '|===').
-Then [edit to the PP Dashboard](https://github.com/commoncriteria/.github/edit/master/profile/README.adoc), by finding your project within the AsciiDoc table and paste the contents appropriately.
+Then [edit the PP Dashboard](https://github.com/commoncriteria/.github/edit/master/profile/README.adoc), by finding your project within the AsciiDoc table and paste the contents appropriately.
 
 
 
