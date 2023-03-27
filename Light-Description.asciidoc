@@ -244,3 +244,11 @@ EDIT,EDIT,EDIT
 git commit -m "Suitable message" -a
 git push
 ----
+
+== Adding a New Feature
+. Clone the project that needs the new feature
+. If it requires that the XML definition be adjusted add the new XML structures.
+. Tinker with the XSL until it produces the new content that you need.
+. Adjust the Schemas to account for any new XML structures that you need.
+
+
