@@ -135,43 +135,41 @@ cPP.make
        	       	       	       	    |pp2html|  |module-commons|
 		   		     -------    --------------        
 				        |         |          
-				    ---------    |    
+				    ---------     |    
        	       	       	       	   |ppcommons|---        	
 		       	       	    ---------
     _____________________________________|__________________________________  
-   |   	   |   	      |	       	       |       	     | 	       	|	    |	  
- ----- 	 ----- 	 ------------- 	 ------------- 	 ---------   --------  	----------        
-|audit| |debug| |boilerplaters| |ext-comp-defs| |functions| |use-case| |js-content|
- ----- 	 ----- 	 ------------- 	 ------------- 	 ---------   --------  	----------       
-
-
+   |   	   |   	      |	       	       |       	     | 	       	|	    |	    
+ ----- 	 ----- 	 ------------- 	 ------------- 	 ---------   --------  	----------   -------------      
+|audit| |debug| |boilerplaters| |ext-comp-defs| |functions| |use-case| |js-content| |sanity_checks|
+ ----- 	 ----- 	 ------------- 	 ------------- 	 ---------   --------  	----------   -------------    
 
 --------------------------------------------------
 
 
-* add-element-index-as-comments.xsl - Convenience script that adds effective element numbers as comments
+* add-element-index-as-comments.xsl - Unused. Convenience script that adds effective element numbers as comments
 * css-content.xsl - Contains the CSS content used in all the HTML pages. Included by all.
 * make-ref.xsl - Makes references to various items.
 * pp2table.xsl - Creates an HTML page consisting of a table with all the requirements. Maybe out of date.
 * audit.xsl - Creates the audit tables.
 * debug.xsl - Has debug mechanisms in it.
-* module2html.xsl - 
-* ppcommons.xsl
-* esr2html.xsl
-* boilerplates.xml
-* module2sd.xsl
-* sanity_checks.xsl
-* boilerplates.xsl
-* ext-comp-defs.xsl
-* module-commons.xsl
-* SFRs.xml
-* comma-splitter.xsl
-* functions.xsl
-* pp2html.xsl
-* use-case.xsl
-* configannex2html.xsl
-* js-content.xsl
-* pp2simplified.xsl
+* module2html.xsl - Creates the main document for PP-Modules
+* ppcommons.xsl - Contains a bunch of templates for transforms.
+* esr2html.xsl - Transforms an ESR xml to HTML.
+* boilerplates.xml - Contains XML snippets that define boilerplate language.
+* module2sd.xsl - Transforms a Module XMl definition to a supporting document.
+* sanity_checks.xsl - Tests for common mistakes.
+* boilerplates.xsl -  Contains templates with boilerplate language.
+* ext-comp-defs.xsl - Templates for Extended Component Definitions.
+* module-commons.xsl - Contains templates common to main PP-Module documents and SDs.
+* SFRs.xml - Unused. Meant to contain common SFR defiitions.
+* comma-splitter.xsl - Unused. Splits based on comma
+* functions.xsl - Contains basic functions.
+* pp2html.xsl - Transforms PP XML definitions to PP HTML documents.
+* use-case.xsl - Contains templates to handle use-cases.
+* configannex2html.xsl - Transforms a configuration annex to HTML documents.
+* js-content.xsl - Contains templates with common JavaScript
+* pp2simplified.xsl - Unused. Transforms PP XML to Simple HTML document.
 
 
 ==== _py/_
