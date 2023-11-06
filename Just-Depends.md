@@ -7,6 +7,10 @@ It's a _depends_ element followed by a number of arbitrarily named attributes.
 In other words, the names _depends_ attributes generally don't matter 
 (with the notable exception of 'id'. The _id_ attribute is special so don't use it in depends elements).
 The values of the attributes should correspond to the IDs the that the larger element is dependent on.
+
+A _depends_ element may also be empty to indicate that the containing element is optional. This generally 
+makes sense only for SFRs.
+
 For example suppose the following module had the following characteristics:
 
 ```xml
