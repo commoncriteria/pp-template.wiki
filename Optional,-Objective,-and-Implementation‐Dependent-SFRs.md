@@ -74,11 +74,11 @@ For example:
      
 In the generated html document the feature section should look like this:
 
-Picture coming.
+![Example of a feature definition section](https://github.com/commoncriteria/pp-template/blob/master/wiki-images/feature-example.bmp)
  
 And the requirement should appear in Appendix A.3 looking something like this:
 
-Picture coming.
+![Example of an implementation-dependent SFR](https://github.com/commoncriteria/pp-template/blob/master/wiki-images/bluetooth-example.bmp)
  
 To test this capability in a PP before it is merged into the master transforms, pull the “features-update” branch of transforms into your project.
 
