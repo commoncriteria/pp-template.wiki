@@ -14,7 +14,7 @@
 Appendix A.1 “Strictly Optional Requirements” should contain only SFRs that are truly optional. This means that the claiming of the requirement by the ST Author is completely optional whether or not the TOE implements the capability addressed by the requirement. The conformance of the TOE to the PP or Module is not affected if the requirement is not claimed.
 
 In XML, a component is marked as optional by including the attribute status=”optional” in the f-component element. This is not necessary if the
-SFR is within the ```xml <opt-sfrs>``` section of a PP-Module. 
+SFR is within the ```<opt-sfrs>``` section of a PP-Module. 
 
 ```xml
 
@@ -22,15 +22,15 @@ SFR is within the ```xml <opt-sfrs>``` section of a PP-Module.
 
 ```
 
-If an SFR is both selection-based and optional, its status should be set to sel-based and it should include the dependency <depends><optional/></depends> in addition to the dependencies for the selection.
+If an SFR is both selection-based and optional, its status should be set to sel-based and it should include the dependency ```<depends><optional/></depends>``` in addition to the dependencies for the selection.
 
-If an SFR is both implementation-dependent and optional, its status should be set to feat-based and it should include the <optional/> dependency in addition to the dependencies for the feature.
+If an SFR is both implementation-dependent and optional, its status should be set to feat-based and it should include the ```<optional/>``` dependency in addition to the dependencies for the feature.
 
-If an SFR is somehow selection-based, implementation-dependent, and optional, then the status should be set to sel-based, and both the <optional/> dependency and a dependency on the feature should be included along with the dependencies on the selection.
+If an SFR is somehow selection-based, implementation-dependent, and optional, then the status should be set to sel-based, and both the ```<optional/>``` dependency and a dependency on the feature should be included along with the dependencies on the selection.
 
 ## Objective SFRs
 
-Appendix A.2 contains Objective SFRs. Objective SFRs are truly optional SFRs, but there is an intent that they will become mandatory SFRs in the future. In XML, they are indicated in a similar manner as are Optional requirements, or can be within the <obj-sfrs> section of a PP-Module:
+Appendix A.2 contains Objective SFRs. Objective SFRs are truly optional SFRs, but there is an intent that they will become mandatory SFRs in the future. In XML, they are indicated in a similar manner as are Optional requirements, or can be within the ```<obj-sfrs>``` section of a PP-Module:
 
 ```xml
    <f-component cc-id="fia_wht_ext.4" id="fc-fia-wht-ext-4" name="Whatever" status="objective">
@@ -42,7 +42,7 @@ A requirement cannot be both selection-based and objective, or both implementati
 
 CC:2022 permits a type of “optional” SFR that must be claimed if the TOE implements a specified product feature. NIAP calls these “implementation-dependent SFRs,” or “feature-based SFRs.” Although these requirements are specified in Appendix A with the other optional requirements, they are not actually optional. The ST Author must claim them if the TOE implements the associated technology or feature. These requirements appear in Appendix A.3.
 
-We are in the process of changing the way these requirements are specified in XML. Currently, features are defined using an <implements> tag near the end of the XML document between the last appendix and the bibliography. We are moving this tag to a section within the introduction. Feature descriptions should now appear somewhere in Section 1, preferably near the Use Cases section, if there is one.
+We are in the process of changing the way these requirements are specified in XML. Currently, features are defined using an ```<implements>``` tag near the end of the XML document between the last appendix and the bibliography. We are moving this tag to a section within the introduction. Feature descriptions should now appear somewhere in Section 1, preferably near the Use Cases section, if there is one.
 
 For example:
 
@@ -58,8 +58,8 @@ For example:
 </section>
 ```
 
-The <implements> element can contain one or more <feature> elements. Requirements that are dependent on a feature are indicated by including the status=”feat-based” attribute in the f-component and a dependency on the feature. Implementation-dependent SFRs may also appear in the <impl-dep-sfrs>
-section of a PP-Module.
+The ```<implements>``` element can contain one or more ```<feature>``` elements. Requirements that are dependent on a feature are indicated by including the ```status=”feat-based”``` attribute in the f-component and a dependency on the feature. Implementation-dependent SFRs may also appear in the
+```<impl-dep-sfrs>``` section of a PP-Module.
 
 For example:
 
@@ -81,9 +81,9 @@ To test this capability in a PP before it is merged into the master transforms, 
 
 If an SFR is both selection-based and implementation-dependent, its status should be set to sel-based and it should include a dependency on the feature, along with the dependency on the selection.
 
-If an SFR is both implementation-dependent and optional, its status should be set to feat-based and it also should include the <optional/> dependency along with the dependency on the feature.
+If an SFR is both implementation-dependent and optional, its status should be set to feat-based and it also should include the ```<optional/>``` dependency along with the dependency on the feature.
 
-If an SFR is somehow selection-based, implementation-dependent, and optional, then the status should be set to sel-based, and both the <optional/> dependency and a dependency on the feature should be included along with the dependency on the selection.
+If an SFR is somehow selection-based, implementation-dependent, and optional, then the status should be set to sel-based, and both the ```<optional/>``` dependency and a dependency on the feature should be included along with the dependency on the selection.
 
 ## Summary
 
