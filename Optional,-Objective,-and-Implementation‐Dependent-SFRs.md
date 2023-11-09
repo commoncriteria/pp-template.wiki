@@ -1,7 +1,7 @@
 # How to use them in Protection Profiles, Packages, and Modules
 
 ## BLUF
-6 November 2023
+9 November 2023
 
 1. In NIAP PPs, cPPs, Functional Packages, and PP-Modules, all “optional” requirements should appear in Appendix A “Optional SFRs.” But some of these SFRs are more optional than others, so it is important to classify your SFRs correctly. This is the case whether or not you are developing in XML.
 
@@ -14,7 +14,7 @@
 Appendix A.1 “Strictly Optional Requirements” should contain only SFRs that are truly optional. This means that the claiming of the requirement by the ST Author is completely optional whether or not the TOE implements the capability addressed by the requirement. The conformance of the TOE to the PP or Module is not affected if the requirement is not claimed.
 
 In XML, a component is marked as optional by including the attribute status=”optional” in the f-component element. This is not necessary if the
-SFR is within the <opt-sfrs> section of a PP-Module. 
+SFR is within the ```xml <opt-sfrs>``` section of a PP-Module. 
 
 ```xml
 
