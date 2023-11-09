@@ -11,7 +11,7 @@ Optional SFRs are claimed at the option of the ST Author. There is no impact on 
 Objective SFRs are optional requirements that are slated to become mandatory in the future. As with optional requirements, there is no penalty for failing to claim an Objective requirement. Objective SFRs generally appear in Appendix A.2 of NIAP PPs and PP-Modules.
 
 ## Implementation-dependent SFRs
-The CC:2022 lists Implementation-dependent SFRs as a type of optional SFR, though they are, in fact, not optional. Implementation=dependent SFRs are linked to a product feature. If the TOE implements the feature, then the SFR must be claimed. Implementation-dependent SFRs generally appear in Appendix A.3 of NIAP PPs and PP-Modules.
+The CC:2022 lists Implementation-dependent SFRs as a type of optional SFR, though they are, in fact, not optional. Implementation-dependent SFRs are linked to a product feature. If the TOE implements the feature, then the SFR must be claimed. Implementation-dependent SFRs generally appear in Appendix A.3 of NIAP PPs and PP-Modules.
 
 ## Selection-based SFRs
 As the name suggests, the Selection-based SFRs must be claimed if the ST Author makes one or more selections. But it's not that simple. SFRs should also be classified as selection-based if their claiming depends on a use-case or on the inclusion of another SFR. Selection-based SFRs appear in Appendix B.
