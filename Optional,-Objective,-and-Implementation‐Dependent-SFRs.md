@@ -58,7 +58,8 @@ For example:
 </section>
 ```
 
-The <implements> element can contain one or more <feature> elements. Requirements that are dependent on a feature are indicated by including the status=”feat-based” attribute in the f-component and a dependency on the feature.
+The <implements> element can contain one or more <feature> elements. Requirements that are dependent on a feature are indicated by including the status=”feat-based” attribute in the f-component and a dependency on the feature. Implementation-dependent SFRs may also appear in the <impl-dep-sfrs>
+section of a PP-Module.
 
 For example:
 
