@@ -1,13 +1,13 @@
 # How to use them in Protection Profiles, Packages, and Modules
 
 ## BLUF
-9 November 2023
+13 November 2023
 
 1. In NIAP PPs, cPPs, Functional Packages, and PP-Modules, all “optional” requirements should appear in Appendix A “Optional SFRs.” But some of these SFRs are more optional than others, so it is important to classify your SFRs correctly. This is the case whether or not you are developing in XML.
 
 2. The way we specify product features and implementation-dependent SFRs in XML is changing. If you have implementation-dependent SFRs, you will need to make changes to conform with the schema changes (see below). Use the “features-update” branch of transforms to test your changes. These schema changes will be merged into the master branch “soon.” These changes do not apply to SFRs in the Additional SFRs section for a base PP in PP-Modules.
 
-3. Additional changes to the PP-Module schema are upcoming. These changes will allow SFRs in the Additional SFRs section for a base PP to be optional, objective, or implementation-dependent. Currently the XML schema supports only mandatory requirements in the Additional SFRs section.
+3. Additional changes to the PP-Module schema are in progress. These changes will allow SFRs in the Additional SFRs section for a base PP to be optional, objective, or implementation-dependent. Currently the XML schema supports only mandatory requirements in the Additional SFRs section. These changes are currently being implemented in the "module-reform" branch of transforms.
 
 ## Optional SFRs
 
