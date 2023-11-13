@@ -28,6 +28,8 @@ If an SFR is both implementation-dependent and optional, its status should be se
 
 If an SFR is somehow selection-based, implementation-dependent, and optional, then the status should be set to sel-based, and both the ```<optional/>``` dependency and a dependency on the feature should be included along with the dependencies on the selection.
 
+It doesn't hurt to add the ```<optional/>``` dependency if it is not needed.
+
 ## Objective SFRs
 
 Appendix A.2 contains Objective SFRs. Objective SFRs are truly optional SFRs, but there is an intent that they will become mandatory SFRs in the future. In XML, they are indicated in a similar manner as are Optional requirements, or can be within the ```<obj-sfrs>``` section of a PP-Module:
@@ -36,7 +38,11 @@ Appendix A.2 contains Objective SFRs. Objective SFRs are truly optional SFRs, bu
    <f-component cc-id="fia_wht_ext.4" id="fc-fia-wht-ext-4" name="Whatever" status="objective">
 ```
 
-A requirement cannot be both selection-based and objective, or both implementation-dependent and objective.
+A requirement cannot be both selection-based and objective.
+
+If an SFR is both objective and implementation-dependent, its status should be set to feat-based and it should include the ```<objective/>``` dependency in addition to the dependencies for the feature.
+
+It doesn't hurt to add the ```<objective/>``` dependency if it is not needed.
 
 ## Implementation-Dependent SFRs
 
@@ -79,9 +85,13 @@ And the requirement should appear in Appendix A.3 looking something like this:
  
 To test this capability in a PP before it is merged into the master transforms, pull the “features-update” branch of transforms into your project.
 
+To test this capability in a PP-Module before it is merged into the master transforms, pull the "module-reform" branch of transforms into your project. But keep in mind that this branch is actively being changed.
+
 If an SFR is both selection-based and implementation-dependent, its status should be set to sel-based and it should include a dependency on the feature, along with the dependency on the selection.
 
 If an SFR is both implementation-dependent and optional, its status should be set to feat-based and it also should include the ```<optional/>``` dependency along with the dependency on the feature.
+
+If an SFR is both implementation-dependent and objective, its status should be set to feat-based and it should include the ```<objective/>``` dependency in addition to the dependencies for the feature.
 
 If an SFR is somehow selection-based, implementation-dependent, and optional, then the status should be set to sel-based, and both the ```<optional/>``` dependency and a dependency on the feature should be included along with the dependency on the selection.
 
