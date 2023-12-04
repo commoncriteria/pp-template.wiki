@@ -32,7 +32,7 @@ A cPP is the same, except it uses the ```<cPP>``` tag rather then ```<PP>```.
 
 * [PP Reference Section](https://github.com/commoncriteria/pp-template/wiki/PP-Reference-Section)
 * [Revision History](https://github.com/commoncriteria/pp-template/wiki/Revision-History)
-* Included Packages
+* [Included Packages](https://github.com/commoncriteria/pp-template/wiki/Included-Packages)
 * Introduction
 * Conformance Claims
 * Security Problem Description
