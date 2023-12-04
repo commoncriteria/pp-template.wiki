@@ -24,7 +24,7 @@ A cPP is the same, except it uses the ```<cPP>``` tag rather then ```<PP>```.
     boilerplate="yes"                                  # Whether to use boilerplate text by default (can be disabled in sections)
     short="Wid">                                       # A short name for the PP (e.g. App or MDF)
 
-    ...The entire PP...
+    ...PP Body...
 	
 </PP>
 ```
@@ -32,6 +32,7 @@ A cPP is the same, except it uses the ```<cPP>``` tag rather then ```<PP>```.
 
 * PP Reference Section
 * Revision History
+* Included Packages
 * Introduction
 * Conformance Claims
 * Security Problem Description
