@@ -1,6 +1,6 @@
-## Outline of a Valid Protection Profile
-
 4 December 2023
+
+## Outline of a Valid Protection Profile
 
 Structure of the XML code for a NIAP protection Profile.
 
