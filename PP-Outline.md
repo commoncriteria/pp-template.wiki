@@ -2,7 +2,7 @@
 
 ## Outline of a Valid Protection Profile
 
-Structure of the XML code for a NIAP protection Profile.
+Structure of the XML code for a NIAP Protection Profile (or cPP).
 
 The first thing in the file is some XML magic that makes it all work.  
 
@@ -13,7 +13,7 @@ The first thing in the file is some XML magic that makes it all work.
 ```
 
 The rest of the file consists of a single ```<PP>``` element that contains all the XML to generate the Protection Profile.
-A cPP is the same, except it uses the ```<cPP>``` tag rather then ```<PP>```.
+If this is a cPP, the first element inside the ```<PP>``` element must be an empty ```<cPP/>``` element.
 
 ```xml
 <PP xmlns="https://niap-ccevs.org/cc/v1"
@@ -23,6 +23,8 @@ A cPP is the same, except it uses the ```<cPP>``` tag rather then ```<PP>```.
     target-products="Widgets"                          # Plural name of the TOE product (optional)
     boilerplate="yes"                                  # Whether to use boilerplate text by default (can be disabled in sections)
     short="Wid">                                       # A short name for the PP (e.g. App or MDF)
+
+    <cPP/>                                             # This must be here if this is a cPP. It must not be here if it is not.
 
     ...PP Body...
 	
