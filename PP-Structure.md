@@ -30,7 +30,7 @@ If this is a cPP, the first element inside the ```<PP>``` element must be an emp
 ```
 ### Outline of the PP Body
 
-* [PP Reference Section](https://github.com/commoncriteria/pp-template/wiki/PP-Reference-Section)
+* [PP Reference](https://github.com/commoncriteria/pp-template/wiki/PP-Reference)
 * [Revision History](https://github.com/commoncriteria/pp-template/wiki/Revision-History)
 * [Included Packages](https://github.com/commoncriteria/pp-template/wiki/Included-Packages)
 * [Modules](https://github.com/commoncriteria/pp-template/wiki/PP-Outline-%E2%80%90-Modules)
