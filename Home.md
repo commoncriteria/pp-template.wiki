@@ -11,7 +11,7 @@ Welcome to the PP Developers Wiki.
 * [Introduction](https://github.com/commoncriteria/pp-template/wiki/Introduction-Section)
  * * [Terminology Sections](https://github.com/commoncriteria/pp-template/wiki/Terminology-Sections)
  * * [Use Cases Section](https://github.com/commoncriteria/pp-template/wiki/Use-Cases-Section)
- * * Platforms
+ * * [Platforms Declaration](https://github.com/commoncriteria/pp-template/wiki/Platforms-Declaration)
  * * Features
  * * Other Introductory Sections
 
