@@ -5,7 +5,7 @@ Welcome to the PP Developers Wiki.
 [Overall Structure of a Protection Profile](https://github.com/commoncriteria/pp-template/wiki/PP-Structure)
 * [PP Reference](https://github.com/commoncriteria/pp-template/wiki/PP-Reference)
 * [Revision History](https://github.com/commoncriteria/pp-template/wiki/Revision-History)
-* Included Packages
+* [Included Packages](https://github.com/commoncriteria/pp-template/wiki/Included-Packages)
 * Modules
 * PP Preferences
 * Introduction
