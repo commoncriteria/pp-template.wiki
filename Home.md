@@ -3,7 +3,7 @@ Welcome to the PP Developers Wiki.
 # Parts of a Protection Profile
 
 [Overall Structure of a Protection Profile](https://github.com/commoncriteria/pp-template/wiki/PP-Structure)
-* PP Reference
+* [PP Reference](https://github.com/commoncriteria/pp-template/wiki/PP-Reference)
 * Revision History
 * Included Packages
 * Modules
