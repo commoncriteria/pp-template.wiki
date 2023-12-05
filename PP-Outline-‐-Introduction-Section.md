@@ -117,9 +117,9 @@ The PP Author needs to create a section for the Use Cases. A complete Use Case s
             <ref-id>sel-fpt-php-3</ref-id> 
           </config>
         </usecase>
+            .
+            .
       </usecases>
-          .
-          .
     </section>
 ```
 
