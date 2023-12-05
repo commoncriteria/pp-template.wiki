@@ -1,8 +1,6 @@
-4 December 2023
+5 December 2023
 
-## Outline of a Valid Protection Profile
-
-Structure of the XML code for a NIAP Protection Profile (or cPP).
+## Structure of the XML code for a Valid NIAP Protection Profile (or cPP)
 
 The first thing in the file is some XML magic that makes it all work.  
 
