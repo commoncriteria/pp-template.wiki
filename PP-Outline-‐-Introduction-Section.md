@@ -35,7 +35,7 @@ Generally, sections in the Introduction can cover any topic and contain arbitrar
 ```
 The _id_ attribute must be unique within the XML document. 
 
-Some sections have predefined titles. And some predefined sections are automatically populated with boilerplate text. Use the _boilerplate_ attribute to turn off the auto generation if you prefer to write your own. The default value is "yes" if the attribute is not included. In the Introduction, the only predefined section is the Use Cases section (see below).
+Some sections have predefined titles. And some predefined sections are automatically populated with boilerplate text. Use the _boilerplate_ attribute to turn off the auto generation if you prefer to write your own. The default value is "yes" if the attribute is not included. 
 
 ## Terminology Sections
 
