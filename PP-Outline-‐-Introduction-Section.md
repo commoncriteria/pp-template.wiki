@@ -53,7 +53,7 @@ The XML includes a terminology section under the ```<tech-terms>``` tag. From th
   </tech-terms>
 ```
 
-As shown above, the ```<term>``` element can take two attributes, _full_ and _abbr_. The value of _full_ is the term being defined. The value of _abbr_ is the abbreviation for the term, if any. If contents of the ```<term>``` element is the definition for the term. If there is an _abbr_ attribute, the term and abbreviation will appear in the Acronyms appendix, which is generally the second-to-last appendix in the document.
+As shown above, the ```<term>``` element can take two attributes, _full_ and _abbr_. The value of _full_ is the term being defined. The value of _abbr_ is the abbreviation for the term, if any. The contents of the ```<term>``` element is the definition for the term. If there is an _abbr_ attribute, the term and abbreviation will appear in the Acronyms appendix, which is generally the second-to-last appendix in the document. If the ```<term>``` element has no contents (only _full_ and _abbr_ attributes), then the term will appear in the Acronyms appendix, but not in the terms section of the generated document. 
 
 If there are boilerplate CC Terms that you do not want to appear in your document you can suppress them using the ```<suppress>``` tag at the beginning of the terms list. For example,
 
