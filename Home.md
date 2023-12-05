@@ -1,6 +1,12 @@
 Welcome to the PP Developers Wiki.
 
-# Protection Profiles
+# Parts of a Protection Profile
+
+
+# Common Issues
+
+* Classifying SFRs as Mandatory, Selection-based, etc.
+* Optional, Objective, and Implementation-dependent SFRs
 
 
 
