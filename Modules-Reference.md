@@ -1,8 +1,8 @@
-4 December 2023
+5 December 2023
 
 The modules section allows the specification of the PP Modules that the PP or cPP may be included with in a PP Configuration.
 
-Although this section is allowed by the schema, modern PPs should not include it as it is used to provide references to documents that should not be referenced from within the body of a PP. 
+Although this section is allowed by the schema, modern PPs should not use it as it is used to provide references to documents that should not be referenced from within the body of a PP. 
 
 In the future, this section might be revived as used to provide input for the Conformance Claims section. In fact, it could be used for this now, but it isn't.
 
