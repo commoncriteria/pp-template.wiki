@@ -6,7 +6,7 @@ Welcome to the PP Developers Wiki.
 # Common Issues
 
 * Classifying SFRs as Mandatory, Selection-based, etc.
-* Optional, Objective, and Implementation-dependent SFRs
+* [Optional, Objective, and Implementation-dependent SFRs](https://github.com/commoncriteria/pp-template/wiki/Optional,-Objective,-and-Implementation%E2%80%90Dependent-SFRs)
 
 
 
