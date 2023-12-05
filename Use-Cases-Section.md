@@ -19,6 +19,8 @@ a config element might contain
 ```
 where _sel-fcs-cop-1-aes-cbc-128_ is an identifier associated with a selection elsewhere in the document.
 
+The ```<config>``` element is optional. If it is not included, then the use cases are just words that appear in the document and have no effect on ST claims.
+
 The PP Author needs to create a section for the Use Cases. A complete Use Case section could look something like this.
 
 ```xml
