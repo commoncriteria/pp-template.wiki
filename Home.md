@@ -2,6 +2,8 @@ Welcome to the PP Developers Wiki.
 
 # Parts of a Protection Profile
 
+PP Structure
+
 
 # Common Issues
 
