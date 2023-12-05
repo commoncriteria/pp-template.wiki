@@ -36,13 +36,16 @@ Welcome to the PP Developers Wiki.
 * Appendix: Acronyms
 * Appendix: Bibliography
 
-
-
-
 # Common Issues
 
 * [Classifying SFRs as Mandatory, Selection-based, etc.](https://github.com/commoncriteria/pp-template/wiki/Classifying-SFRs-as-Mandatory,-Selection%E2%80%90based,-etc.)
 * [Optional, Objective, and Implementation-dependent SFRs](https://github.com/commoncriteria/pp-template/wiki/Optional,-Objective,-and-Implementation%E2%80%90Dependent-SFRs)
+
+# PP Primitives
+
+* Selections and Assignments
+* Components and Elements
+* Dependencies
 
 # Old Information
 
