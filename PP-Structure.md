@@ -33,7 +33,7 @@ If this is a cPP, the first element inside the ```<PP>``` element must be an emp
 * [PP Reference](https://github.com/commoncriteria/pp-template/wiki/PP-Reference)
 * [Revision History](https://github.com/commoncriteria/pp-template/wiki/Revision-History)
 * [Included Packages](https://github.com/commoncriteria/pp-template/wiki/Included-Packages)
-* [Modules](https://github.com/commoncriteria/pp-template/wiki/PP-Outline-%E2%80%90-Modules)
+* [Modules Reference](https://github.com/commoncriteria/pp-template/wiki/Modules-Reference)
 * [PP Preferences](https://github.com/commoncriteria/pp-template/wiki/PP-Preferences)
 * Introduction
 * Conformance Claims
