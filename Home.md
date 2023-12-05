@@ -9,7 +9,8 @@ Welcome to the PP Developers Wiki.
 * [Modules Reference](https://github.com/commoncriteria/pp-template/wiki/Modules-Reference)
 * [PP Preferences](https://github.com/commoncriteria/pp-template/wiki/PP-Preferences)
 * [Introduction](https://github.com/commoncriteria/pp-template/wiki/Introduction-Section)
- * * Use Cases
+ * * Terminology Section
+ * * [Use Cases Section](https://github.com/commoncriteria/pp-template/wiki/Use-Cases-Section)
  * * Platforms
  * * Features
  * * Other Introductory Sections
