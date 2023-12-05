@@ -6,7 +6,7 @@ Each PP must contain an Introduction section that is fairly open form, but must 
 * CC Terms (auto-generated)
 * Technology Terms
 * Other sections (optional)
-* Use cases section (optional)
+* Use Cases section (optional)
 * Other sections (optional)
 
 Sections that should be included in the Introduction include:
