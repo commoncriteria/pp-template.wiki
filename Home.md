@@ -2,7 +2,7 @@ Welcome to the PP Developers Wiki.
 
 # Parts of a Protection Profile
 
-PP Structure
+## [PP Structure](https://github.com/commoncriteria/pp-template/wiki/PP-Structure)
 
 
 # Common Issues
