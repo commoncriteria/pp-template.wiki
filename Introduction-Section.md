@@ -11,7 +11,7 @@ Each PP must contain an Introduction section that is fairly open form, but must 
 Sections that should be included in the Introduction include:
 * Compliant Targets of Evaluation
 * TOE Boundary
-* Platforms (if EAs depend on platform, e.g. Application PP)
+* [Platforms Declaration (if EAs depend on platform, e.g. Application PP)](https://github.com/commoncriteria/pp-template/wiki/Platforms-Declaration)
 * Features (if there are implementation-dependent requirements)
 
 The PP Author can include as many sections as are needed.
