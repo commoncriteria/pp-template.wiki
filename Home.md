@@ -6,7 +6,7 @@ Welcome to the PP Developers Wiki.
 * [PP Reference](https://github.com/commoncriteria/pp-template/wiki/PP-Reference)
 * [Revision History](https://github.com/commoncriteria/pp-template/wiki/Revision-History)
 * [Included Packages](https://github.com/commoncriteria/pp-template/wiki/Included-Packages)
-* Modules
+* [Modules Reference](https://github.com/commoncriteria/pp-template/wiki/Modules-Reference)
 * PP Preferences
 * Introduction
 ** Use Cases
