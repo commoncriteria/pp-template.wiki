@@ -13,11 +13,9 @@ or
 ```
 
 According to CC:2022 (Part 1, Annex E), the Conformance Claims section:
-
+```
  a) shall state the edition of the relevant parts of the CC to which the PP claims conformance;
-
  b) shall describe the conformance to CC Part 2 as either:
- 
      — “_CC Part 2 conformant_”;
     A PP is CC Part 2 conformant if all SFRs in that PP are based only upon functional
     components in CC Part 2; or
@@ -31,6 +29,7 @@ According to CC:2022 (Part 1, Annex E), the Conformance Claims section:
       — “_CC Part 3 extended_”.
     A PP is CC Part 3 extended if at least one SAR in that PP is not based upon assurance
     components in CC Part 3;
+```
 
 This can be done as follows:
 ```xml
