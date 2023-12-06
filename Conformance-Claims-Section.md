@@ -5,7 +5,7 @@ The Conformance Claims section is used to express the linkages between the Prote
 The Conformation Claims section can be defined in one of two ways:
 
 ```xml
-  <section title="Conformance Claims" id="sec-unique-id">
+  <section title="Conformance Claims" id="sec-unique-id" boilerplate="no">
 ```
 or
 ```xml
