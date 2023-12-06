@@ -12,6 +12,8 @@ or
   <sec:Conformance_Claims>
 ```
 
+The Conformance Claims section should include five sub-sections: CC Conformance Claims, PP Claims, Package Claims, Conformance Claim Rationale, and Conformance Statement. 
+
 ### CC Conformance Claims
 According to CC:2022 (Part 1, Annex E), the Conformance Claims section:
 ```
@@ -165,5 +167,5 @@ Section 10.8.2 of CC:2022 Part 1 Release 1 requires that the conformance stateme
    evaluation methods and evaluation activities. This reference may be to the document
    containing the PP or to one or more separate documents.
 ```
-Evaluation methods is a new construct in CC:2022 that allows EAs to be collected and published as separate documents that can be included by reference into PPs. It is not clear whether any of these even exist. 
+Evaluation methods is a new construct in CC:2022 that allows EAs to be collected and published as separate documents that can be included by reference into PPs. It is not clear whether any of these even exist. In the unlikely event that any of these are used by a NIAP PP, a statement would probably be included in the Conformance Statement. 
 
