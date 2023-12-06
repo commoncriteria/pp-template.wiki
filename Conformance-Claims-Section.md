@@ -15,7 +15,7 @@ or
 The Conformance Claims section should include five sub-sections: CC Conformance Claims, PP Claims, Package Claims, Conformance Claim Rationale, and Conformance Statement. 
 
 ### CC Conformance Claims
-According to CC:2022 (Part 1, Annex E), the Conformance Claims section:
+According to CC:2022 (Part 1, Section 11), the Conformance Claims section:
 ```
  a) shall state the edition of the relevant parts of the CC to which the PP claims conformance;
  b) shall describe the conformance to CC Part 2 as either:
@@ -110,8 +110,14 @@ Typically, the package claims are presented in NIAP PPs something like this:
     The conformance claim rationale describes the reasons and the logical basis for the authors
     choice of conformance claims and statement.
 ```
-This should be boilerplate text, but no existing NIAP PP include a Conformance Claim Rationale in the Conformance Claims Section.
- 
+This is new in CC:2022, so there is no example for this claim. This should be boilerplate text.
+```xml
+      <cclaim name="Conformance Claim Rationale">
+        <description> 
+          Blah blah blah.
+        </description>
+      </cclaim>
+```
 
 ### Conformance Statement
 ```
