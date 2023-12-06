@@ -16,17 +16,17 @@ According to CC:2022 (Part 1, Annex E), the Conformance Claims section:
 ```
  a) shall state the edition of the relevant parts of the CC to which the PP claims conformance;
  b) shall describe the conformance to CC Part 2 as either:
-     — “_CC Part 2 conformant_”;
+     — “CC Part 2 conformant”;
     A PP is CC Part 2 conformant if all SFRs in that PP are based only upon functional
     components in CC Part 2; or
-      — “_CC Part 2 extended_”.
+      — “CC Part 2 extended”.
     A PP is CC Part 2 extended if at least one SFR in that PP is not based upon functional
     components in CC Part 2;
  c) shall describe the conformance to CC Part 3 as either;
-      — “_CC Part 3 conformant_”;
+      — “CC Part 3 conformant”;
     A PP is CC Part 3 conformant if all SARs in that PP are based only upon assurance
     components in CC Part 3; or
-      — “_CC Part 3 extended_”.
+      — “CC Part 3 extended”.
     A PP is CC Part 3 extended if at least one SAR in that PP is not based upon assurance
     components in CC Part 3;
 ```
