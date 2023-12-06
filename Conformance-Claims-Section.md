@@ -2,7 +2,7 @@
 
 The Conformance Claims section is used to express the linkages between the Protection Profile and the Common Criteria. Eventually this section should be automatically generated from XML data structures (for example, the ```<included-packages>``` and ```<modules>``` elements). But for the time being, the simplest thing is to write this as free text within the Conformance Claims section, or as a series of  ```<cclaim>``` elements containing ```<description>``` elements with free HTML text.
 
-The Conformation Claims section can be defined in one of two ways:
+The Conformance Claims section can be defined in one of two ways:
 
 ```xml
   <section title="Conformance Claims" id="sec-unique-id" boilerplate="no">
@@ -15,8 +15,10 @@ or
 According to CC:2022 (Part 1, Annex E), the Conformance Claims section:
 
  a) shall state the edition of the relevant parts of the CC to which the PP claims conformance;
+
  b) shall describe the conformance to CC Part 2 as either:
-      — “_CC Part 2 conformant_”;
+ 
+     — “_CC Part 2 conformant_”;
     A PP is CC Part 2 conformant if all SFRs in that PP are based only upon functional
     components in CC Part 2; or
       — “_CC Part 2 extended_”.
