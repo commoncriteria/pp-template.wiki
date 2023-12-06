@@ -13,7 +13,7 @@ Welcome to the PP Developers Wiki.
 * * [Use Cases Section](https://github.com/commoncriteria/pp-template/wiki/Use-Cases-Section)
 * * [Platforms Declaration](https://github.com/commoncriteria/pp-template/wiki/Platforms-Declaration)
 * * [Features Declaration](https://github.com/commoncriteria/pp-template/wiki/Features-Declaration)
-* * Other Introductory Sections
+* * [Other Introductory Sections](https://github.com/commoncriteria/pp-template/wiki/Other-Introductory-Sections)
 * Conformance Claims Section
 * Security Problem Description Section
 * * Threats
