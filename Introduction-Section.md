@@ -6,7 +6,7 @@ Each PP must contain an Introduction section that is fairly open form, but must 
 * [Terminology Sections (CC Terms and Tech Terms)](https://github.com/commoncriteria/pp-template/wiki/Terminology-Sections)
 * Other sections (optional)
 * [Use Cases (optional)](https://github.com/commoncriteria/pp-template/wiki/Use-Cases-Section)
-* Other sections (optional)
+* [Other sections (optional)](https://github.com/commoncriteria/pp-template/wiki/Other-Introductory-Sections)
 
 Sections that should be included in the Introduction include:
 * Compliant Targets of Evaluation
