@@ -14,7 +14,7 @@ Welcome to the PP Developers Wiki.
 * * [Platforms Declaration](https://github.com/commoncriteria/pp-template/wiki/Platforms-Declaration)
 * * [Features Declaration](https://github.com/commoncriteria/pp-template/wiki/Features-Declaration)
 * * [Other Introductory Sections](https://github.com/commoncriteria/pp-template/wiki/Other-Introductory-Sections)
-* Conformance Claims Section
+* [Conformance Claims Section](https://github.com/commoncriteria/pp-template/wiki/Conformance-Claims-Section)
 * Security Problem Description Section
 * * Threats
 * * Assumptions
