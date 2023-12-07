@@ -8,7 +8,7 @@ Each PP must contain an Introduction section that is fairly open form, but must 
 * [Use Cases (optional)](https://github.com/commoncriteria/pp-template/wiki/Use-Cases-Section)
 * [Other sections (optional)](https://github.com/commoncriteria/pp-template/wiki/Other-Introductory-Sections)
 
-CC:2022 Part 1 (Annex B) requires only that the Introduction include a PP Reference and a PP Overview. In NIAP PPs, the PP Reference appears before the Introduction, so technically only the PP Overview is required here. 
+CC:2022 Part 1 (Annex B) requires that the Introduction include only a PP Reference and a PP Overview. In NIAP PPs, the PP Reference appears before the Introduction, so technically only the PP Overview is required here. 
 
 Sections that should be included in the Introduction include:
 * PP Overview (Compliant Targets of Evaluation, TOE Boundary, etc.)
