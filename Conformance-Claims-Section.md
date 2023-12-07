@@ -2,14 +2,10 @@
 
 The Conformance Claims section is used to express the linkages between the Protection Profile and the Common Criteria. Eventually this section should be automatically generated from XML data structures (for example, the ```<included-packages>``` and ```<modules>``` elements). But for the time being, the simplest thing is to write this as free text within the Conformance Claims section, or as a series of  ```<cclaim>``` elements containing ```<description>``` elements with free HTML text.
 
-The Conformance Claims section can be defined in one of three ways:
+The Conformance Claims section should defined using the ```<section>``` element:
 
 ```xml
   <section title="Conformance Claims" id="sec-unique-id" boilerplate="no">
-
-  <sec:Conformance_Claims>
-
-  <sec:cclaims title="Conformance Claims">
 ```
 
 The Conformance Claims section should include five sub-sections: CC Conformance Claims, PP Claims, Package Claims, Conformance Claim Rationale, and Conformance Statement. 
