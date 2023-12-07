@@ -8,9 +8,10 @@ Each PP must contain an Introduction section that is fairly open form, but must 
 * [Use Cases (optional)](https://github.com/commoncriteria/pp-template/wiki/Use-Cases-Section)
 * [Other sections (optional)](https://github.com/commoncriteria/pp-template/wiki/Other-Introductory-Sections)
 
+CC:2022 Part 1 (Annex B) requires only that the Introduction include a PP Reference and a PP Overview. In NIAP PPs, the PP Reference appears before the Introduction, so technically only the PP Overview is required here. 
+
 Sections that should be included in the Introduction include:
-* Compliant Targets of Evaluation
-* TOE Boundary
+* PP Overview (Compliant Targets of Evaluation, TOE Boundary, etc.)
 * [Platforms Declaration (if EAs depend on platform, e.g. Application PP)](https://github.com/commoncriteria/pp-template/wiki/Platforms-Declaration)
 * [Features Declaration (if there are Implementation-dependent requirements)](https://github.com/commoncriteria/pp-template/wiki/Features-Declaration)
 
@@ -35,4 +36,6 @@ Generally, sections in the Introduction can cover any topic and contain arbitrar
 The _id_ attribute must be unique within the XML document. 
 
 Some sections have predefined titles. And some predefined sections are automatically populated with boilerplate text. Use the _boilerplate_ attribute to turn off the auto generation if you prefer to write your own. The default value is "yes" if the attribute is not included. 
+
+
 
