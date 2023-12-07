@@ -33,11 +33,18 @@ According to CC:2022 (Part 1, Section 11), the Conformance Claims section:
     A PP is CC Part 3 extended if at least one SAR in that PP is not based upon assurance
     components in CC Part 3;
 ```
-Since NIAP PPs almost always include extended SFRs and SARs, this should be represented in XML as follows:
+Since NIAP PPs almost always include extended SFRs and SARs, this could be represented in XML as follows:
 ```xml
       <cclaim name="CC Conformance Claims">
         <description>This PP is conformant to CC Part 2 extended and CC Part 3 extended of Common
           Criteria Version CC:2022 Release 1.</description>
+      </cclaim>
+```
+To comply more exactly with CC:2022, this statement should refer to the ISO standards rather than the CC Documents. So maybe something like this:
+```xml
+      <cclaim name="CC Conformance Claims">
+        <description>This PP is conformant to CC Part 2 (ISO/IEC 15408-2) extended and CC Part 3 (ISO/IEC 15408-3) extended of Common
+          Criteria Version CC:2022 Release 1 (ISO/IEC 15408:2022 & ISO/IEC 18045:2022).</description>
       </cclaim>
 ```
 
