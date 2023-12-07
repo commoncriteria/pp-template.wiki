@@ -16,7 +16,7 @@ The Security Problem Description Section should be structured as follows:
 
 * Section tag
 * * Arbitrary text
-* * Threats Section
+* * [Threats Section](https://github.com/commoncriteria/pp-template/wiki/Threats-Section)
 * * Assumptions Section
 * * Organizational Security Policies Section (optional)
 
