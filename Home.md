@@ -16,7 +16,7 @@ Welcome to the PP Developers Wiki.
 * * [Other Introductory Sections](https://github.com/commoncriteria/pp-template/wiki/Other-Introductory-Sections)
 * [Conformance Claims Section](https://github.com/commoncriteria/pp-template/wiki/Conformance-Claims-Section)
 * [Security Problem Description Section](https://github.com/commoncriteria/pp-template/wiki/Security-Problem-Description)
-* * Threats
+* * [Threats](https://github.com/commoncriteria/pp-template/wiki/Threats-Section)
 * * Assumptions
 * * Organizational Security Policies
 * Security Objectives Section
