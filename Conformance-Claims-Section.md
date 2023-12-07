@@ -110,6 +110,7 @@ Typically, the package claims are presented in NIAP PPs something like this:
         </description>
       </cclaim>
 ```
+Someone who really understands the CC language will have to determine whether "Augmented" or "Tailored" should be used in a particular case.
 
 ### Conformance Claim Rationale
 ```
