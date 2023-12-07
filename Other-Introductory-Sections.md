@@ -15,7 +15,7 @@ In addition to Use Cases, Platforms, and Features, popular topics for Other Intr
 * Scope of Document
 * Intended Audience
 * Compliant Targets of Evaluation
-* TOE Overview
+* PP Overview (required by CC:2022 to be somewhere in the Introduction)
 * TOE Boundary
 * TOE Operational Environment
 * Roles
