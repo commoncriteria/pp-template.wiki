@@ -11,3 +11,12 @@ In XML, this section can be defined using any of the following three elements:
 
   <sec:spd title="Security Problem Description">
 ```
+
+The Security Problem Description Section should be structured as follows:
+
+* Section header
+* * Arbitrary text
+* * Threats Section
+* * Assumptions Section
+* * Organizational Security Policies Section (optional)
+
