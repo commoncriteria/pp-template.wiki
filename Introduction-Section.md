@@ -1,21 +1,20 @@
-5 December 2023
+7 December 2023
 
 Each PP must contain an Introduction section that is fairly open form, but must be of the following form: 
 
-* Introductory text section
+* PP Overview (Compliant Targets of Evaluation, TOE Boundary, etc.)
 * [Terminology Sections (CC Terms and Tech Terms)](https://github.com/commoncriteria/pp-template/wiki/Terminology-Sections)
 * [Other sections (optional)](https://github.com/commoncriteria/pp-template/wiki/Other-Introductory-Sections)
 * [Use Cases (optional)](https://github.com/commoncriteria/pp-template/wiki/Use-Cases-Section)
 * [Other sections (optional)](https://github.com/commoncriteria/pp-template/wiki/Other-Introductory-Sections)
 
-CC:2022 Part 1 (Annex B) requires that the Introduction include only a PP Reference and a PP Overview. In NIAP PPs, the PP Reference appears before the Introduction, so technically only the PP Overview is required here. 
+CC:2022 Part 1 (Annex B) requires that the Introduction include only a [PP Reference](https://github.com/commoncriteria/pp-template/wiki/PP-Reference) and a PP Overview. In NIAP PPs, the PP Reference appears before the Introduction, so technically only the PP Overview is required here. 
 
-Sections that should be included in the Introduction include:
-* PP Overview (Compliant Targets of Evaluation, TOE Boundary, etc.)
+Other sections that should be included in the Introduction to support Automation include:
 * [Platforms Declaration (if EAs depend on platform, e.g. Application PP)](https://github.com/commoncriteria/pp-template/wiki/Platforms-Declaration)
 * [Features Declaration (if there are Implementation-dependent requirements)](https://github.com/commoncriteria/pp-template/wiki/Features-Declaration)
 
-The PP Author can include as many sections as are needed.
+The PP Author may include as many sections as are needed.
 
 The Introduction section must be specified in one of two ways:
 
