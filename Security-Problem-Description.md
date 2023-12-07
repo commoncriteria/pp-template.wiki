@@ -14,7 +14,7 @@ In XML, this section can be defined using any of the following three elements:
 
 The Security Problem Description Section should be structured as follows:
 
-* Section header
+* Section tag
 * * Arbitrary text
 * * Threats Section
 * * Assumptions Section
