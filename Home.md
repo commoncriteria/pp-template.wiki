@@ -22,7 +22,7 @@ Welcome to the PP Developers Wiki.
 * [Security Objectives Section](https://github.com/commoncriteria/pp-template/wiki/Security-Objectives-Section)
 * * [Security Objectives for the TOE](https://github.com/commoncriteria/pp-template/wiki/Security-Objectives-for-the-TOE)
 * * [Security Objectives for the Operational Environment](https://github.com/commoncriteria/pp-template/wiki/Security-Objectives-for-the-Operational-Environment)
-* * Security Objectives Rationale
+* * [Security Objectives Rationale](https://github.com/commoncriteria/pp-template/wiki/Security-Objectives-Rationale)
 * Security Requirements Section
 * * Security Functional Requirements
 * * Security Assurance Requirements
