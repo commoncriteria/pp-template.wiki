@@ -11,7 +11,7 @@ The Threats element can be defined in the usual three ways:
 ```
 In XML, the threats section consists of a ```<threats>``` element that contains one or more ```<threat>``` elements.
 
-Each ```<threat>``` element has a _name_ attribute and an optional _id_. The _id_ is only needed if there is a reason to refer to the threat by other than it's name elsewhere in the document. Which is very unlikely.
+Each ```<threat>``` element has a _name_ attribute and an optional _id_. The _id_ is only needed if there is a reason to refer to the threat by other than its name elsewhere in the document. Which is very unlikely.
 
 The threat name should be of the form **T.THREATNAME** where the threat name is unique in the document. Ideally, threat names should be common across all PPs so that they can be maintained in a library. So you should try to use threats that you've seen before. 
 
