@@ -24,7 +24,8 @@ Welcome to the PP Developers Wiki.
 * * [Security Objectives for the Operational Environment](https://github.com/commoncriteria/pp-template/wiki/Security-Objectives-for-the-Operational-Environment)
 * * [Security Objectives Rationale](https://github.com/commoncriteria/pp-template/wiki/Security-Objectives-Rationale)
 * [Security Requirements Section](https://github.com/commoncriteria/pp-template/wiki/Security-Requirements-Section)
-* * Security Functional Requirements
+* * [Security Functional Requirements](https://github.com/commoncriteria/pp-template/wiki/Security-Functional-Requirements-Section)
+* * * SFR Classes
 * * Security Assurance Requirements
 * * Security Requirements Rationale
 * Appendix: Optional Requirements
@@ -47,6 +48,8 @@ Welcome to the PP Developers Wiki.
 * Selections and Assignments
 * Components and Elements
 * Dependencies
+* Audit Tables
+* Audit Events
 
 # Old Information
 
