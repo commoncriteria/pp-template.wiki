@@ -26,6 +26,7 @@ Welcome to the PP Developers Wiki.
 * Security Requirements Section
 * * Security Functional Requirements
 * * Security Assurance Requirements
+* * Security Requirements Rationale
 * Appendix: Optional Requirements
 * Appendix: Selection-based Requirements
 * Appendix: Extended Component Definitions
