@@ -26,8 +26,8 @@ Welcome to the PP Developers Wiki.
 * [Security Requirements Section](https://github.com/commoncriteria/pp-template/wiki/Security-Requirements-Section)
 * * [Security Functional Requirements](https://github.com/commoncriteria/pp-template/wiki/Security-Functional-Requirements-Section)
 * * * SFR Classes
+* * [Security Requirements Rationale](https://github.com/commoncriteria/pp-template/wiki/Security-Requirements-Rationale)
 * * Security Assurance Requirements
-* * Security Requirements Rationale
 * Appendix: Optional Requirements
 * Appendix: Selection-based Requirements
 * Appendix: Extended Component Definitions
