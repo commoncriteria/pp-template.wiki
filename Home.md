@@ -15,7 +15,7 @@ Welcome to the PP Developers Wiki.
 * * [Features Declaration](https://github.com/commoncriteria/pp-template/wiki/Features-Declaration)
 * * [Other Introductory Sections](https://github.com/commoncriteria/pp-template/wiki/Other-Introductory-Sections)
 * [Conformance Claims Section](https://github.com/commoncriteria/pp-template/wiki/Conformance-Claims-Section)
-* [Security Problem Description Section](https://github.com/commoncriteria/pp-template/wiki/Security-Problem-Description)
+* [Security Problem Definition Section](https://github.com/commoncriteria/pp-template/wiki/Security-Problem-Definition)
 * * [Threats](https://github.com/commoncriteria/pp-template/wiki/Threats-Section)
 * * [Assumptions](https://github.com/commoncriteria/pp-template/wiki/Assumptions-Section)
 * * Organizational Security Policies
