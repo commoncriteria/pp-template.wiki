@@ -18,7 +18,9 @@ Each ```<SO>``` element has a _name_ attribute and an optional _id._ The _id_ is
 
 The SO name should be of the form O.OBJECTIVE_NAME where the name is unique in the document. Ideally, Objective names should be common across all PPs so that they can be maintained in a library. So you should try to use Objectives that you've seen before.
 
-Each ```<SO>``` element includes a description of the Objective, a reference to the SFRs that support the Objective, and a rationale explaining how each SFR supports the Objective. The rationales are used to auto-generate the TOE Security Functional Requirements Rationale section.
+Each ```<SO>``` element includes a description of the Objective, one or more ```<addressed-by>``` elements referencing the SFRs that support the Objective, and a rationale explaining how each SFR supports the Objective. The rationales are used to auto-generate the TOE Security Functional Requirements Rationale section.
+
+The SFRs are not referenced by _id_, but rather by their CC name as in the example below. SFRs that are selection-based or optional can be noted as such.
 
 ```xml
 	<SO name="O.MITIGATE_FUNDAMENTAL_FLAWS">
