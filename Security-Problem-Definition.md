@@ -17,7 +17,7 @@ In XML, this section can be defined using any of the following three elements:
 The Security Problem Definition Section should be structured as follows:
 
 * Section tag
-* * Arbitrary text
+* * Arbitrary introductory text
 * * [Threats Section](https://github.com/commoncriteria/pp-template/wiki/Threats-Section)
 * * [Assumptions Section](https://github.com/commoncriteria/pp-template/wiki/Assumptions-Section)
 * * Organizational Security Policies Section (optional)
