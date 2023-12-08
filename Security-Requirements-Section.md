@@ -2,7 +2,7 @@
 
 The Security Requirements section consists of three or four sub-sections:
 
-* Security Functional Requirements (SFRs)
+* [Security Functional Requirements (SFRs)](https://github.com/commoncriteria/pp-template/wiki/Security-Functional-Requirements-Section)
 * Security Assurance Requirements (SARs)
 * Security Requirements Rationale
 * Evaluation Methods/Activities
