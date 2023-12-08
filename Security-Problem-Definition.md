@@ -1,6 +1,8 @@
-7 December 2023
+8 December 2023
 
-CC:2022 requires that all PPs include a Security Problem Description that includes Threats, Organizational Security Policies, and Assumptions.
+CC:2022 requires that all PPs include a Security Problem Definition that includes Threats, Organizational Security Policies, and Assumptions.
+
+For some reason, the XML schema requires that this section be entitled "Security Problem Description" rather then "Security Problem Definition." This will be fixed in an update to the transforms.
 
 In XML, this section can be defined using any of the following three elements:
 
@@ -12,7 +14,7 @@ In XML, this section can be defined using any of the following three elements:
   <sec:spd title="Security Problem Description">
 ```
 
-The Security Problem Description Section should be structured as follows:
+The Security Problem Definition Section should be structured as follows:
 
 * Section tag
 * * Arbitrary text
