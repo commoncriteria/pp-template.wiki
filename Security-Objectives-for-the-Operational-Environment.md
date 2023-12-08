@@ -31,6 +31,7 @@ Each ```<SOE>``` element includes a only description of the Objective.
 		</description>
 	</SOE>
 	<SOE name="OE.TRUSTED_ADMIN">
-		<description> The administrator of the GPCP is not careless, willfully negligent or hostile, and administers the platform within compliance of enterprise security policy. </description>
+		<description> The administrator of the GPCP is not careless, willfully negligent or hostile, 
+                        and administers the platform within compliance of enterprise security policy. </description>
 	</SOE>
 ```
