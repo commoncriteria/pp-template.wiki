@@ -16,3 +16,18 @@ part-wise solutions are called the security objectives for the TOE and the secur
 for the operational environment;
 
 * c) demonstrate that these part-wise solutions form a complete solution to the problem."
+
+The Security Objectives section consists of three sections:
+
+* Security Objectives for the TOE
+* Security Objectives for the Operational Environment
+* Security Objectives Rationale
+
+The Security Objectives section is declared in either of two ways:
+
+```xml
+   <section title="Security Objectives" id="sec-uniqueId">
+
+   <sec:Security_Objectives>
+```
+
