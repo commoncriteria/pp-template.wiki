@@ -1,0 +1,18 @@
+8 December 2023
+
+CC:2022: "The security objectives are a concise statement of the intended solution to the security problem.
+The role of the security objectives is threefold:
+
+* a) provide a high-level, natural language solution of the problem. The security objectives consist
+of a set of statements without overly much detail that together form a high-level solution to
+the security problem. The level of abstraction of the security objectives aims at being clear
+and understandable to knowledgeable potential consumers of the TOE. The security
+objectives are in natural language;
+
+* b) divide this solution into two part-wise solutions, that reflect the roles of the TOE and its
+operational environment to address each part of the problem. In a ST the high-level security
+solution, as described by the security objectives, is divided into two part-wise solutions. These
+part-wise solutions are called the security objectives for the TOE and the security objectives
+for the operational environment;
+
+* c) demonstrate that these part-wise solutions form a complete solution to the problem."
