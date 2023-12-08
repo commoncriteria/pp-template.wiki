@@ -20,5 +20,5 @@ The Security Problem Definition Section should be structured as follows:
 * * Arbitrary introductory text
 * * [Threats Section](https://github.com/commoncriteria/pp-template/wiki/Threats-Section)
 * * [Assumptions Section](https://github.com/commoncriteria/pp-template/wiki/Assumptions-Section)
-* * Organizational Security Policies Section (optional)
+* * [Organizational Security Policies Section (optional)](https://github.com/commoncriteria/pp-template/wiki/Organizational-Security-Policies-Section)
 
