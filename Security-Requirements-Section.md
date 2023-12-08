@@ -1,0 +1,22 @@
+8 December 2023
+
+The Security Requirements section consists of three or four sub-sections:
+
+* Security Functional Requirements (SFRs)
+* Security Assurance Requirements (SARs)
+* Security Requirements Rationale
+* Evaluation Methods/Activities
+
+In NIAP PPs the Evaluation Activities are specified with the SFRs. In cPP the EAs are specified separately in the Supporting Document.
+
+The Security Requirements Section can specified in one of three ways:
+
+```xml
+  <section title="Security Requirements" id="sec-uniqueId">
+
+  <sec:Security_Requirements>
+
+  <sec:secreq title="Security Requirements">
+```
+
+The section declaration can be followed by arbitrary HTML text or any number of other sections before the SFR section.
