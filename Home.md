@@ -45,11 +45,13 @@ Welcome to the PP Developers Wiki.
 
 # PP Primitives
 
+* Evaluation Activities
 * Selections and Assignments
 * Components and Elements
 * Dependencies
 * Audit Tables
 * Audit Events
+* Management Functions
 
 # Old Information
 
