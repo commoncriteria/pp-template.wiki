@@ -7,7 +7,7 @@ The Security Requirements section consists of three or four sub-sections:
 * Security Assurance Requirements (SARs)
 * Evaluation Methods/Activities
 
-In NIAP PPs the Evaluation Activities are specified with the SFRs. In cPP the EAs are specified separately in the Supporting Document.
+In NIAP PPs the Evaluation Activities are specified with the SFRs. In cPP the EAs are specified separately in the Supporting Document. There is not a separate XML section for EAs. 
 
 The Security Requirements Section can specified in one of three ways:
 
