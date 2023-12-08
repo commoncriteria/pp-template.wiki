@@ -12,7 +12,7 @@ The Security Objectives for the TOE Section can be declared in one of two ways:
    <sec:Security_Objectives_for_the_TOE">
 ```
 
-In XML, the Security Objectives section consists of an ```<SOs>``` element that contains one or more ```<SO>``` elements.
+In XML, the TOE Security Objectives section consists of an ```<SOs>``` element that contains one or more ```<SO>``` elements.
 
 Each ```<SO>``` element has a _name_ attribute and an optional _id._ The _id_ is only needed if there is a reason to refer to the ```<SO>``` by other than its name elsewhere in the document. Which is very unlikely.
 
