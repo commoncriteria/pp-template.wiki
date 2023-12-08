@@ -18,7 +18,7 @@ Welcome to the PP Developers Wiki.
 * [Security Problem Definition Section](https://github.com/commoncriteria/pp-template/wiki/Security-Problem-Definition)
 * * [Threats](https://github.com/commoncriteria/pp-template/wiki/Threats-Section)
 * * [Assumptions](https://github.com/commoncriteria/pp-template/wiki/Assumptions-Section)
-* * Organizational Security Policies
+* * [Organizational Security Policies](https://github.com/commoncriteria/pp-template/wiki/Organizational-Security-Policies-Section)
 * Security Objectives Section
 * * Security Objectives for the TOE
 * * Security Objectives for the Operational Environment
