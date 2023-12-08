@@ -19,7 +19,7 @@ for the operational environment;
 
 The Security Objectives section consists of three sections:
 
-* Security Objectives for the TOE
+* [Security Objectives for the TOE](https://github.com/commoncriteria/pp-template/wiki/Security-Objectives-for-the-TOE)
 * [Security Objectives for the Operational Environment](https://github.com/commoncriteria/pp-template/wiki/Security-Objectives-for-the-Operational-Environment)
 * Security Objectives Rationale
 
