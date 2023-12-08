@@ -14,7 +14,7 @@ The Security Objectives for the TOE Section can be declared in one of two ways:
 
 In XML, the Security Objectives section consists of an ```<SOs>``` element that contains one or more ```<SO>``` elements.
 
-Each ```<SO>``` element has a name attribute and an optional id. The id is only needed if there is a reason to refer to the SO by other than its name elsewhere in the document. Which is very unlikely.
+Each ```<SO>``` element has a _name_ attribute and an optional _id._ The _id_ is only needed if there is a reason to refer to the ```<SO>``` by other than its name elsewhere in the document. Which is very unlikely.
 
 The SO name should be of the form O.OBJECTIVE_NAME where the name is unique in the document. Ideally, Objective names should be common across all PPs so that they can be maintained in a library. So you should try to use Objectives that you've seen before.
 
