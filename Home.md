@@ -21,7 +21,7 @@ Welcome to the PP Developers Wiki.
 * * [Organizational Security Policies](https://github.com/commoncriteria/pp-template/wiki/Organizational-Security-Policies-Section)
 * Security Objectives Section
 * * Security Objectives for the TOE
-* * Security Objectives for the Operational Environment
+* * [Security Objectives for the Operational Environment](https://github.com/commoncriteria/pp-template/wiki/Security-Objectives-for-the-Operational-Environment)
 * * Security Objectives Rationale
 * Security Requirements Section
 * * Security Functional Requirements
