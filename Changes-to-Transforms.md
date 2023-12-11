@@ -6,6 +6,11 @@ These SFRs can now be assigned status values of "optional," "objective," "sel-ba
 
 The resulting HTML document will indicate the statuses of the SFRs.
 
+### Auditable Events for Additional SFRs in Modules are now displayed
+
+These were for some reason hidden before. Or they weren't allowed. In any case, you can define audit events for these SFRs and they will be displayed at the top of the Additional SFRs section. 
+
+You still can't do this for Modified SFRs.
 
 ### Removed the ```<implement>``` element from the appendixes.
 
@@ -16,6 +21,12 @@ See [Optional, Objective, and Implementation‐Dependent SFRs](https://github.co
 ### ```<Keywords>``` element of the ```<PPReference>``` is now optional.
 
 Those keywords were not being used for anything.
+
+### Minor changes
+
+* All occurrences of "implementation-based" changed to "implementation-dependent"
+* Other minor changes to boilerplate text.
+
 
 ### Changed "Security Problem Description" to "Security Problem Definition"
 
