@@ -7,8 +7,8 @@ The solution is to change:
 ```xml
   <sec:Security_Problem_Description> to <sec:Security_Problem_Definition>
 ```
-and
+or
 ```xml
   <section title="Security Problem Description"> to <section title="Security Problem Definition">
 ```
- 
+depending on which form you use in your document.
