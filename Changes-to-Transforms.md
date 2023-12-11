@@ -12,7 +12,7 @@ These were for some reason hidden before. Or they weren't allowed. In any case, 
 
 You still can't do this for Modified SFRs.
 
-### Removed the ```<implement>``` element from the appendixes.
+### Moved the ```<implement>``` element from an Appendix to the Introduction
 
 This element should now appear in a section in the introduction for PPs or Modules that have implementation-dependent SFRs.
 
