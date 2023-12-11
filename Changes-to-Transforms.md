@@ -13,6 +13,9 @@ This element should now appear in a section in the introduction for PPs or Modul
 
 See [Optional, Objective, and Implementation‐Dependent SFRs](https://github.com/commoncriteria/pp-template/wiki/Optional,-Objective,-and-Implementation%E2%80%90Dependent-SFRs) for details. 
 
+### ```<Keywords>``` element of the ```<PPReference>''' is now optional.
+
+Those keywords were not being used for anything.
 
 ### Changed "Security Problem Description" to "Security Problem Definition"
 
