@@ -2,7 +2,7 @@
 
 ### Minor Changes to Schema
 
-Modified schema to allow audit tables in the Additional SFRs section of a PP-Module.
+Modified the PP-Module schema to allow audit tables in the Additional SFRs section of a PP-Module.
 
 ### SFRs in the ```<additional-sfrs```> section of PP Modules may now have _status_ attributes
 
