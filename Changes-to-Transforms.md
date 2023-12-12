@@ -1,9 +1,5 @@
 ## 11 December 2023
 
-### Minor Changes to Schema
-
-Modified the PP-Module schema to allow audit tables in the Additional SFRs section of a PP-Module.
-
 ### SFRs in the ```<additional-sfrs```> section of PP Modules may now have _status_ attributes
 
 These SFRs can now be assigned status values of "optional," "objective," "sel-based," or "feature-based."
@@ -30,7 +26,7 @@ Those keywords were not being used for anything.
 
 * All occurrences of "implementation-based" changed to "implementation-dependent"
 * Other minor changes to boilerplate text.
-
+* Modified the PP-Module schema to allow audit tables in the Additional SFRs section of a PP-Module.
 
 ### Changed "Security Problem Description" to "Security Problem Definition"
 
