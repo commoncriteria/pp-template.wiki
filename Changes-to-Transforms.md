@@ -1,3 +1,10 @@
+## 12 December 2023
+
+### Minor Changes
+
+* Edited schema to allow optional _name_ and _short_ attributes to the ```<base-pp>``` element whether or not the referenced documents are "known." 
+
+
 ## 11 December 2023
 
 ### SFRs in the ```<additional-sfrs```> section of PP Modules may now have _status_ attributes
