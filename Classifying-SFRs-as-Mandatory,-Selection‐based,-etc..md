@@ -1,3 +1,5 @@
+Updated 12 December 2023
+
 # Mandatory SFRs
 An SFR is mandatory when it must always be claimed in the ST.
 
@@ -26,6 +28,5 @@ Otherwise, if an SFR can be Optional/Objective or Implementation-dependent, it i
 An SFR cannot be both Optional and Objective. Nor can an SFR be Mandatory and anything else. Mandatory is mandatory.
 
 # Non-Mandatory SFRs in the Additional SFRs Section of PP-Modules
-Currently only Mandatory SFRs can appear in the Additional SFRs section of a PP-Module. This has proven to be inadequate and we are working on allowing optional and conditional SFRs to be specified in this section.
-
+As of 11 December 2023, non-Mandatory SFRs may appear in the Additional SFRs section of a PP-Module. 
  
