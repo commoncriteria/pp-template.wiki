@@ -2,7 +2,7 @@
 
 ### Minor Changes
 
-* Edited schema to allow optional _name_ and _short_ attributes to the ```<base-pp>``` element whether or not the referenced documents are "known." 
+* Edited schema to allow optional _name_ and _short_ attributes to the ```<base-pp>``` element whether or not the referenced documents are "known." This seems to fix a weird problem in vpnclient where some of the headers for the base PP sections have the wrong names. 
 
 
 ## 11 December 2023
