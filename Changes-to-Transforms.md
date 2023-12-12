@@ -1,5 +1,9 @@
 ## 11 December 2023
 
+### Minor Changes to Schema
+
+Modified schema to allow audit tables in the Additional SFRs section of a PP-Module.
+
 ### SFRs in the ```<additional-sfrs```> section of PP Modules may now have _status_ attributes
 
 These SFRs can now be assigned status values of "optional," "objective," "sel-based," or "feature-based."
