@@ -1,3 +1,8 @@
+## 13 December 2023
+
+* Edited boilerplate to output "Functional Package" rather than "PP-Package" into the front matter of Functional Packages.
+
+
 ## 12 December 2023
 
 ### Minor Changes
