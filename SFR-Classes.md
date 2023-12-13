@@ -82,7 +82,7 @@ Just to be clear:
 * _FCS_ is a Class
 * _FCS_CKM_ is a Family
 * _FCS_CKM.1_ is a Component
-* _FCS_CKM_EXT_ is an extended Family
+* _FCS_CKM_EXT_ is an Extended Family
 * _FCS_CKM_EXT.1_ is an Extended Component
 
 For more on SFRs, see Security Functional Requirements.
