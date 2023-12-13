@@ -85,4 +85,6 @@ Just to be clear:
 * _FCS_CKM_EXT_ is an Extended Family
 * _FCS_CKM_EXT.1_ is an Extended Component
 
+We are often quite loose with the language. 
+
 For more on SFRs, see Security Functional Requirements.
