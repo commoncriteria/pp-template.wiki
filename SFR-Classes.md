@@ -76,6 +76,6 @@ In NIAP PPs, extended SFRs are indicated by the suffix "_EXT" on the CC name for
 
 Naturally, if there are no extended SFRs within a Class, then there is no need to include any ```<ext-comp-def>''' elements. 
 
-The ```<ext-comp-def>``` elements (if any) are followed by one or more SFRs.
+The ```<ext-comp-def>``` elements (if any) are followed by one or more SFRs, organized alphabetically by Family, and by number or iteration within a Family. 
 
 For more on SFRs, see Security Functional Requirements.
