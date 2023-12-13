@@ -29,6 +29,7 @@ The main body of the SFR Section consists of sub-sections for each SFR Class. Al
 The framework automatically generates a Security Functional Requirements Rationale section that is displayed following the last SFR class and before the SAR section.
 
 See also,
-* SFR Classes
+* [SFR Classes](https://github.com/commoncriteria/pp-template/wiki/SFR-Classes)
+* Families and Components
 * Audit Tables
 
