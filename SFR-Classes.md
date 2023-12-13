@@ -16,10 +16,11 @@ The general format for an SFR Class section is:
 
 SFR Classes, SFR Families, and SFRs that are not defined in CC Part 2 must be Defined as Extended Components. In NIAP PPs, Extended Component Definitions (ECDs) are auto-generated into Appendix C. The information that is used to generate the ECDs is provided in the SFR Class sections and in the individual SFRs.
 
-New classes are rare, but they do happen. If a class is new the SFR Class section must include a description of the class and and some ECD information. This is done using the ```<class-description>``` and ```<ext-comp-class>``` XML elements.
+New classes are rare, but they do happen. If a class is new the SFR Class section must include a description of the class and and some ECD information. This is done using the ```<class-description>``` and ```<ext-comp-class>``` XML elements. The contents of the ```<class-description>``` element appear in the ECD Appendix. The purpose of the ```<description>``` element within the ```<ext-comp-class>``` element is not clear.
 
 ```xml
       <section title="Class: Firewall (FFW)" id="sec-ffw">
+        It's probably a good idea to include some text here to describe the new Class. This text should appear at the start of the Class section.
         <class-description>Firewall functionality involves selective processing of network traffic such that the traffic 
           is routed or discarded based on some notion of whether the traffic is valid. 
           Requirements in this class define capabilities for these processing functions.
@@ -28,12 +29,10 @@ New classes are rare, but they do happen. If a class is new the SFR Class sectio
           <description/>
         </ext-comp-class>
 ```
-QQQQ: The above is certainly incomplete.
 
+### Extended Families and Components
 
-### Extended Families and SFRs
-
-In NIAP PPs, extended SFRs are indicated by the suffix "_EXT" on the CC name for the requirement. The EXT extension actually indicates a new extended SFR Family. Each extended Family within a Class must be defined within the Class section. Sometimes they are defined just above the new Components in the Family, but it is simpler if they are all defined at the top of the Class section. Extended families are defined using the ```<ext-comp-def>``` XML element. For example:
+In NIAP PPs, Extended Components are indicated by the suffix "_EXT" on the Family Name. The EXT extension also indicates a new Extended Family. Each Extended Family within a Class must be defined within the Class section. Sometimes they are defined just above the new Components in the Family, but it is simpler if they are all defined at the top of the Class section. Extended Families are defined using the ```<ext-comp-def>``` XML element. For example:
 
 ```xml
 	<section id="fcs" title="Class: Cryptographic Support (FCS)">
