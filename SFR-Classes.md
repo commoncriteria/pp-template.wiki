@@ -1,4 +1,4 @@
-13 December 2023
+Updated 14 December 2023
 
 Security Functional Requirements section of a PP contains a sub-section for each SFR Class. For example:
 
@@ -76,6 +76,9 @@ In NIAP PPs, Extended Components are indicated by the suffix "_EXT" on the Famil
 Naturally, if there are no extended SFRs within a Class, then there is no need to include any ```<ext-comp-def>``` elements. 
 
 The ```<ext-comp-def>``` elements (if any) are followed by one or more SFRs, organized alphabetically by Family, and by number or iteration within a Family. 
+
+### New Families
+New Families are represented in the XML in the same way as Extended Families, except that the new Family necessarily causes a change to the Class definition, so an ```<ext-comp-class>``` element should be included in the Class along with the ```<ext-comp-def>``` and ```<family-behavior>``` elements.
 
 Just to be clear:
 * _FCS_ is a Class
