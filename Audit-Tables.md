@@ -16,7 +16,7 @@ Typically, an audit table is declared within its own section, like this:
 		<audit-table id="at-mandatory" table="mandatory"/>
 	</section>
 ```
-The _id_ and _table_ attributes are required. The _table_ attribute must match the _table_ attribute of the audit events that are to appear in the table. The _table_ attribute of audit events defaults to the _status_ attribute of the SFR in which the audit event is defined. In PPs and Packages, if there is no _status_ attribute in an SFR, the default _status_ us "mandatory." So, in a PP or Package, all audit events for mandatory requirements would automatically appear in the table declared above.
+The _id_ and _table_ attributes are required. The _table_ attribute must match the _table_ attribute of the audit events that are to appear in the table. The _table_ attribute of audit events defaults to the _status_ attribute of the SFR in which the audit event is defined. In PPs and Packages, if there is no _status_ attribute in an SFR, the default _status_ is "mandatory." So, in a PP or Package, all audit events for mandatory requirements would automatically appear in the table declared above.
 
 ### Audit Events for Optional, Objective, and Implementation-based SFRs
 
