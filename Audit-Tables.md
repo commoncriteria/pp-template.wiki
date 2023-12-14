@@ -20,7 +20,7 @@ The _id_ and _table_ attributes are required. The _table_ attribute must match t
 
 ### Audit Events for Optional, Objective, and Implementation-based SFRs
 
-In PPs, the audit tables for Optional, Objective, and Implementation-dependent SFRs are automatically generated and appear in the first sections of Appendixes A.1, A.2, and A.3, respectively.
+In PPs and Packages, the audit tables for Optional, Objective, and Implementation-dependent SFRs are automatically generated and appear in the first sections of Appendixes A.1, A.2, and A.3, respectively.
 
 In Modules, all audit tables must be expressly declared. 
 
