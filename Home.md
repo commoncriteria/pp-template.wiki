@@ -53,7 +53,7 @@ Welcome to the PP Developers Wiki.
 * Selections and Assignments
 * Components and Elements
 * Dependencies
-* Audit Tables
+* [Audit Tables](https://github.com/commoncriteria/pp-template/wiki/Audit-Tables)
 * Audit Events
 * Management Functions
 
