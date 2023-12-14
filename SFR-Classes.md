@@ -32,7 +32,7 @@ New classes are rare, but they do happen. If a class is new the SFR Class sectio
 
 ### Extended Families and Components
 
-In NIAP PPs, Extended Components are indicated by the suffix "_EXT" on the Family Name. The EXT extension also indicates a new Extended Family. Each Extended Family within a Class must be defined within the Class section. Sometimes they are defined just above the new Components in the Family, but it is simpler if they are all defined at the top of the Class section. Extended Families are defined using the ```<ext-comp-def>``` XML element. For example:
+In NIAP PPs, Extended Components are indicated by the suffix "_EXT" on the Family Name. Defining Extended Components in an existing Family requires that the Family description be modified to explain how the Family changes. In our XML the Family is redefined within the Class section. Sometimes they are defined just above the new Components in the Family, but it is simpler if they are all defined at the top of the Class section. Extended Families are defined using the ```<ext-comp-def>``` XML element. For example:
 
 ```xml
 	<section id="fcs" title="Class: Cryptographic Support (FCS)">
@@ -81,9 +81,6 @@ Just to be clear:
 * _FCS_ is a Class
 * _FCS_CKM_ is a Family
 * _FCS_CKM.1_ is a Component
-* _FCS_CKM_EXT_ is an Extended Family
-* _FCS_CKM_EXT.1_ is an Extended Component
-
-We are often quite loose with the language. 
+* _FCS_CKM_EXT.1_ is an Extended Component in the family _FCS_CKM_
 
 For more on SFRs, see Security Functional Requirements.
