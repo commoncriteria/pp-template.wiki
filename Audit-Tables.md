@@ -63,6 +63,8 @@ In modules:
 	    </audit-table>
 	  </section>
 ```
+				<selectable>Additional information for the <xref to="pkg-tls"/> listed in <xref to="atref-pkgs"/></selectable>	
+
 
 ### Audit Events for Additional SFRs in Modules
 
@@ -81,6 +83,13 @@ In modules:
 			<audit-table id="at-mandatory" table="mandatory"/>
 		</section>
 ```
+Pre-defined values for audit tables:
+             <value>t-audit-mandatory</value>
+             <value>t-audit-optional</value>
+             <value>t-audit-objective</value>
+             <value>t-audit-sel-based</value>
+             <value>t-audit-impl-dep</value>
+
 ```xml
 <h:li>Specifically defined auditable events in <xref g="t-audit-mandatory"/></h:li>
 						<h:li><selectables linebreak="yes">
@@ -91,5 +100,11 @@ In modules:
 							<selectable>Specifically defined auditable event in <xref g="t-audit-sel-based"/> 
 								for Selection-based requirements</selectable>
 ```						
+				<selectable>Additional information for the <xref to="pkg-tls"/> listed in <xref to="atref-pkgs"/></selectable>
 
 See audit events
+
+              The "table" attribute identifies the audit table to which the current audit event belongs.
+              The default value is the value of the status attribute of the enclosing f-component (mandatory,
+              optional, sel-based, or objective). If specified, the value must match the name of a talbe defined in a
+              audit-table tag.
