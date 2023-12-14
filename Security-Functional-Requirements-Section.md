@@ -1,4 +1,4 @@
-8 December 2023
+Updated 14 December 2023
 
 The SFR section constitutes the bulk of most PPs. It can be declared in one of the usual three ways:
 
@@ -24,6 +24,8 @@ It is not required that Auditable Events be displayed in this form. The this tab
 
 Alternatively, specifying the ```<display-audit-with-sfrs/>``` in the PP Preferences causes all the the audit events to be displayed with their SFR. And you can even do it both ways if you want. 
 
+For more on Audit Tables, see [Audit Tables](https://github.com/commoncriteria/pp-template/wiki/Audit-Tables).
+
 The main body of the SFR Section consists of sub-sections for each SFR Class. All SFRs are specified in this section whether or not they are mandatory, optional, objective, selection-based, or implementation-dependent. The framework displays the SFRs in their proper place with the mandatory requirements remaining in this section and the others displayed in Appendixes A and B.
 
 The framework automatically generates a Security Functional Requirements Rationale section that is displayed following the last SFR class and before the SAR section.
@@ -31,5 +33,5 @@ The framework automatically generates a Security Functional Requirements Rationa
 See also,
 * [SFR Classes](https://github.com/commoncriteria/pp-template/wiki/SFR-Classes)
 * Families and Components
-* Audit Tables
+* [Audit Tables](https://github.com/commoncriteria/pp-template/wiki/Audit-Tables)
 
