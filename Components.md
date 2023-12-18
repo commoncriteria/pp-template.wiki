@@ -1,3 +1,49 @@
 18 December 2023
 
-Each SFR is defined within an ```<f-component>``` element. 
+Each SFR is defined within an ```<f-component>``` element. Each f-component should have the following structure:
+
+* Component declaration and attributes
+* Dependencies (if necessary)
+* Consistency Rationale (if extended)
+* Extended Component Information (if extended)
+* Description (if extended)
+* Elements (including Evaluation Activities and Rules)
+* Audit Events (if any)
+
+### Component Declaration
+
+```xml
+  <f-component name="Cryptographic Operation: Symmetric Key Cryptography"   <!-- Name of the requirement as it should appear in the document -->
+               id="sfr-fcs-cop-ext-1-skc"       <!-- Should look something like this, but it just needs to be unique in the document -->
+               cc-id="fcs_cop_ext.1"            <!-- This is a lower-case version of the SFR name as it would appear in a document -->
+               iteration="SKC"                  <!-- This attribute is required only if the SFR is an iteration --> 
+               status="sel-based">              <!-- See below -->
+```
+
+The _status_ Attribute is poorly named. It's more a type than a status. In PPs, it identifies whether the SFR is mandatory, optional, objective, feature-based, or selection-based. The legal values are "optional," "objective," "feat-based," "sel-based," and "invisible."
+
+If the _status_ attribute is not included, then the SFR status defaults to "mandatory."
+
+The "invisible" status is poorly documented. If all goes well, no one should have to use it. It's purpose it to allow the declaration of f-components that should not appear in the document. For example, if the PP does something that it should not, such as impose audit events on an SFR that is not in the document (from a Package, for example), then the document must include a sham SFR on which to hang the audit-events. The sham SFR must have the _status_ of "invisible" so it does not get copied into the SD or whatever. If everybody plays by the rules, then this should never happen.
+
+In Modules, most Components do not need the _status_ attribute. Their status is determined by the section they are in: ```<man-sfrs>```, ```<opt-sfrs>```, ```<obj-sfrs>```, ```<impl-dep-sfrs>```, or ```<sel-sfrs>```.
+
+Properly classifying SFRs can be thorny and complicated. Hopefully everything you need to know is in one of these articles:
+
+* [Classifying SFRs as Mandatory, Selection‐based, etc.](https://github.com/commoncriteria/pp-template/wiki/Classifying-SFRs-as-Mandatory,-Selection%E2%80%90based,-etc.)
+* [Optional, Objective, and Implementation‐Dependent SFRs](https://github.com/commoncriteria/pp-template/wiki/Optional,-Objective,-and-Implementation%E2%80%90Dependent-SFRs)
+
+### Dependencies
+
+### Consistency Rationale
+
+### Extended Component Information
+
+### Description
+
+### Elements
+
+### Audit Events
+
+See Audit Events
+
