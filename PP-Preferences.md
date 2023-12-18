@@ -1,6 +1,6 @@
-5 December 2023
+Updated 18 December 2023
 
-There are currently two preferences that can be specified within this optional section. Each is indicated by an empty XML element.
+There are currently three preferences that can be specified within this optional section. Each is indicated by an empty XML element.
 
 Although it is optional, all PPs should include this element and specify the ```<audit-events-in-sfrs/>``` preference.
 
@@ -11,5 +11,7 @@ Although it is optional, all PPs should include this element and specify the ```
                                      # This will be the default (and only way) in the future and this setting will go away.
 
      <display-audit-with-sfrs/>      # Indicates that the audit events will be displayed along the associated SFR in the published document.
+     <using-cc2022/>                 # indicates that the PP is using CC:2022. This is a temporary setting during the transition to allow the 
+                                     # proper boilerplate to be generated whether the PP is using CC:2022 or CC v3.5.
   </pp-preferences>
 ```
