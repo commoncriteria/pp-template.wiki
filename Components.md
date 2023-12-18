@@ -26,9 +26,9 @@ If the _status_ attribute is not included, then the SFR status defaults to "mand
 
 The "invisible" status is poorly documented. If all goes well, no one should have to use it. It's purpose it to allow the declaration of f-components that should not appear in the document. For example, if the PP does something that it should not, such as impose audit events on an SFR that is not in the document (from a Package, for example), then the document must include a sham SFR on which to hang the audit-events. The sham SFR must have the _status_ of "invisible" so it does not get copied into the SD or whatever. If everybody plays by the rules, then this should never happen.
 
-In Modules, most Components do not need the _status_ attribute. Their status is determined by the section they are in: ```<man-sfrs>```, ```<opt-sfrs>```, ```<obj-sfrs>```, ```<impl-dep-sfrs>```, or ```<sel-sfrs>```.
+In Modules, most Components do not need the _status_ attribute. Their status is determined by the section they are in: ```<man-sfrs>```, ```<opt-sfrs>```, ```<obj-sfrs>```, ```<impl-dep-sfrs>```, or ```<sel-sfrs>```. 
 
-Properly classifying SFRs can be thorny and complicated. Hopefully everything you need to know is in one of these articles:
+But sometimes SFRs can be both optional and selection-based, for example. And SFRs that are added to a Base PP through a PP-Module could be optional or depend on a selection. Properly classifying SFRs can be thorny and complicated. Hopefully everything you need to know is in one of these articles:
 
 * [Classifying SFRs as Mandatory, Selection‐based, etc.](https://github.com/commoncriteria/pp-template/wiki/Classifying-SFRs-as-Mandatory,-Selection%E2%80%90based,-etc.)
 * [Optional, Objective, and Implementation‐Dependent SFRs](https://github.com/commoncriteria/pp-template/wiki/Optional,-Objective,-and-Implementation%E2%80%90Dependent-SFRs)
