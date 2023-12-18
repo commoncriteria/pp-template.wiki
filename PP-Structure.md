@@ -1,5 +1,7 @@
 5 December 2023
 
+This does not cover the structure of a PP-Module. That wiki is coming. 
+
 ## Structure of the XML code for a Valid NIAP Protection Profile (or cPP)
 
 The first thing in the file is some XML magic that makes it all work.  
