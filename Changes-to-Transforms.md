@@ -1,5 +1,6 @@
 ## 18 December 2023
 
+### Added ```<using-cc2022>``` element to ```<pp-preferences>```
 * Modified the schema to allow a ```<using-cc2022/>``` preference to be included in the ```<pp-preferences>``` element. It's not hooked up to anything yet, but PPs that intend to be CC:2022 compliant should include it. Eventually this preference will go away and all PPs will be CC:2022 compliant.
 * Modified the Module schema to allow the ```<pp-preferences>``` element. This element is already allowed in Packages.
 
