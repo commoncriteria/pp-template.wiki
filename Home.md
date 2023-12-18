@@ -29,7 +29,7 @@ Welcome to the PP Developers Wiki.
 * [Security Requirements Section](https://github.com/commoncriteria/pp-template/wiki/Security-Requirements-Section)
 * * [Security Functional Requirements](https://github.com/commoncriteria/pp-template/wiki/Security-Functional-Requirements-Section)
 * * * [SFR Classes and Families](https://github.com/commoncriteria/pp-template/wiki/SFR-Classes-and-Families)
-* * * SFR Components
+* * * Components
 * * [Security Requirements Rationale](https://github.com/commoncriteria/pp-template/wiki/Security-Requirements-Rationale)
 * * Security Assurance Requirements
 * Appendix: Optional Requirements
