@@ -1,6 +1,6 @@
 ## 18 December 2023
 
-* Modified the schema to allow a ```<using-cc2022>``` preference to be included in the ```<pp-preferences>``` element. It's not hooked up to anything yet, but PPs that intend to be CC:2022 compliant should include it. Eventually this preference will go away and all PPs will be CC:2022 compliant.
+* Modified the schema to allow a ```<using-cc2022/>``` preference to be included in the ```<pp-preferences>``` element. It's not hooked up to anything yet, but PPs that intend to be CC:2022 compliant should include it. Eventually this preference will go away and all PPs will be CC:2022 compliant.
 
 ## 13 December 2023
 
