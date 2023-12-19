@@ -1,8 +1,8 @@
-8 December 2023
+Updated 19 December 2023
 
 According to CC:2022, "OSPs are security rules, procedures, or guidelines imposed in the operational environment. OSPs can be made by an organization controlling the operational environment of the TOE, or they can be made by legislative or regulatory bodies. OSPs can apply to the TOE and/or the operational environment of the TOE."
 
-This is an optional section in the XML.
+Having Organizational Security Policies is optional, but having an Organizational Security Policies section is not. 
 
 The Organizational Security Policies section can be defined in the usual three ways:
 ```xml
@@ -31,4 +31,11 @@ Each OSP includes a description, a reference to one or more Objectives or Operat
 				management over the OS.</rationale>
 		</objective-refer>
 	</OSP>
+```
+
+If the PP defines no OSPs, then the Organizational Security Policies section should look like this:
+```xml
+     <sec:Organizational_Security_Policies>
+        <OSPs/>
+     </sec:Organizational_Security_Policies>
 ```
