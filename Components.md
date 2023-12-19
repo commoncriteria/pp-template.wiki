@@ -55,6 +55,20 @@ For all the details, see [Dependencies](https://github.com/commoncriteria/pp-tem
 
 ### Consistency Rationale
 
+Consistency rationales are required only for SFRs within the Modified SFRs and Additional SFRs sections of a PP-Module. 
+
+```xml
+       <f-component cc-id="fia_x509_ext.3" id="os-fia-x509-ext-3" name="X.509 Certificate Use and Management">
+            <consistency-rationale>This SFR defines additional uses for X.509 certificate functionality that
+                 do not conflict with those defined in the GPOS PP.</consistency-rationale>
+```
+This information is used to auto-fill the "Consistency of Requirements" section in the "Consistency Rationale" section for each base PP.
+
+>   The consistency rationale shall demonstrate that the unions of SPDs, objectives, and SFRs defined in the
+>   PP-Module and in its PP-Module Base do not lead to a contradiction. (CC:2022 Part1, Rev 1, Sec C.2.2.3, p. 139).
+
+See, Consistency Rationale. 
+
 ### Extended Component Information
 
 ### Description
