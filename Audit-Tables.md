@@ -1,6 +1,6 @@
-14 December 2023
+Updated 19 December 2023
 
-Audit Tables can be automatically generated for audit events that are defined using the ```<audit-event>``` tag as part of a ```<f-component>``` element. This requires that the ```<audit-events-in-sfrs/>``` tag be specified in the ```<pp-preferences>``` element near the top of the XML document. Soon this will be the default. 
+Audit Tables can be automatically generated for [Audit Events](https://github.com/commoncriteria/pp-template/wiki/Audit-Events) that are defined using the ```<audit-event>``` tag as part of a ```<f-component>``` element. This requires that the ```<audit-events-in-sfrs/>``` tag be specified in the ```<pp-preferences>``` element near the top of the XML document. Soon this will be the default. 
 
 Some audit tables are automatically placed in the document and others require that an ```<audit-table>``` element be defined. The audit table for Mandatory SFRs must be declared in the XML. Historically this table appears within the FAU_GEN.1 SFR, but it makes more sense if it is placed at the beginning of the SFR section before all of the Mandatory SFRs. This makes sense because the audit tables for Optional, Objective, Implementation-based, and Selection-based SFRs are automatically placed at the beginning of their respective sections in Appendixes A and B. This is just being consistent.
 
@@ -106,4 +106,4 @@ So, a typical FAU_GEN.1 might look something like this:
      </selectables></h:li>
 ```						
 
-See also, audit events, xrefs.
+See also, [Audit Events](https://github.com/commoncriteria/pp-template/wiki/Audit-Events), xrefs.
