@@ -2,7 +2,7 @@
 
 Each PP must contain an Introduction section that is fairly open form, but must be of the following form: 
 
-* Introductory Text Section
+* Introductory Text Section (includes PP Overview)
 * [Terminology Sections (CC Terms and Tech Terms)](https://github.com/commoncriteria/pp-template/wiki/Terminology-Sections)
 * [Other sections (optional)](https://github.com/commoncriteria/pp-template/wiki/Other-Introductory-Sections)
 * [Use Cases (optional)](https://github.com/commoncriteria/pp-template/wiki/Use-Cases-Section)
