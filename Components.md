@@ -45,7 +45,7 @@ But sometimes SFRs can be both optional and selection-based, for example. And SF
 
 ### Audit Events
 
-See Audit Events
+See [Audit Events](https://github.com/commoncriteria/pp-template/wiki/Audit-Events)
 
 ### Management Functions
 
