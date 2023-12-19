@@ -47,3 +47,5 @@ But sometimes SFRs can be both optional and selection-based, for example. And SF
 
 See Audit Events
 
+### Management Functions
+
