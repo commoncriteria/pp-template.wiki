@@ -53,11 +53,11 @@ Welcome to the PP Developers Wiki.
 * Evaluation Activities
 * Selections and Assignments
 * Components and Elements
-* Dependencies
+* [Dependencies](https://github.com/commoncriteria/pp-template/wiki/Dependencies)
 * [Audit Tables](https://github.com/commoncriteria/pp-template/wiki/Audit-Tables)
 * [Audit Events](https://github.com/commoncriteria/pp-template/wiki/Audit-Events)
 * Management Functions
 
-# Old Information
+# Creating a new Repo
 
-See the [Getting Started Page](https://github.com/commoncriteria/pp-template/wiki/Getting-Started) or any of the other topics on the right for more information.
+* [Getting Started](https://github.com/commoncriteria/pp-template/wiki/Getting-Started)
