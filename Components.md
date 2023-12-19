@@ -41,6 +41,18 @@ But sometimes SFRs can be both optional and selection-based, for example. And SF
 
 ### Dependencies
 
+The first XML element inside the ```<f-component>``` is zero or more ```<depends>``` elements. The ```<depends>``` element used to express the conditions on which selection-based SFRs are to be claimed in the Security Target.
+
+The basic form is:
+
+```xml
+	<f-component id="sfr-fau-gen-1" cc-id="fau_gen.1" name="Audit Data Generation" status="sel-based">
+		<depends on-sel="sel-rot2-audit"/>  
+```
+where the SFR FAU_GEN.1 is claimed in the ST only if a selection elsewhere in the document with the _id_ of "sel-rot2-audit" is made by the ST Author. The dependency need not be on a selection--it could be a use case, a platform, or anything else with an _id_ attribute. 
+
+For all the details, see [Dependencies](https://github.com/commoncriteria/pp-template/wiki/Dependencies).
+
 ### Consistency Rationale
 
 ### Extended Component Information
