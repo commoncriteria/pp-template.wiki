@@ -4,7 +4,7 @@ Each SFR is defined within an ```<f-component>``` element. Each f-component shou
 
 * Component declaration and attributes
 * Dependencies (if necessary)
-* Consistency Rationale (if extended)
+* Consistency Rationale (Modified and Additional SFRs in PP Modules only)
 * Extended Component Information (if extended)
 * Description (if extended)
 * Elements (one or more)
