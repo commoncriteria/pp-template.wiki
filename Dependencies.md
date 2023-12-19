@@ -78,5 +78,4 @@ In theory, dependencies can point at selections in other documents. For example,
         <external-doc ref="pkg-tls"/>
      </depends>
 ```
-would create a dependency on the selection with id="sel-aes-cbc-128" in the TLS package as references in the ```<include-pkg>``` section. But I am skeptical as to whether this currently works. 
-
+would create a dependency on the selection with id="sel-aes-cbc-128" in the TLS package as defined in the ```<include-pkg>``` section. But I am skeptical as to whether this currently works. Certainly it should. If it doesn't, then someday it will.
