@@ -55,7 +55,7 @@ Welcome to the PP Developers Wiki.
 * Components and Elements
 * Dependencies
 * [Audit Tables](https://github.com/commoncriteria/pp-template/wiki/Audit-Tables)
-* Audit Events
+* [Audit Events](https://github.com/commoncriteria/pp-template/wiki/Audit-Events)
 * Management Functions
 
 # Old Information
