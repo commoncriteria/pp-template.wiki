@@ -36,7 +36,7 @@ The _type_ attribute can be set to "optional" to indicate that the audit event s
 ```
 The above would be represented in the audit table with an "Auditable Events" entry of **[selection:** _Establishment/Termination of a HTTPS session, None_**]**. The ST Author gets to decide whether that audit event is required.
 
-Similarly, the ```<audit-event-info>``` tag can have a _type_ attribute that can be set to "optional." This makes the the information selectable. In the above example, the "Additional Audit Record Contents" would contain **[selection:**_Non-TOE endpoint of connection (IP address), None_**]**.
+Similarly, the ```<audit-event-info>``` tag can have a _type_ attribute that can be set to "optional." This makes the the information selectable. In the above example, the "Additional Audit Record Contents" would contain **[selection:** _Non-TOE endpoint of connection (IP address), None_**]**.
 
 The _table_ attribute is used to assign an audit event into a particular table. This is especially useful for audit events that appear attached to SFRs in an "Additional SFRs" section of a PP Module. In this case the audit tables must be manually declared and each audit event must be specifically assigned to the table.
 
