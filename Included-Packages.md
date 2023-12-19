@@ -1,4 +1,4 @@
-5 December 2023
+Updated 19 December 2023
 
 The Included Packages section specifies the Functional Packages that may be claimed in an evaluation against this PP. 
 
@@ -28,3 +28,4 @@ Each ```<include-pkg>``` element specifies each package, and the location of the
   </include-pkg>
 ```
 
+See also, [Dependencies](https://github.com/commoncriteria/pp-template/wiki/Dependencies).
