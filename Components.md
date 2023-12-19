@@ -7,8 +7,14 @@ Each SFR is defined within an ```<f-component>``` element. Each f-component shou
 * Consistency Rationale (if extended)
 * Extended Component Information (if extended)
 * Description (if extended)
-* Elements (including Evaluation Activities and Rules)
+* Elements
+* * Title (requirements text)
+* * Extended Component Definition Title (optional)
+* * Application Notes (optional)
+* * Evaluation Activities
+* * Rules (optional)
 * Audit Events (if any)
+* Management Functions (in the future)
 
 ### Component Declaration
 
