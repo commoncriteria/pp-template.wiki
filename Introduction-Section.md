@@ -1,8 +1,11 @@
-7 December 2023
+Updated 19 December 2023
 
-Each PP must contain an Introduction section that is fairly open form, but must be of the following form: 
+CC:2022 Part 1 (Annex B) requires only that the Introduction include a [PP Reference](https://github.com/commoncriteria/pp-template/wiki/PP-Reference) and a PP Overview. In NIAP PPs, the PP Reference appears before the Introduction, so technically only the PP Overview is required.
+
+There are some restrictions on the order of sections.
 
 * Introductory Text Section
+* PP Overview
 * [Terminology Sections (CC Terms and Tech Terms)](https://github.com/commoncriteria/pp-template/wiki/Terminology-Sections)
 * [Other sections (optional)](https://github.com/commoncriteria/pp-template/wiki/Other-Introductory-Sections)
 * [Use Cases (optional)](https://github.com/commoncriteria/pp-template/wiki/Use-Cases-Section)
