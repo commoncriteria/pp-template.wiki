@@ -19,6 +19,8 @@ Each SFR is defined within an ```<f-component>``` element. Each f-component shou
 * Audit Events (if any)
 * Management Functions (in the future)
 
+Each of these constructs is discussed below.
+
 ### Component Declaration
 
 ```xml
