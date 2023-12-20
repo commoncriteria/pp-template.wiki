@@ -137,7 +137,16 @@ For the details on Elements, see Elements.
 
 ### Audit Events
 
-See [Audit Events](https://github.com/commoncriteria/pp-template/wiki/Audit-Events)
+Audit events are defined after the last element. They look something like this:
+```xml
+	<audit-event>
+		<audit-event-descr>Failure to establish a HTTPS Session.</audit-event-descr>
+                <audit-event-info>Reason for failure.</audit-event-info>
+                <audit-event-info>Non-TOE endpoint of connection (IP address) for failures.</audit-event-info>
+	</audit-event>
+```
+
+For all the details on audit events, see [Audit Events](https://github.com/commoncriteria/pp-template/wiki/Audit-Events)
 
 ### Management Functions
 
