@@ -3,6 +3,11 @@
 ### Updates to boilerplate
 If you add the ```<using-cc2022/>``` element to the ```<pp-preferences>``` then the following boilerplate is updated to CC:2022:
 * The bibliography. Also the CEM reference is now auto-generated.
+* Updated boilerplate text for Implicitly Satisfied Requirements.
+* Updated boilerplate text for referring to the CC version
+
+Also
+* Refinement to the boilerplate text describing Refinements.
 
 ## 18 December 2023
 
