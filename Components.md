@@ -71,9 +71,20 @@ See, Consistency Rationale.
 
 ### Extended Component Information
 
+If an SFR is an extended component, that is, its name ends in "EXT," its Extended Component Definition (ECD) must appear in the PP. ECDs are generated from information provided throughout the document and auto-generated into Appendix C.
+
+The following information must be provided for each Extended Component: 
+
+#### Component Leveling
+Component leveling is a diagram that is auto-generated from the component hierarchy. The ```<comp-lev>``` element contains the text that appears beneath the diagram. It must be written as a sentence fragment describing the requirement. 
 ```xml
 	<comp-lev>specifies how audit data may be transmitted or removed from the TOE, which is not 
 		covered by any FCS_STG component.</comp-lev>
+```
+
+#### Management Functions and Auditable Events
+ECDs must include management functions and auditable events that a PP Author might consider requiring for an SFR. Since this PP is defining a Component that is not in the CC Catalog, this is guidance for future PP Authors who might want to pick the Component out of this PP and use it somewhere else. And so this requirement is fit into the seamless global web of requirements that is the Common Criteria. That's the theory anyway.
+```xml
 	<management>The following actions could be considered for the management functions in FMT:
 		<h:ol type="a">
 			<h:li>Ability to configure and manage the audit system and audit data,
@@ -87,6 +98,11 @@ See, Consistency Rationale.
 			<h:li>On failure of logging function, capture record of failure and record upon restart of logging function.</h:li>
 		</h:ol>
 	</audit>
+```
+
+#### Dependencies
+Also for the theoretical catalog, this entry lists the other Components on which our Extended Component depends. 
+```xml
 	<dependencies><h:br/>
 		FAU_GEN.1 Audit Data Generation
         </dependencies>
