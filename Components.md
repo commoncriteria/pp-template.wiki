@@ -9,7 +9,7 @@ Each SFR is defined within an ```<f-component>``` element. Each f-component shou
 * * Component Leveling
 * * Management Functions and Audit Events
 * * Dependencies
-* Description (totally optional)
+* Description (totally optional, seldom used)
 * Elements (one or more)
 * * Title (requirements text)
 * * Extended Component Definition Title (optional)
