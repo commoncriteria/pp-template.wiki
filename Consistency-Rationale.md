@@ -1,4 +1,4 @@
-20 December 2023 (draft
+20 December 2023 (draft)
 
 ### Consistency Rationale for PP-Modules
 
