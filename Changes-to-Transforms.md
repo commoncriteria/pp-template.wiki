@@ -1,3 +1,9 @@
+## 20 December 2023
+
+### Updates to boilerplate
+If you add the ```<using-cc2022/>``` element to the ```<pp-preferences>``` then the following boilerplate is updated to CC:2022:
+* The bibliography. Also the CEM is now auto-generated.
+
 ## 18 December 2023
 
 ### Added ```<using-cc2022>``` element to ```<pp-preferences>```
