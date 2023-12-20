@@ -72,7 +72,7 @@ This information is used to auto-fill the "Consistency of Requirements" section 
 >   The consistency rationale shall demonstrate that the unions of SPDs, objectives, and SFRs defined in the
 >   PP-Module and in its PP-Module Base do not lead to a contradiction. (CC:2022 Part1, Rev 1, Sec C.2.2.3, p. 139).
 
-See, Consistency Rationale. 
+See, [Consistency Rationale](https://github.com/commoncriteria/pp-template/wiki/Consistency-Rationale). 
 
 ### Extended Component Information
 
@@ -124,6 +124,16 @@ This is a totally optional element that you can use to display some text after t
 ```
 
 ### Elements
+Every SFR consists of at least one element. This means that every ```<f-component>``` XML element contains at least one ```<f-element>``` element. Yes, the overloaded use of the term "element" is confusing. Elements are both XML constructs and CC constructs. The CC element construct is represented in NIAP XML by the ```<f-element>``` element.
+
+Elements have the following structure in NIAP XML:
+* Title (requirements text)
+* Extended Component Definition Title (optional)
+* Application Notes (optional)
+* Evaluation Activities
+* Rules (optional)
+
+For the details on Elements, see Elements.
 
 ### Audit Events
 
@@ -131,3 +141,4 @@ See [Audit Events](https://github.com/commoncriteria/pp-template/wiki/Audit-Even
 
 ### Management Functions
 
+Someday Management Functions will be attached to SFRs the same way that Audit Events are. But that day is not today.
