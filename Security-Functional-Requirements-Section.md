@@ -32,6 +32,6 @@ The framework automatically generates a Security Functional Requirements Rationa
 
 See also,
 * [SFR Classes and Families](https://github.com/commoncriteria/pp-template/wiki/SFR-Classes-and-Families)
-* Components
+* [Components](https://github.com/commoncriteria/pp-template/wiki/Components)
 * [Audit Tables](https://github.com/commoncriteria/pp-template/wiki/Audit-Tables)
 
