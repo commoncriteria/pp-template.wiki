@@ -6,6 +6,9 @@ Each SFR is defined within an ```<f-component>``` element. Each f-component shou
 * Dependencies (if necessary)
 * Consistency Rationale (Modified and Additional SFRs in PP Modules only)
 * Extended Component Information (if extended)
+* * Component Leveling
+* * Management Functions and Audit Events
+* * Dependencies
 * Description (if extended)
 * Elements (one or more)
 * * Title (requirements text)
@@ -73,6 +76,8 @@ See, Consistency Rationale.
 
 If an SFR is an extended component, that is, its name ends in "EXT," its Extended Component Definition (ECD) must appear in the PP. ECDs are generated from information provided throughout the document and auto-generated into Appendix C.
 
+The Extended Component Definition is the way the new requirement that you just made up is fit into the seamless network of requirements that is the Common Criteria. It's the price you pay for straying from the globally recognized path. It's a pretty good reason to use existing requirements if you possibly can. 
+
 The following information must be provided for each Extended Component: 
 
 #### Component Leveling
@@ -83,7 +88,7 @@ Component leveling is a diagram that is auto-generated from the component hierar
 ```
 
 #### Management Functions and Auditable Events
-ECDs must include management functions and auditable events that a PP Author might consider requiring for an SFR. Since this PP is defining a Component that is not in the CC Catalog, this is guidance for future PP Authors who might want to pick the Component out of this PP and use it somewhere else. And so this requirement is fit into the seamless global web of requirements that is the Common Criteria. That's the theory anyway.
+ECDs must include management functions and auditable events that a PP Author might consider requiring for an SFR. Since this PP is defining a Component that is not in the CC Catalog, this is guidance for future PP Authors who might want to pick the Component out of this PP and use it somewhere else. That's the theory anyway.
 ```xml
 	<management>The following actions could be considered for the management functions in FMT:
 		<h:ol type="a">
@@ -101,7 +106,7 @@ ECDs must include management functions and auditable events that a PP Author mig
 ```
 
 #### Dependencies
-Also for the theoretical catalog, this entry lists the other Components on which our Extended Component depends. 
+Also for the theoretical global catalog of requirements, this entry lists the other Components on which our Extended Component depends. 
 ```xml
 	<dependencies><h:br/>
 		FAU_GEN.1 Audit Data Generation
