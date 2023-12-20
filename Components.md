@@ -9,7 +9,7 @@ Each SFR is defined within an ```<f-component>``` element. Each f-component shou
 * * Component Leveling
 * * Management Functions and Audit Events
 * * Dependencies
-* Description (if extended)
+* Description (totally optional)
 * Elements (one or more)
 * * Title (requirements text)
 * * Extended Component Definition Title (optional)
@@ -114,6 +114,12 @@ Also for the theoretical global catalog of requirements, this entry lists the ot
 ```
 
 ### Description
+This is a totally optional element that you can use to display some text after the declaration of an SFR and before the first element. It is very seldom used.
+```xml
+    <description>
+       This is something that I want to say up front about this requirement, but I don't have to. Most people use App Notes for this.
+    </description>
+```
 
 ### Elements
 
