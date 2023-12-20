@@ -71,6 +71,27 @@ See, Consistency Rationale.
 
 ### Extended Component Information
 
+```xml
+	<comp-lev>specifies how audit data may be transmitted or removed from the TOE, which is not 
+		covered by any FCS_STG component.</comp-lev>
+	<management>The following actions could be considered for the management functions in FMT:
+		<h:ol type="a">
+			<h:li>Ability to configure and manage the audit system and audit data,
+				including the ability to configure name/address of audit/logging server
+				to which to send audit/logging records.</h:li>
+		</h:ol>
+	</management>
+	<audit>The following actions should be auditable if FAU_GEN Security audit data generation 
+		is included in the PP/ST:
+		<h:ol type="a">
+			<h:li>On failure of logging function, capture record of failure and record upon restart of logging function.</h:li>
+		</h:ol>
+	</audit>
+	<dependencies><h:br/>
+		FAU_GEN.1 Audit Data Generation
+        </dependencies>
+```
+
 ### Description
 
 ### Elements
