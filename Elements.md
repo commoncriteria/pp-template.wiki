@@ -1,4 +1,4 @@
-20 December 2023
+21 December 2023
 
 Common Criteria Components contain one or more Elements. Each Component is a requirement and each Element is a part of that requirement. Component names look like FCS_COP.1, Element names look like FCS_COP.1.1.
 
