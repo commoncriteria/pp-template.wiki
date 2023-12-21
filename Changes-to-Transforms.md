@@ -1,3 +1,7 @@
+## 21 December 2023
+
+* Updated Package schema to allow the ```<using-2022/>``` preference.
+
 ## 20 December 2023
 
 ### Updates to boilerplate
