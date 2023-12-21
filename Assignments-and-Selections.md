@@ -24,15 +24,33 @@ Classic Selections use the confusingly similar ```<selectables>``` and ```<selec
            <selectable>The first thing</selectable>
            <selectable>The second thing</selectable>
            <selectable>The last thing</selectable>
-       </seelctables>
+       </selectables>
 ```
-Which results in html that looks something like this: **[selection:** _The first thing, The second thing. The last thing_**]**
-
+Which results in HTML that looks something like this: **[selection:** _The first thing, The second thing. The last thing_**]**.
 
 The semantics of this basic Selection is that you must select at least one thing, and you may select more than one.
 
-The framework generates something like [selection: The first thing, The second thing. The last thing]
+If you want to limit selection to only one item, use the _onlyone_ attribute on the ```<selectables>``` element.
 
-If you want to limit 
+```xml
+       <selectables onlyone="yes">
+           <selectable>The first thing</selectable>
+           <selectable>The second thing</selectable>
+           <selectable>The last thing</selectable>
+       </selectables>
+```
+This results in HTML that looks something like this: **[selection, choose one of:** _The first thing, The second thing. The last thing_**]**. This also allows the ST Wizard and the Automation framework to enforce that only one selection is made.
+
+If you want to make one selection exclusive, then use the _exclusive_ attribute on the ```<selectable>``` element. 
+
+```xml
+       <selectables>
+           <selectable>The first thing</selectable>
+           <selectable>The second thing</selectable>
+           <selectable exclusive="yes">No other thing</selectable>
+       </selectables>
+```
+In this case, if "The last thing" is selected, then no other things can be selected. Usually this is used in a "No other thing" or "None" situation. If there are only two selectables, and one of them is "None," it's preferable to use _exclusive_ rather than _onlyone_ because the case is so obvious that the "choose one of" text is not necessary. The _exclusive_ attribute doesn't produce any other text, but in that situation is performs as one would expect.
+
 
 
