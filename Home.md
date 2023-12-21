@@ -52,7 +52,7 @@ Welcome to the PP Developers Wiki.
 
 * Evaluation Activities
 * Selections and Assignments
-* Components and Elements
+* [Components](https://github.com/commoncriteria/pp-template/wiki/Components) and Elements
 * [Dependencies](https://github.com/commoncriteria/pp-template/wiki/Dependencies)
 * [Audit Tables](https://github.com/commoncriteria/pp-template/wiki/Audit-Tables)
 * [Audit Events](https://github.com/commoncriteria/pp-template/wiki/Audit-Events)
