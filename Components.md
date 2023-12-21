@@ -1,4 +1,4 @@
-20 December 2023
+21 December 2023
 
 Each SFR is defined within an ```<f-component>``` element. Each f-component should have the following structure:
 
@@ -133,7 +133,7 @@ Elements have the following structure in NIAP XML:
 * Evaluation Activities
 * Rules (optional)
 
-For the details on Elements, see Elements.
+For the details on Elements, see [Elements](https://github.com/commoncriteria/pp-template/wiki/Elements).
 
 ### Audit Events
 
