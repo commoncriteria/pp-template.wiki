@@ -57,4 +57,15 @@ In this case, if "No other thing" is selected, then no other things can be selec
 ##### _id_ attributes
 In order for a selection to be used elsewhere in a dependency or a rule, the ```<selectable>``` must have an _id_ attribute. The _id_ must be unique within the document so it is best include the SFR as part of the name. 
 
-  
+```xml
+       <selectables>
+           <selectable id="sel-fcs-cop-1-1stthing">The first thing</selectable>
+           <selectable id="sel-fcs-cop-1-2ndthing">The second thing</selectable>
+           <selectable exclusive="yes">No other thing</selectable>
+       </selectables>
+```
+Elsewhere you could declare a selection-based Component to depend on one of these selections using ```<depends on-sel="sel-fcs-cop-1-1stthing"/>```. See also, [Dependencies](https://github.com/commoncriteria/pp-template/wiki/Dependencies).
+
+
+
+
