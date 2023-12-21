@@ -66,6 +66,25 @@ In order for a selection to be used elsewhere in a dependency or a rule, the ```
 ```
 Elsewhere you could declare a selection-based Component to depend on one of these selections using ```<depends on-sel="sel-fcs-cop-1-1stthing"/>```. See also, [Dependencies](https://github.com/commoncriteria/pp-template/wiki/Dependencies).
 
+##### Formatting a Selection Construct
+There are a couple ways to change the appearance of a Selection construct in HTML. 
+
+The _linebreak_ attribute can be used to have the Selections display as a bulleted list.
+
+```xml
+       <selectables linebreak="yes">
+           <selectable id="sel-fcs-cop-1-1stthing">The first thing</selectable>
+           <selectable id="sel-fcs-cop-1-2ndthing">The second thing</selectable>
+           <selectable exclusive="yes">No other thing</selectable>
+       </selectables>
+```
+This is displayed something like:
+       **[selection:**
+             * _The first thing_
+             * _The second thing_
+             * _No other thing_
+         **]**
+
 
 
 
