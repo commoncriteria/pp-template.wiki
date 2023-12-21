@@ -29,3 +29,45 @@ The basic structure of an ```<f-element>``` is something like this:
 ```
 
 Each of these sections is discussed in greater detail below.
+
+### Title
+The ```<title>``` tag contains the actual text of the requirement. The schema allows almost anything to be in the title, but generally it consists of English words and Selections and Assignments.
+
+A Management Functions Table is a special case of Title contents. See, Management Functions.
+
+For details on Assignments and Selections, see Assignments and Selections.
+
+### Extended Component Definition Title (Extended Components only)
+This tag is used only for Elements that are part of an Extended Component and that have a Title that contains a Selection or Assignment with an _id_ attribute. In this case, the ```<ext-comp-def-title>``` tag should be populated with a version of the Title with all Selections replaced by Assignments, and with all _id_ attributes removed from Selections and Assignments. This version of the Title is used when the Title is copied into the ECD Appendix. This prevents the Title from being mis-rendered in the ECD Appendix.
+
+If the Component is not Extended, or does not contain a a Selection or an Assignment with an id, then the ```<ext-comp-def-title>``` tag can be omitted.
+
+### Application Note
+Application notes are indicated with the ```<note role="application">``` tag. Generally, App Notes contain guidance for ST Authors. Generally they provide guidance on filling out the Selections and Assignments. Additionally,
+
+* If the SFR is selection-based, the App Note should document the selections that cause it to be claimed,
+* If the SFR is Implementation-based, the App Note should document the product feature that it depends on,
+* If any selections in the Element cause other SFRs to be claimed in the ST, then these should be documented.
+
+### Evaluation Activities
+Evaluation Activities, formerly known as Assurance Activities, are defined at the Element level rather than the Component level.
+
+In most SFRs, the EAs are specified in the last Element and they apply to the entire Component. For this case, you can use the ```<aactivity>``` tag without any attributes. 
+
+If an EA has to be applied to a particular Element, then use the _level_ attribute ```<aactivity level="element">```. This is fairly rare, but it does come up (e.g. the massive IPSec SFR).
+
+If a Component has both element- and component-level EAs, the Component level EA should be specified with ```<aactivity level="component">```.
+
+For more on Evaluation Activities, see Evaluation Activities.
+
+### Rules
+Rules are a new non-official construct used by the automation framework to help automate the validation of the CC Document by, for example, ensuring the consistency of selections across the document. They are completely optional.
+
+In the published document, rules generally appear as part of the App Notes, and in an Appendix.
+
+For the details on Rules, see Rules.
+
+
+
+
+ 
