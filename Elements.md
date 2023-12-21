@@ -43,10 +43,10 @@ This tag is used only for Elements that are part of an Extended Component and th
 If the Component is not Extended, or does not contain a a Selection or an Assignment with an id, then the ```<ext-comp-def-title>``` tag can be omitted.
 
 ### Application Note
-Application notes are indicated with the ```<note role="application">``` tag. Generally, App Notes contain guidance for ST Authors. Generally they provide guidance on filling out the Selections and Assignments. Additionally,
+Application notes are indicated with the ```<note role="application">``` tag. App Notes contain guidance for ST Authorson filling out the Selections and Assignments. Additionally,
 
-* If the SFR is selection-based, the App Note should document the selections that cause it to be claimed,
-* If the SFR is Implementation-based, the App Note should document the product feature that it depends on,
+* If the SFR is Selection-based, the App Note should document the selections that cause the Component to be claimed,
+* If the SFR is Implementation-based, the App Note should document the product feature that the Component depends on,
 * If any selections in the Element cause other SFRs to be claimed in the ST, then these should be documented.
 
 ### Evaluation Activities
@@ -63,7 +63,7 @@ For more on Evaluation Activities, see Evaluation Activities.
 ### Rules
 Rules are a new non-official construct used by the automation framework to help automate the validation of the CC Document by, for example, ensuring the consistency of selections across the document. They are completely optional.
 
-In the published document, rules generally appear as part of the App Notes, and in an Appendix.
+In the published document, rules generally appear as part of the App Notes and in an Appendix.
 
 For the details on Rules, see Rules.
 
