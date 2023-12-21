@@ -79,13 +79,14 @@ The _linebreak_ attribute can be used to have the Selections display as a bullet
        </selectables>
 ```
 This is displayed something like:
-`
-       **[selection:**
+```
+       [selection:
              * _The first thing_
              * _The second thing_
              * _No other thing_
-         **]**
-`
+       ]
+```
+
 
 
 
