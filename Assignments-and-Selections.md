@@ -14,11 +14,10 @@ They can be pretty much anywhere in an Element Title, even inside Selections.
 ```
 The App Note for the containing Element should include guidance on how to fill out all Assignments.
 
-### Selections
+### Classic Selections
 Selections are much more complicated than Assignments. NIAP XML supports two kinds of Selections: Classic Selections and Table-based Selections.
 
-#### Classic Selections
-Classic Selections use the confusingly similar ```<selectables>``` and ```<selectable>``` elements. ```<selectables>``` defines the set of ```<selectable>``` values.
+All Selections use the confusingly similar ```<selectables>``` and ```<selectable>``` elements. ```<selectables>``` defines the set of ```<selectable>``` values.
 ```xml
        <selectables>
            <selectable>The first thing</selectable>
@@ -88,7 +87,19 @@ This is displayed something like:
 ```
 The appearance of individual Selections can be modified using the _style_ attribute on the ```<selectable>``` element. This attribute is supposed to be passed along to the underlying HTML ```<li>``` element. Good luck. You're on your own with that one.
 
-##### Corner Cases
+##### Non-Selectable Selections
+A non-selectable selection is necessary when an SFR is refined by striking through one or more items in a Selection. The items need to be displayed, but can't be selected. For this corner case, use the ```<not-selectable>``` element in place of the ```<selectable>``` element and supply your own text formatting.
+```xml
+       <selectables="yes">
+           <selectable id="sel-fcs-cop-1-1stthing">The first thing</selectable>
+           <not-selectable><h:i><h:s>The second thing</h:s></h:i></not-selectable>
+           <selectable exclusive="yes">No other thing</selectable>
+       </selectables>
+```
+The second thing should appear in italics with strikethrough, and the ST Wizard knows not to allow the selection.
+
+### Table-based Selections
+
 
 
 
