@@ -81,12 +81,14 @@ The _linebreak_ attribute can be used to have the Selections display as a bullet
 This is displayed something like:
 ```
        [selection:
-             * _The first thing_
-             * _The second thing_
-             * _No other thing_
+             * The first thing
+             * The second thing
+             * No other thing
        ]
 ```
+The appearance of individual Selections can be modified using the _style_ attribute on the ```<selectable>``` element. This attribute is supposed to be passed along to the underlying HTML ```<li>``` element. Good luck. You're on your own with that one.
 
+##### Corner Cases
 
 
 
