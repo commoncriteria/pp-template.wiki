@@ -30,6 +30,10 @@ The basic structure of an ```<f-element>``` is something like this:
 
 Each of these sections is discussed in greater detail below.
 
+### ```<f-element>``` Declaration
+
+Every ```<f-element>``` must have an _id_ attribute that is unique to the document. I like to use a form of the Element name because that way it's easier to find the problem when somebody finds an error in the HTML document.
+
 ### Title
 The ```<title>``` tag contains the actual text of the requirement. The schema allows almost anything to be in the title, but generally it consists of English words and Selections and Assignments.
 
