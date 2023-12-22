@@ -1,6 +1,7 @@
 ## 22 December 2023
 * Fixed typo in Modules Consistency of Objectives
 * Fixed typo in Bibliography boilerplate
+* Fixed Base PP Short Names in Security Objectives Rationale in Modules
 
 ## 21 December 2023
 * Updated Package schema to allow the ```<using-2022/>``` preference.
