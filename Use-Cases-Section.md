@@ -1,4 +1,4 @@
-5 December 2023
+Updated 22 December 2023
 
 ## Use Cases
 
@@ -17,7 +17,7 @@ a config element might contain
 ```xml
   <ref-id>sel-fcs-cop-1-aes-cbc-128</ref-id>
 ```
-where _sel-fcs-cop-1-aes-cbc-128_ is an identifier associated with a selection elsewhere in the document.
+where _sel-fcs-cop-1-aes-cbc-128_ is an identifier associated with a selection elsewhere in the document. Likewise, SFRs can be included through use cases by specifying them by _id_ in the same manner.
 
 The ```<config>``` element is optional. If it is not included, then the use cases are just words that appear in the document and have no effect on ST claims.
 
@@ -54,3 +54,5 @@ The PP Author needs to create a section for the Use Cases. A complete Use Case s
       </usecases>
     </section>
 ```
+
+If at least one use case includes a ```<config>``` element, then an Appendix listing all the use cases and configurations will be auto-generated. It generally appears near the end of the document, just before the Acronyms and Bibliography.
