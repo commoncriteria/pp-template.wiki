@@ -1,5 +1,8 @@
-## 21 December 2023
+## 22 December 2023
+* Fixed typo in Modules Consistency of Objectives
+* Fixed typo in Bibliography boilerplate
 
+## 21 December 2023
 * Updated Package schema to allow the ```<using-2022/>``` preference.
 
 ## 20 December 2023
