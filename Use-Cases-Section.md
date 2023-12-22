@@ -17,7 +17,9 @@ a config element might contain
 ```xml
   <ref-id>sel-fcs-cop-1-aes-cbc-128</ref-id>
 ```
-where _sel-fcs-cop-1-aes-cbc-128_ is an identifier associated with a selection elsewhere in the document. Likewise, SFRs can be included through use cases by specifying them by _id_ in the same manner.
+where _sel-fcs-cop-1-aes-cbc-128_ is an identifier associated with a selection elsewhere in the document. 
+
+SFRs can be included in the ST through use cases by specifying them by _id_ in the same manner. In such cases, the SFR should include a ```<depends on-uc="usecaseid"/>``` element indicating the dependency on the use-case. 
 
 The ```<config>``` element is optional. If it is not included, then the use cases are just words that appear in the document and have no effect on ST claims.
 
