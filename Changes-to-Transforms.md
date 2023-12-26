@@ -1,3 +1,6 @@
+## 26 December 2023
+* Changed Security Requirements Direction heading in Modules to use the expanded PP Name
+
 ## 22 December 2023
 * Fixed typo in Modules Consistency of Objectives
 * Fixed typo in Bibliography boilerplate
