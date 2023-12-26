@@ -81,6 +81,8 @@ Naturally, if there are no extended SFRs within a Class, then there is no need t
 
 The ```<ext-comp-def>``` elements (if any) are followed by one or more SFRs, organized alphabetically by Family, and by number or iteration within a Family. 
 
+There is a special case in Modules where an ```<ext-comp-def>``` tag should not be used. This is when there are multiple versions of the same SFR in a Module listed under the Additional SFRs section under multiple Base PPs. Only one of them should have an ```<ext-comp-def>``` element, and all the other ```<f-component>``` elements should have their _notnew_ attribute set to _true_.  See also, [Components](https://github.com/commoncriteria/pp-template/wiki/Components). 
+
 ### New Families
 New Families are represented in the XML in the same way as Extended Families, except that the new Family necessarily causes a change to the Class definition, so an ```<ext-comp-class>``` element should be included in the Class along with the ```<ext-comp-def>``` and ```<family-behavior>``` elements.
 
