@@ -1,6 +1,7 @@
 ## 26 December 2023
 * Changed Security Requirements Direction heading in Modules to use the expanded PP Name
 * Added captions and numbers to the tables in the Consistency Rationale section of Modules
+* Added caption and number for Acronyms table
 
 ## 22 December 2023
 * Fixed typo in Modules Consistency of Objectives
