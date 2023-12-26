@@ -3,6 +3,7 @@
 * Added captions and numbers to the tables in the Consistency Rationale section of Modules
 * Added caption and number for Acronyms table
 * Fixed a problem with Section numbering in an ```<additional-sfrs>``` section.
+* Fixed a problem with empty ```<management>``` and ```<audit>``` tags not displaying default text in ECD Appendix.
 
 ## 22 December 2023
 * Fixed typo in Modules Consistency of Objectives
