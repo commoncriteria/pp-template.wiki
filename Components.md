@@ -39,6 +39,10 @@ The "invisible" status is poorly documented. If all goes well, no one should hav
 
 In Modules, most Components do not need the _status_ attribute. Their status is determined by the section they are in: ```<man-sfrs>```, ```<opt-sfrs>```, ```<obj-sfrs>```, ```<impl-dep-sfrs>```, or ```<sel-sfrs>```. 
 
+Sometimes in Modules you need to use the _notnew_ attribute to suppress multiple occurrences of SFRs from appearing in the ECD Appendix. This attribute is necessary when there are multiple Extended SFRs with the same name in a Module. This can happen if the same SFR is listed in the ```<additional-sfrs>``` section of multiple Base PPs. To prevent this disaster, all occurrences of the same Extended SFR except for one should have the ```notnew="true"``` attribute. Also, all except for the SFR without the _notnew_ attribute should not include a ```<ext-comp-def>``` for the Family. See also, [SFR Classes and Families](https://github.com/commoncriteria/pp-template/wiki/SFR-Classes-and-Families). 
+
+If the repeated SFRs are not Extended, then this should not be a problem, but I haven't actually tested this case.
+
 But sometimes SFRs can be both optional and selection-based, for example. And SFRs that are added to a Base PP through a PP-Module could be optional or depend on a selection. Properly classifying SFRs can be thorny and complicated. Hopefully everything you need to know is in one of these articles:
 
 * [Classifying SFRs as Mandatory, Selection‐based, etc.](https://github.com/commoncriteria/pp-template/wiki/Classifying-SFRs-as-Mandatory,-Selection%E2%80%90based,-etc.)
