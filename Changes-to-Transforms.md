@@ -1,3 +1,6 @@
+## 28 December 2023
+* Added table number and caption to Bibliography
+
 ## 26 December 2023
 * Changed Security Requirements Direction heading in Modules to use the expanded PP Name
 * Added captions and numbers to the tables in the Consistency Rationale section of Modules
