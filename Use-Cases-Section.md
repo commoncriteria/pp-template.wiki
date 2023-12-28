@@ -1,4 +1,4 @@
-Updated 22 December 2023
+Updated 28 December 2023
 
 ## Use Cases
 
@@ -57,4 +57,15 @@ The PP Author needs to create a section for the Use Cases. A complete Use Case s
     </section>
 ```
 
-If at least one use case includes a ```<config>``` element, then an Appendix listing all the use cases and configurations will be auto-generated. It generally appears near the end of the document, just before the Acronyms and Bibliography.
+For a Protection Profile, if at least one use case includes a ```<config>``` element, then an Appendix listing all the use cases and configurations will be auto-generated. It generally appears near the end of the document, just before the Acronyms and Bibliography.
+
+For a PP-Module, the PP Author must for some reason insert an empty Appendix near the end of the document, which is then auto-populated. E.g.:
+
+```xml
+     <appendix title="Use Case Templates" id="appdx-use-case-templates"/>
+```
+
+The _title_ attribute must match those words exactly. 
+
+
+
