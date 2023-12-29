@@ -1,3 +1,6 @@
+## 29 December 2023
+* Fixed (I hope) a bug that caused duplicate SFRs in ```<additional-sfrs>``` sections of PP-Modules for non-release builds.
+
 ## 28 December 2023
 * Added table number and caption to Bibliography
 
