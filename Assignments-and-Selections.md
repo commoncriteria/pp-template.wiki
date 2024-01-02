@@ -101,5 +101,69 @@ The second thing should appear in italics with strikethrough, and the ST Wizard 
 ### Table-based Selections
 
 
+![Example of a feature definition section](https://github.com/commoncriteria/pp-template/blob/master/wiki-images/selection-table-example.bmp)
+
+```xml
+<f-component id="sfr-fcs-ckm-1-ak" cc-id="fcs_ckm.1" iteration="AK" 
+     name="Cryptographic Key Generation (Asymmetric Keys)" status="sel-based">
+	<f-element id="fcs-ckm-1e1-ak">
+		<title>
+			The TSF shall generate <h:b>asymmetric</h:b> cryptographic keys in accordance with a specified 
+			cryptographic key generation algorithm
+                        <selectables>
+				<tabularize id="fcs-ckm-1-ak-sels" title="Choices for completion of the selection 
+					operations in FCS_CKM.1.1/AK">
+					<selectcol>Cryptographic key generation algorithm </selectcol>
+					<reqtext>and specified cryptographic key sizes</reqtext>
+					<selectcol>Cryptographic key sizes</selectcol>
+					<reqtext>that meet the following: </reqtext>
+					<selectcol>List of standards</selectcol>
+				</tabularize>
+				<selectable id="sel-fcs-ckm-ak-rsa">
+					<col>RSA</col>
+					<col><selectables>
+						<selectable id="sel-exp-ak-rsa-2048">2048 bit</selectable>
+						<selectable id="sel-exp-ak-rsa-3072">3072-bit</selectable></selectables></col>
+					<col>FIPS PUB 186-4 sec. B.3 [key generation]</col>
+				</selectable>
+	   		        <selectable id="sel-fcs-ckm-ak-eccn">
+					<col>ECC-N</col>
+					<col><selectables>
+						<selectable id="sel-exp-ak-eccn-P256">256 (P-256)</selectable>
+						<selectable id="sel-exp-ak-eccn-P384">384 (P-384)</selectable>
+						<selectable id="sel-exp-ak-eccn-P521">521 (P-521)</selectable></selectables></col>
+					<col>FIPS PUB 186-4 sec. D.1.2 [NIST curves]<h:p/>
+						FIPS PUB 186-4 sec. B.4 [key generation]</col>
+				</selectable>
+				<selectable id="sel-fcs-ckm-ak-eccb">
+					<col>ECC-B</col>
+					<col><selectables>
+						<selectable id="sel-exp-ak-eccb-bpP256r1">256 (brainpoolP256r1)</selectable>
+						<selectable id="sel-exp-ak-eccb-bpP384r1">384 (brainpoolP384r1)</selectable>
+						<selectable id="sel-exp-ak-eccb-bpP512r1">512 (brainpoolP512r1)</selectable> 
+                                                </selectables></col>
+					<col>RFC 5639 sec. 3 [Brainpool Curves]<h:p/>
+						FIPS PUB 186-4 sec. B.4 [key generation]</col>
+				</selectable>
+				<selectable id="sel-fcs-ckm-ak-dsa">
+					<col>DSA</col>
+					<col>DSA Bit lengths of p and q respectively (L, N) 
+						<selectables>
+							<selectable id="sel-exp-ak-dsa-2048-224">(2048, 224)</selectable>
+							<selectable id="sel-exp-ak-dsa-2048-256">(2048, 256)</selectable>
+							<selectable id="sel-exp-ak-dsa-3027-256">(3027, 256)</selectable> 
+                                                </selectables></col>
+					<col>FIPS PUB 186-4 sec. B.1 [key generation]</col>
+				</selectable>
+				<selectable id="sel-fcs-ckm-ak-curve25519">
+					<col>Curve25519</col>
+					<col>256 bits</col>
+					<col>RFC 7748 [Curve25519]<h:p/>
+						FIPS PUB 186-4 sec. B.4 [key generation]</col>
+				</selectable>
+			</selectables>
+		</title>
+```
+ 
 
 
