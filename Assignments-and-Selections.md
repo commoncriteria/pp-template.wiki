@@ -176,10 +176,13 @@ The _title_ attribute becomes the caption for the table.
 
 The text within the ```<selectcol>``` element becomes both the heading for a column in the table and the contents of a **selection** statement within the title text. This is a **selection** statement with only one selection as it identifies a column in the table. Generally the first selection in the ```<title>``` indicates a row in the table by specifying an algorithm. The other **selection** statements simply correspond to the cells in the same row. There must be one ```<selectcol>``` element for each column.
 
-The text within ```<reqtext>``` elements represents the requirements text in between the **selection** statements.
+The text within ```<reqtext>``` elements represents the requirements text that appears in between the **selection** statements.
+
+Use the ```<textcol>``` element to create a column that is not part of the requirement, such as a row identifier. The contents of the ```<textcol>``` element becomes the column header. The following example uses ```<textcol>``` to create an "Identifier" column as the leftmost column in the table.
 
 ```xml
 	<tabularize id="fcs-ckm-1-ak-sels" title="Choices for completion of the selection operations in FCS_CKM.1.1/AK">
+                <textcol>Identifier</textcol>
 		<selectcol>Cryptographic key generation algorithm </selectcol>
 		<reqtext>and specified cryptographic key sizes</reqtext>
 		<selectcol>Cryptographic key sizes</selectcol>
@@ -189,16 +192,20 @@ The text within ```<reqtext>``` elements represents the requirements text in bet
 ```
 
 #### The ```<selectable>``` Elements
-Each ```<selectable>```
+Each ```<selectable>``` represents one row in the table. Each ```<selectable>``` must have a ```<col>``` element that corresponds to each ```<textcol>``` and ```<selectcol>``` element in the ```<tabularize>``` element.
+
+For example, the following could go with the above ```<tabularize>``` element.
 
 ```xml
 	<selectable id="sel-fcs-ckm-ak-eccn">
-		<col>ECC-N</col>
-		<col><selectables>
+                <col>5</col>                                              <!-- Identifier -->
+		<col>ECC-N</col>                                          <!-- Cryptographic key generation algorithm -->
+		<col><selectables>                                        <!-- Cryptographic key sizes -->
 			<selectable id="sel-exp-ak-eccn-P256">256 (P-256)</selectable>
 			<selectable id="sel-exp-ak-eccn-P384">384 (P-384)</selectable>
 			<selectable id="sel-exp-ak-eccn-P521">521 (P-521)</selectable></selectables></col>
-		<col>FIPS PUB 186-4 sec. D.1.2 [NIST curves]<h:p/>
+		<col>FIPS PUB 186-4 sec. D.1.2 [NIST curves]<h:p/>        <!-- List of standards -->
 			FIPS PUB 186-4 sec. B.4 [key generation]</col>
 	</selectable>
 ```
+If you need selections within the cells of the table, they are specified just like any other selection. 
