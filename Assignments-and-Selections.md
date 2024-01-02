@@ -170,9 +170,13 @@ The above HTML is generated from the following XML:
 ```
 
 #### The ```<tabularize>``` Element
-The entire table is defined within a special ```<selectables>``` element. The ```<selectables>``` element contains a ```<tablularize>``` element to define that table and a ```<selectable>``` element for each row in the table.
+The entire table is defined within a special ```<selectables>``` element. The ```<selectables>``` element contains a ```<tabularize>``` element to define that table and a ```<selectable>``` element for each row in the table.
 
-The 
+The _title_ attribute becomes the caption for the table. 
+
+The text within the ```<selectcol>``` element becomes both the heading for a column in the table and the contents of a **selection** statement within the title text. This is a **selection** statement with only one selection as it identifies a column in the table. Generally the first selection in the ```<title>``` indicates a row in the table by specifying an algorithm. The other **selection** statements simply correspond to the cells in the same row. There must be one ```<selectcol>``` element for each column.
+
+The text within ```<reqtext>``` elements represents the requirements text in between the **selection** statements.
 
 ```xml
 	<tabularize id="fcs-ckm-1-ak-sels" title="Choices for completion of the selection operations in FCS_CKM.1.1/AK">
@@ -182,4 +186,19 @@ The
 		<reqtext>that meet the following: </reqtext>
 		<selectcol>List of standards</selectcol>
 	</tabularize>
+```
+
+#### The ```<selectable>``` Elements
+Each ```<selectable>```
+
+```xml
+	<selectable id="sel-fcs-ckm-ak-eccn">
+		<col>ECC-N</col>
+		<col><selectables>
+			<selectable id="sel-exp-ak-eccn-P256">256 (P-256)</selectable>
+			<selectable id="sel-exp-ak-eccn-P384">384 (P-384)</selectable>
+			<selectable id="sel-exp-ak-eccn-P521">521 (P-521)</selectable></selectables></col>
+		<col>FIPS PUB 186-4 sec. D.1.2 [NIST curves]<h:p/>
+			FIPS PUB 186-4 sec. B.4 [key generation]</col>
+	</selectable>
 ```
