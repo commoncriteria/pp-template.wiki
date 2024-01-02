@@ -54,13 +54,13 @@ Application notes are indicated with the ```<note role="application">``` tag. Ap
 * If any selections in the Element cause other SFRs to be claimed in the ST, then these should be documented.
 
 ### Evaluation Activities
-Evaluation Activities, formerly known as Assurance Activities, are defined at the Element level rather than the Component level.
+Evaluation Activities, formerly known as Assurance Activities, are defined in the XML at the Element level rather than the Component level.
 
 In most SFRs, the EAs are specified in the last Element and they apply to the entire Component. For this case, you can use the ```<aactivity>``` tag without any attributes. 
 
 If an EA has to be applied to a particular Element, then use the _level_ attribute ```<aactivity level="element">```. This is fairly rare, but it does come up (e.g. the massive IPSec SFR).
 
-If a Component has both element- and component-level EAs, the Component level EA should be specified with ```<aactivity level="component">```.
+If a Component has both element- and component-level EAs, the Component level EA should be specified with ```<aactivity level="component">```. This is especially necessary if the last Element has specific element-level EAs and the Component also has component-level EAs.
 
 For more on Evaluation Activities, see Evaluation Activities.
 
