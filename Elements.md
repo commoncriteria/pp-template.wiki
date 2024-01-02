@@ -1,4 +1,4 @@
-21 December 2023
+Updated 2 January 2024
 
 Common Criteria Components contain one or more Elements. Each Component is a requirement and each Element is a part of that requirement. Component names look like FCS_COP.1, Element names look like FCS_COP.1.1.
 
@@ -39,7 +39,7 @@ The ```<title>``` tag contains the actual text of the requirement. The schema al
 
 A Management Functions Table is a special case of Title contents. See, Management Functions.
 
-For details on Assignments and Selections, see Assignments and Selections.
+For details on Assignments and Selections, see [Assignments and Selections](https://github.com/commoncriteria/pp-template/wiki/Assignments-and-Selections).
 
 ### Extended Component Definition Title (Extended Components only)
 This tag is used only for Elements that are part of an Extended Component and that have a Title that contains a Selection or Assignment with an _id_ attribute. In this case, the ```<ext-comp-def-title>``` tag should be populated with a version of the Title with all Selections replaced by Assignments, and with all _id_ attributes removed from Selections and Assignments. This version of the Title is used when the Title is copied into the ECD Appendix. This prevents the Title from being mis-rendered in the ECD Appendix.
