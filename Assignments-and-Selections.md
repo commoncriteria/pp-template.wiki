@@ -99,9 +99,13 @@ A non-selectable selection is necessary when an SFR is refined by striking throu
 The second thing should appear in italics with strikethrough, and the ST Wizard knows not to allow the selection.
 
 ### Table-based Selections
+Expressing complicated selections using tables greatly improves readability. It has been adopted for Cryptographic requirements by the CCDB Crypto Working Group and is used in the DSCcPP and the GPCPPP.
 
+Here is an example from GPCP:
 
 ![Example of a feature definition section](https://github.com/commoncriteria/pp-template/blob/master/wiki-images/selection-table-example.bmp)
+
+The above HTML is generated from the following XML:
 
 ```xml
 <f-component id="sfr-fcs-ckm-1-ak" cc-id="fcs_ckm.1" iteration="AK" 
@@ -164,6 +168,18 @@ The second thing should appear in italics with strikethrough, and the ST Wizard 
 			</selectables>
 		</title>
 ```
- 
 
+#### The ```<tabularize>``` Element
+The entire table is defined within a special ```<selectables>``` element. The ```<selectables>``` element contains a ```<tablularize>``` element to define that table and a ```<selectable>``` element for each row in the table.
 
+The 
+
+```xml
+	<tabularize id="fcs-ckm-1-ak-sels" title="Choices for completion of the selection operations in FCS_CKM.1.1/AK">
+		<selectcol>Cryptographic key generation algorithm </selectcol>
+		<reqtext>and specified cryptographic key sizes</reqtext>
+		<selectcol>Cryptographic key sizes</selectcol>
+		<reqtext>that meet the following: </reqtext>
+		<selectcol>List of standards</selectcol>
+	</tabularize>
+```
