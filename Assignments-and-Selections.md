@@ -208,4 +208,4 @@ For example, the following could go with the above ```<tabularize>``` element.
 			FIPS PUB 186-4 sec. B.4 [key generation]</col>
 	</selectable>
 ```
-If you need selections within the cells of the table, they are specified just like any other selection. 
+If you need selections or assignments within the cells of the table, they are specified just like any other selection or assignment.
