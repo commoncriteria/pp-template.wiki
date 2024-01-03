@@ -89,4 +89,8 @@ All testing is based on ATE_IND.1.2E, which states:
 
 > The evaluator shall test a subset of the TSF to confirm that the TSF operates as specified.
 
+If there are no test activities for this requirement, something like the following language should be used:
+
+> There are no test activities for this component/element.
+
 For more on Testing, see Testing.
