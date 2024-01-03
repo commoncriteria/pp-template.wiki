@@ -1,6 +1,6 @@
-2 January 2024
+3 January 2024
 
-Each Component (and some Elements) have Evaluation Activities associated with them. In XML, EAs are specified within ```<aactivity>``` elements. A typical EA section is structured like this:
+All Components (and some Elements) have Evaluation Activities associated with them. In XML, EAs are specified within ```<aactivity>``` elements. A typical EA section is structured like this:
 
 ```xml
     <aactivity>
@@ -19,18 +19,27 @@ Each Component (and some Elements) have Evaluation Activities associated with th
     </aactivity>
 ```
 
+### TSS
+ASE_TSS.1 Requires that the developer provide a TOE Summary Specification (TSS) that describes how the TOE meets each SFR. Other SARs require that the TSS describe how the TOE protects itself against interference, logical tampering, and bypass.
+
+Since the SARs already require that the TSS describe how the TOE meets the requirement, this activity should be used only to point out specific aspects of the requirement that must be documented in the the TSS.
+
+The language of this activity should read something like: 
+
+> The evaluator shall examine the TSS to determine...
+
+If there are no additional TSS activities, the following language should be used:
+
+> There are no TSS evaluation activities for this component/element beyond what is specified in ASE_TSS.1 and ASE_TSS.2.
 
 
-ASE_TSS.1
-Requires that the developer provide a TOE Summary Specification that describes how the TOE meets each SFR. 
 
-The TSS contains public information that goes into the AAR that is published with the product certification. Some evaluations include a supplemental document called the Key Management Description (KMD). The KMD is proprietary, so information in the KMD is not published when the product is certified.
+### KMD
+The TSS contains information that goes into the Assurance Activity Report (AAR) AAR and is published with the product certification. Some evaluations include a supplemental document called the Key Management Description (KMD). The KMD is proprietary, so information in the KMD is not published when the product is certified.
 
-ASE_TSS.2.2C The TOE summary specification shall describe how the TOE protects itself against interference and logical tampering.
-ASE_TSS.2.3C The TOE summary specification shall describe how the TOE protects itself against bypass.
 
-```There are no TSS evaluation activities for this SFR beyond what is specified in ASE_TSS.1.```
-a.k.a. That the TSS describes how the TOE meets the SFR.
+``````
+
 
 ```There are no KMD evaluation activities for this SFR.```
 
