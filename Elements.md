@@ -1,4 +1,4 @@
-Updated 2 January 2024
+Updated 3 January 2024
 
 Common Criteria Components contain one or more Elements. Each Component is a requirement and each Element is a part of that requirement. Component names look like FCS_COP.1, Element names look like FCS_COP.1.1.
 
@@ -62,7 +62,8 @@ If an EA has to be applied to a particular Element, then use the _level_ attribu
 
 If a Component has both element- and component-level EAs, the Component level EA should be specified with ```<aactivity level="component">```. This is especially necessary if the last Element has specific element-level EAs and the Component also has component-level EAs.
 
-For more on Evaluation Activities, see Evaluation Activities.
+For more on Evaluation Activities, see [Evaluation Activities](* [Audit Tables](https://github.com/commoncriteria/pp-template/wiki/Audit-Tables)
+* [Audit Events](https://github.com/commoncriteria/pp-template/wiki/Audit-Events).
 
 ### Rules
 Rules are a new non-official construct used by the automation framework to help automate the validation of the CC Document by, for example, ensuring the consistency of selections across the document. They are completely optional.
