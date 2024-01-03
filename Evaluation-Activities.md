@@ -20,6 +20,15 @@ All Components (and some Elements) have Evaluation Activities (EAs). In XML, EAs
 	</Tests>
     </aactivity>
 ```
+Any of the four activities can be included or omitted. 
+
+In the unlikely event that there are no EAs for a requirement, or if the EAs can be found elsewhere, or they are covered by another requirement, then use the ```<no-tests>``` XML element. For example:
+
+```xml
+   <aactivity>
+        <no-tests>EAs for this SFR can be found at some other specific place.</no-tests>
+   </aactivity>
+```
 
 ### TSS
 ASE_TSS.1 requires that the developer provide a TOE Summary Specification (TSS) that describes how the TOE meets each SFR. Other SARs require that the TSS describe how the TOE protects itself against interference, logical tampering, and bypass.
