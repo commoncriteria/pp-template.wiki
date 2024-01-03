@@ -72,8 +72,7 @@ Expected Results
 Validator Steps
 Format of Results
 
-```<aactivity><no-tests>Words</no-tests></aactivity>``` This needs to be in the other wiki page.
-Any of the sections can be included or not. Or no-tests.
+
 ```<test-obj>``` Describe the objective of the test
 ```<evidence>``` Describes what body of evidence should look like from the lab.
 
