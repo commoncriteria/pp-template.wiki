@@ -50,12 +50,12 @@ Welcome to the PP Developers Wiki.
 
 # PP Primitives
 
-* Evaluation Activities
 * [Assignments and Selections](https://github.com/commoncriteria/pp-template/wiki/Assignments-and-Selections)
-* [Components](https://github.com/commoncriteria/pp-template/wiki/Components) and [Elements](https://github.com/commoncriteria/pp-template/wiki/Elements)
-* [Dependencies](https://github.com/commoncriteria/pp-template/wiki/Dependencies)
 * [Audit Tables](https://github.com/commoncriteria/pp-template/wiki/Audit-Tables)
 * [Audit Events](https://github.com/commoncriteria/pp-template/wiki/Audit-Events)
+* [Components](https://github.com/commoncriteria/pp-template/wiki/Components) and [Elements](https://github.com/commoncriteria/pp-template/wiki/Elements)
+* [Dependencies](https://github.com/commoncriteria/pp-template/wiki/Dependencies)
+* [Evaluation Activities](https://github.com/commoncriteria/pp-template/wiki/Evaluation-Activities)
 * Management Functions
 * Specifying HTML in XML
 
