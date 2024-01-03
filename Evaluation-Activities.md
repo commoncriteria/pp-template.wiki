@@ -22,16 +22,17 @@ All Components (and some Elements) have Evaluation Activities associated with th
 ### TSS
 ASE_TSS.1 Requires that the developer provide a TOE Summary Specification (TSS) that describes how the TOE meets each SFR. Other SARs require that the TSS describe how the TOE protects itself against interference, logical tampering, and bypass.
 
-Since the SARs already require that the TSS describe how the TOE meets the requirement, this activity should be used only to point out specific aspects of the requirement that must be documented in the the TSS.
+Since the SARs already require that the TSS describe how the TOE meets all the requirements, this activity should be used only to point out specific aspects of the requirement that must be documented in the the TSS.
 
 The language of this activity should read something like: 
 
 > The evaluator shall examine the TSS to determine...
 
-If there are no additional TSS activities, the following language should be used:
+If there are no additional TSS activities, something like the following language should be used:
 
 > There are no TSS evaluation activities for this component/element beyond what is specified in ASE_TSS.1 and ASE_TSS.2.
 
+### Guidance
 
 
 ### KMD
@@ -73,12 +74,14 @@ described in the ST.
 
 ```There are no Guidance evaluation activities for this SFR beyond what is specified in AGD_OPE.1.```
 
-Class ATE
-> The goal of this activity is to determine whether the TOE behaves as described in the ST and as
-> specified in the evaluation evidence (described in the ADV class).
+### Tests
+The goal of testing is to determine the whether the TOE behaves as described in the ST and as
+specified in the evaluation evidence (described in the ADV class).
 
-ATE_IND.1.2E
-The evaluator shall test a subset of the TSF to confirm that the TSF operates as specified.
+For NIAP PPs, all testing is Independent testing as required by ATE_IND.1. Developer testing is not addressed in NIAP PPs.
 
-This is where all the tests come from. NIAP requires only IND tests, and not Developer tests, although the CC allows it.
+All testing is based on ATE_IND.1.2E, which states:
 
+> The evaluator shall test a subset of the TSF to confirm that the TSF operates as specified.
+
+For more on Testing, see Testing.
