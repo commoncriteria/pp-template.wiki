@@ -1,7 +1,7 @@
 ## 4 January 2024
 * Removed sanity checks for empty ```<TSS>```, ```<Guidance>```, ```<KMD>```, and ```<Tests>``` tags.
 * Now those tags, if empty, produce boilerplate text.
-* Extra ```<br/>``` or ```<p/>``` tags are no longer needed at the ends of text for the above tags for the to look pretty. 
+* Extra ```<br/>``` or ```<p/>``` tags are no longer needed at the ends of text for the above tags for the text to look pretty. 
 * The above changes apply only to Element-level and Component-level EAs, not to management function EAs.
 * An empty ```<no-tests>``` tag now outputs "TODO" text into the document. You have to explain why there are no tests.
 * The schema now allows the empty ```<bibliography/>``` tag.
