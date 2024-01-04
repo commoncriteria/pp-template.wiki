@@ -1,4 +1,4 @@
-Updated 19 December 2023
+Updated 4 January 2024
 
 According to CC:2022, "OSPs are security rules, procedures, or guidelines imposed in the operational environment. OSPs can be made by an organization controlling the operational environment of the TOE, or they can be made by legislative or regulatory bodies. OSPs can apply to the TOE and/or the operational environment of the TOE."
 
@@ -38,4 +38,10 @@ If the PP defines no OSPs, then the Organizational Security Policies section sho
      <sec:Organizational_Security_Policies>
         <OSPs/>
      </sec:Organizational_Security_Policies>
+```
+
+To suppress the boilerplate text at the start of the section, set the section's boilerplate attribute to "no." For this to work, you must use the below form of the section heading.
+
+```xml
+  <section title="Organizational Security Policies" id="sec-uniqueId" boilerplate="no">
 ```
