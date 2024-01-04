@@ -1,4 +1,4 @@
-3 January 2024
+Updated 4 January 2024
 
 ## This page needs to be reviewed. Consider it to be an unofficial draft.
 
@@ -29,6 +29,7 @@ In the unlikely event that there are no EAs for a requirement, or if the EAs can
         <no-tests>EAs for this SFR can be found at some other specific place.</no-tests>
    </aactivity>
 ```
+If you leave the ```<no-tests>``` element empty, some "TODO" will be dumped in to your document to remind you to explain why there are no tests.
 
 ### TSS
 ASE_TSS.1 requires that the developer provide a TOE Summary Specification (TSS) that describes how the TOE meets each SFR. Other SARs require that the TSS describe how the TOE protects itself against interference, logical tampering, and bypass.
@@ -42,6 +43,8 @@ The language of this activity should read something like:
 If there are no additional TSS activities, something like the following language should be used:
 
 > There are no TSS evaluation activities for this component/element beyond what is specified in ASE_TSS.1 and ASE_TSS.2.
+
+The above text will be produced if you provide an empty ```<TSS/>``` element.
 
 ### Guidance
 The CC:2022 requires at least two types of Guidance documentation: Operational Guidance and Administrator Guidance. Administrator Guidance contains of instructions for putting the TOE into the evaluated configuration. The Operational Guidance is documentation for users of the system. This activity concerns the Operational Guidance, or the Guidance in general. It is sometimes referred to as "AGD."
@@ -64,6 +67,9 @@ If there are no additional Guidance activities, something like the following lan
 
 > There are no Guidance evaluation activities for this component/element beyond what is specified in AGD_OPE.1.
 
+The above text will be produced if you provide an empty ```<Guidance/>``` element.
+
+
 ### KMD
 The TSS contains information that goes into the Assurance Activity Report (AAR) and is published with the product certification. Some evaluations include a supplemental document called the Key Management Description (KMD). The KMD can contain proprietary information, so information in the KMD is not included in the AAR when the product is certified.
 
@@ -79,6 +85,8 @@ If there are no KMD activities, something like the following language should be 
 
 > There are no KMD evaluation activities for this component/element.
 
+The above text will be produced if you provide an empty ```<KMD/>``` element.
+
 ### Tests
 The goal of testing is to determine the whether the TOE behaves as described in the ST and as
 specified in the evaluation evidence (described in the ADV class).
@@ -92,5 +100,7 @@ All testing is based on ATE_IND.1.2E, which states:
 If there are no test activities for this requirement, something like the following language should be used:
 
 > There are no test activities for this component/element.
+
+The above text will be produced if you provide an empty ```<Tests/>``` element.
 
 For more on Testing, see Testing.
