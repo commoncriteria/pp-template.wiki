@@ -5,6 +5,7 @@
 * The above changes apply only to Element-level and Component-level EAs, not to management function EAs.
 * An empty ```<no-tests>``` tag now outputs "TODO" text into the document. You have to explain why there are no tests.
 * The schema now allows the empty ```<bibliography/>``` tag.
+* Added the boilerplate attribute to the OSP section to allow suppression of the default text.
 
 ## 29 December 2023
 * Fixed (I hope) a bug that caused duplicate SFRs in ```<additional-sfrs>``` sections of PP-Modules for non-release builds.
