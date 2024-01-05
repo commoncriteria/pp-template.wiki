@@ -58,6 +58,7 @@ Welcome to the PP Developers Wiki.
 * [Dependencies](https://github.com/commoncriteria/pp-template/wiki/Dependencies)
 * [Evaluation Activities](https://github.com/commoncriteria/pp-template/wiki/Evaluation-Activities)
 * [Management Functions](https://github.com/commoncriteria/pp-template/wiki/Management-Functions)
+* Rules
 * Specifying HTML in XML
 
 # Creating a new Repo
