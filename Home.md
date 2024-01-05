@@ -1,7 +1,7 @@
 Welcome to the PP Developers Wiki.
 
 # News
-* [Changes to Transforms (updated 4 Jan 2024)](https://github.com/commoncriteria/pp-template/wiki/Changes-to-Transforms)
+* [Changes to Transforms (updated 5 Jan 2024)](https://github.com/commoncriteria/pp-template/wiki/Changes-to-Transforms)
 
 # Parts of a Protection Profile
 
@@ -56,7 +56,7 @@ Welcome to the PP Developers Wiki.
 * [Components](https://github.com/commoncriteria/pp-template/wiki/Components) and [Elements](https://github.com/commoncriteria/pp-template/wiki/Elements)
 * [Dependencies](https://github.com/commoncriteria/pp-template/wiki/Dependencies)
 * [Evaluation Activities](https://github.com/commoncriteria/pp-template/wiki/Evaluation-Activities)
-* Management Functions
+* [Management Functions](https://github.com/commoncriteria/pp-template/wiki/Management-Functions)
 * Specifying HTML in XML
 
 # Creating a new Repo
