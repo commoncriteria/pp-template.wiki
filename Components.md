@@ -22,7 +22,6 @@ Each SFR is defined within an ```<f-component>``` element. Each f-component shou
 Each of these constructs is discussed below.
 
 ### Component Declaration
-
 ```xml
   <f-component name="Cryptographic Operation: Symmetric Key Cryptography"   <!-- Name of the requirement as it should appear in the document -->
                id="sfr-fcs-cop-ext-1-skc"       <!-- Should look something like this, but it just needs to be unique in the document -->
@@ -49,7 +48,6 @@ But sometimes SFRs can be both optional and selection-based, for example. And SF
 * [Optional, Objective, and Implementation‐Dependent SFRs](https://github.com/commoncriteria/pp-template/wiki/Optional,-Objective,-and-Implementation%E2%80%90Dependent-SFRs)
 
 ### Dependencies
-
 The first XML element inside the ```<f-component>``` is zero or more ```<depends>``` elements. The ```<depends>``` element used to express the conditions on which selection-based SFRs are to be claimed in the Security Target.
 
 The basic form is:
@@ -63,7 +61,6 @@ where the SFR FAU_GEN.1 is claimed in the ST only if a selection elsewhere in th
 For all the details, see [Dependencies](https://github.com/commoncriteria/pp-template/wiki/Dependencies).
 
 ### Consistency Rationale
-
 Consistency rationales are required only for SFRs within the Modified SFRs and Additional SFRs sections of a PP-Module. 
 
 ```xml
@@ -79,7 +76,6 @@ This information is used to auto-fill the "Consistency of Requirements" section 
 See, [Consistency Rationale](https://github.com/commoncriteria/pp-template/wiki/Consistency-Rationale). 
 
 ### Extended Component Information
-
 If an SFR is an extended component, that is, its name ends in "EXT," its Extended Component Definition (ECD) must appear in the PP. ECDs are generated from information provided throughout the document and auto-generated into Appendix C.
 
 The Extended Component Definition is the way the new requirement that you just made up is fit into the seamless network of requirements that is the Common Criteria. It's the price you pay for straying from the globally recognized path. It's a pretty good reason to use existing requirements if you possibly can. 
@@ -139,8 +135,10 @@ Elements have the following structure in NIAP XML:
 
 For the details on Elements, see [Elements](https://github.com/commoncriteria/pp-template/wiki/Elements).
 
-### Audit Events
+### Evaluation Activities
+Evaluation activities for SFRs are defined at the Element level. See [Evaluation Activities](https://github.com/commoncriteria/pp-template/wiki/Evaluation-Activities).
 
+### Audit Events
 Audit events are defined after the last element. They look something like this:
 ```xml
 	<audit-event>
@@ -153,7 +151,6 @@ Audit events are defined after the last element. They look something like this:
 For all the details on audit events, see [Audit Events](https://github.com/commoncriteria/pp-template/wiki/Audit-Events)
 
 ### Management Functions
-
 Someday Management Functions will be attached to SFRs the same way that Audit Events are. But that day is not today.
 
 For the current handling of Management Functions, see [Management Functions](https://github.com/commoncriteria/pp-template/wiki/Management-Functions).
