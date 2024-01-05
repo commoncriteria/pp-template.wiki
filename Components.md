@@ -1,4 +1,4 @@
-Updated 26 December 2023
+Updated 5 January 2024
 
 Each SFR is defined within an ```<f-component>``` element. Each f-component should have the following structure:
 
