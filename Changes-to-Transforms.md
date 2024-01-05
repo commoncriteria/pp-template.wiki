@@ -1,5 +1,5 @@
 ## 5 January 2024
-* Now supports empty EAs with boilerplate text for Management Function EAs. 
+* Now supports empty EAs with boilerplate text for Management Functions. 
 
 ## 4 January 2024
 * Removed sanity checks for empty ```<TSS>```, ```<Guidance>```, ```<KMD>```, and ```<Tests>``` tags.
