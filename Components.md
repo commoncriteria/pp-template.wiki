@@ -155,3 +155,5 @@ For all the details on audit events, see [Audit Events](https://github.com/commo
 ### Management Functions
 
 Someday Management Functions will be attached to SFRs the same way that Audit Events are. But that day is not today.
+
+For the current handling of Management Functions, see [Management Functions](https://github.com/commoncriteria/pp-template/wiki/Management-Functions).
