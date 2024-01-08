@@ -1,5 +1,7 @@
 ## 8 January 2024
 * Updated the schema for Base PP specifications in Modules to require _id_, _name_, _short_, _product_, and _version_ attributes.  The _plural_ attribute remains optional. Also, the schema now accepts the ```<git>``` element here as well. The ```<url>``` element is still required.
+* Deprecated element "pp-pref-pat" element removed from the schema.
+* Unused _sel-by-sfr_ attribute removed from ```<audit-table>```.
 
 ## 5 January 2024
 * Now supports empty EAs with boilerplate text for Management Functions. 
