@@ -1,18 +1,24 @@
-3 January 2024
+8 January 2024
 
+Current structure for Tests:
 
-				<Tests>
-					There are no test evaluation activities for this component.
-				</Tests>			
+	<Tests>
+     	    There are no test evaluation activities for this component.
+	</Tests>			
 
-					<Tests>
-						The evaluator shall perform the following tests:
-						<testlist>
-							<test>
-								For each authentication mechanism selected in FIA_UAU.5.1, the evaluator shall
-								enable that mechanism and verify that it can be used to authenticate the user at 
-								the specified authentication factor interfaces.
-							</test>
+Or
+
+	<Tests>
+		Some words. The evaluator shall perform the following tests:
+                Naturally tests can be conditional. I feel like everything should be within a <test> construct.
+                Everything can be here. Or you can have one or more of these:
+
+		<testlist>
+			<test>
+				For each authentication mechanism selected in FIA_UAU.5.1, the evaluator shall
+				enable that mechanism and verify that it can be used to authenticate the user at 
+				the specified authentication factor interfaces.
+			</test>
 							<test>
 								For each authentication mechanism rule, the evaluator shall ensure that the 
 								authentication mechanism behaves accordingly.
@@ -98,4 +104,13 @@ Should reorganize:
         
 ```
 
+```xml
+   <test>
+      <test-purpose>
+      <test-steps>
+      <test-expected-results>
+      <test-results-format>
+      <test-validator-steps>
+   </test>
+```
 
