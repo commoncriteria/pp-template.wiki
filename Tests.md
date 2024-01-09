@@ -1,6 +1,9 @@
-8 January 2024
+9 January 2024
 
-Current structure for Tests:
+## Current structure for Test
+The ```<Tests>``` section describes tests that are intended to show that the TOE meets the associated SFR. This section has traditionally been structured fairly loosely in order to allow a wide variety of ways to describe testing. As a result, the quality of tests in NIAP protection profiles has been quite uneven. In the near future, we hope to have a more more structured format for the ```<Tests>``` section to try to force some rigor on test development, but for now the section looks something like this:
+
+
 
 	<Tests>
      	    There are no test evaluation activities for this component.
@@ -111,6 +114,43 @@ Should reorganize:
       <test-expected-results>
       <test-results-format>
       <test-validator-steps>
+   </test>
+```
+
+## Proposed Future Structure for Tests
+This structure is intended to force structure rigor into the process or 
+
+```xml
+   <test id="tst-unique-id" test-id="FCS-CKM-EXT-4.1-#" name="Name of Test">  <!-- Name is optional, but some Crypto SFR tests have names -->
+      <depends on="some conditions"/>  <!-- there can be more than one of these -->
+          <!-- For conditional tests (must be based on a selection, use case, platform, feature, SFR, or package (rigor!) -->
+          <!-- if omitted, the test is unconditional -->
+
+      <test-purpose>
+          An explanation of what the test intends to accomplish. Empty not allowed.
+      </test-purpose>
+
+      <test-setup>
+          Description or steps needed to prepare the TOE for testing. Default is TOE in evaluated condition from operational guidance.
+          Can be free text or a <steplist> or both.
+      </test-setup>
+
+      <test-steps>
+          A <steplist>.
+      </test-steps>
+
+      <test-expected-results>
+          The test passes if...
+          The test fails if...
+      </test-expected-results>
+
+      <test-results-format>
+          Expected format/form for results. Maybe this should point at some other document? CEM?          
+      </test-results-format>
+
+      <test-validator-steps>
+         ????
+      </test-validator-steps>
    </test>
 ```
 
