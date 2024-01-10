@@ -101,4 +101,4 @@ If there are no test activities for this requirement, something like the followi
 
 The above text will be produced if you provide an empty ```<Tests/>``` element.
 
-For more on Testing, see Testing.
+For more on Testing, see [Testing](https://github.com/commoncriteria/pp-template/wiki/Tests).
