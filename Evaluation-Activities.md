@@ -1,8 +1,6 @@
-Updated 4 January 2024
+Updated 10 January 2024
 
-## This page needs to be reviewed. Consider it to be an unofficial draft.
-
-All Components (and some Elements) have Evaluation Activities (EAs). In XML, EAs are specified within ```<aactivity>``` elements. A typical EA section is structured like this:
+All Components (and some Elements and Management Functions) have Evaluation Activities (EAs). In XML, EAs are specified within ```<aactivity>``` elements. A typical EA section is structured like this:
 
 ```xml
     <aactivity>
@@ -42,9 +40,9 @@ The language of this activity should read something like:
 
 If there are no additional TSS activities, something like the following language should be used:
 
-> There are no TSS evaluation activities for this component/element beyond what is specified in ASE_TSS.1 and ASE_TSS.2.
+> There are no TSS evaluation activities for this component/element/management function beyond what is specified in ASE_TSS.1 and ASE_TSS.2.
 
-The above text will be produced if you provide an empty ```<TSS/>``` element.
+The appropriate above text will be produced if you provide an empty ```<TSS/>``` element.
 
 ### Guidance
 The CC:2022 requires at least two types of Guidance documentation: Operational Guidance and Administrator Guidance. Administrator Guidance contains of instructions for putting the TOE into the evaluated configuration. The Operational Guidance is documentation for users of the system. This activity concerns the Operational Guidance, or the Guidance in general. It is sometimes referred to as "AGD."
@@ -65,9 +63,9 @@ The language of this activity should read something like:
 
 If there are no additional Guidance activities, something like the following language should be used:
 
-> There are no Guidance evaluation activities for this component/element beyond what is specified in AGD_OPE.1.
+> There are no Guidance evaluation activities for this component/element/management function beyond what is specified in AGD_OPE.1.
 
-The above text will be produced if you provide an empty ```<Guidance/>``` element.
+The appropriate above text will be produced if you provide an empty ```<Guidance/>``` element.
 
 
 ### KMD
@@ -83,9 +81,9 @@ The language of this activity should read something like:
 
 If there are no KMD activities, something like the following language should be used:
 
-> There are no KMD evaluation activities for this component/element.
+> There are no KMD evaluation activities for this component/element/management function.
 
-The above text will be produced if you provide an empty ```<KMD/>``` element.
+The appropriate above text will be produced if you provide an empty ```<KMD/>``` element.
 
 ### Tests
 The goal of testing is to determine the whether the TOE behaves as described in the ST and as
@@ -99,7 +97,7 @@ All testing is based on ATE_IND.1.2E, which states:
 
 If there are no test activities for this requirement, something like the following language should be used:
 
-> There are no test activities for this component/element.
+> There are no test activities for this component/element/management function.
 
 The above text will be produced if you provide an empty ```<Tests/>``` element.
 
