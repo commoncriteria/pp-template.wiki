@@ -1,3 +1,6 @@
+## 10 January 2024
+* Fixed the annoying extra space that appeared before the closing bracket is all selections. It was really easy to fix, so I suspect I broke something else.
+
 ## 8 January 2024
 * Updated the schema for Base PP specifications in Modules to require _id_, _name_, _short_, _product_, and _version_ attributes.  The _plural_ attribute remains optional. Also, the schema now accepts the ```<git>``` element here as well. The ```<url>``` element is still required.
 * Deprecated element "pp-pref-pat" element removed from the schema.
