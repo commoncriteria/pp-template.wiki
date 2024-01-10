@@ -60,6 +60,7 @@ Welcome to the PP Developers Wiki.
 * [Management Functions](https://github.com/commoncriteria/pp-template/wiki/Management-Functions)
 * Rules
 * Specifying HTML in XML
+* [Testing](https://github.com/commoncriteria/pp-template/wiki/Tests)
 
 # Creating a new Repo
 
