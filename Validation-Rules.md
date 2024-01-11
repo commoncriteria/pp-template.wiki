@@ -1,15 +1,18 @@
 10 January 2024
 
-I need to use Virtualization to test this one.
+Validation Rules are a new construct designed to help automate the validation of a Security Target. Rules allows a PP Author to make selections dependent on each other. For example, if a protocol is selected that required AES-CBC-256, then a Rule can be written to ensure that AES-CBC-256 is selected in FCS_COP.1 if that protocol is selected elsewhere.
 
-Validation Rules are a new construct designed to help automate validation of a Security Target. Rules allows selections to be dependent on each other. For example, if a protocol is selected that required AES-CBC-256, then a Rule can be used to ensure that AES-CBC-256 is selected in FCS_COP.1.
-
-There are two ways that Rules can be used. They can be written into a PP and enforced as a ST is developed in an ST Dev Tool. They can also be maintained as a separate file and applied by a validator after the ST is complete.
+There are two ways that Rules can be used. They can be written into a PP and enforced as a ST is developed in an ST Authoring Tool. They can also be maintained as a separate file and applied by a validator after the ST is complete. Here we are concerned only with Rules that are written into PPs.
 
 ### In Published Documents
-Since Rules are not a part of the Common Criteria, in published PPs, Rules appear inside of Application Notes. They also appear in an automatically generated appendix.
+In a PP, Rules are attached to Elements. But since they are not a part of the Common Criteria, in published PPs, Rules appear in of Application Notes. They may also appear in an automatically generated appendix.
 
-In the Application Note they appear as a list under each SFR that is referenced by the Rule. Under a heading of "Validation Guidelines."
+Rules appear in the Application Note of all SFRs that are referenced by the Rule. Generally, the PP Author attaches the Rule to an Element that includes a Selection that is refenced in the Rule. If the Rule also references a selection in another SFR, then in the published document, the Rule appears in the App Note for both SFRs.
+
+In Application Notes, Rules appear as a list under each SFR that is referenced by the Rule. Under a heading of "Validation Guidelines." Like this:
+
+
+
 
 They also appear in an Appendix if there is one with the title of e.g.
 ```
