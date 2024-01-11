@@ -13,12 +13,11 @@ In Application Notes, Rules appear as a list under each SFR that is referenced b
 
 ![Example of a Rules in an AppNote](https://github.com/commoncriteria/pp-template/blob/master/wiki-images/Rules-in-SFR.bmp)
 
-If the PP includes a Validation Guidelines Appendix, the Rules are automatically presented there as well:
+If the PP includes a Validation Guidelines Appendix, the Rules are automatically presented there as well in slightly more detail:
 
-![Example of a Rules in an Appendix](https://github.com/commoncriteria/pp-template/blob/master/wiki-images/Rules-in-Appdx.bmp)
+![Example of a Rules in an Appendix](https://github.com/commoncriteria/pp-template/blob/master/wiki-images/Rule-in-Appdx.bmp)
 
-
-They also appear in an Appendix if there is one with the title of e.g.
+To include a Validation Rules Appendix, a PP Author simply needs to include the following XML between the other Appendixes.
 ```
    <appendix id="appdx-rules" title="Validation Guidelines"/>
 ```
@@ -34,6 +33,11 @@ A simple rule:
 	  <if><ref-id>sel-hmac-sha-256</ref-id></if><then><ref-id>sel-hash-sha-256</ref-id></then>
         </rule>
 ```
+The contents of the```<description>``` element are displayed in both the App Note and the Appendix.
+
+Rules are of the form ```<if> this is true </if><then> this must also be true</then>```. So for the above Rule, if the ST Author makes the selection with _id_="sel-hmac-sha-256" then the ST Author must also make the selection with _id_="sel-hash-sha-256." In other words, if the TOE supports HMAC-SHA-256, then it must also support SHA-256.
+
+The following Rule is more complicated. If the TOE supports IPSec, then it must also support AES-CBC and AES-GCM with key sizes of both 128 and 256 bits. Notice that the ```<and>...</and>``` construct is used to specify that all of the other selections must be made.
 
 ```xml
 	<rule id="rule-ipsec-included-ude">
@@ -41,12 +45,15 @@ A simple rule:
 		"<h:i><xref to="sel-ude-keysize-128"/></h:i>," and "<h:i><xref to="sel-ude-keysize-256"/></h:i>" must be selected in FCS_COP.1/UDE.
 	   </description>
 	   <if><ref-id>sel-itc-ipsec</ref-id></if>
-		<then><and><ref-id>sel-ude-aes-cbc</ref-id><ref-id>sel-ude-aes-gcm</ref-id>
+		<then><and><ref-id>sel-ude-aes-cbc</ref-id>
+                           <ref-id>sel-ude-aes-gcm</ref-id>
 	  		   <ref-id>sel-ude-keysize-128</ref-id>
 			   <ref-id>sel-ude-keysize-256</ref-id></and>
 		</then>							
 	</rule>
 ```
+
+There is also an ```<or>...</or>``` construct to allow OR conditions in either the ```<if>``` or ```<then>``` condition. ```<and>``` and ```<or>``` elements can be nested to specify more complicated rules. Likewise, there is a ```<not>``` element to specify that a selection must not be made. It can get pretty complicated.
 
 ```xml
 	<rule id="rule-mf-dir-based">
@@ -57,6 +64,11 @@ A simple rule:
 	   <then><doc ref="server-virt"><ref-id>sel-mf-dir-server</ref-id></doc></then>
         </rule>
 ```
+
+The final example shows an example of references to selections in other documents. In this case, if the condition is true, the Rule specifies that one of the two selections in the ```<then>``` element must be made. One is in the Client Virtualization PP-Module and the other is in the Server Virtualization PP-Module. 
+
+The sharp-eyed will have noticed that these PP-Modules should not have been referenced from the Base PP. This is true. This Rule should be defined in both of the PP-Modules to reference a selection in the Base PP and not the other way around. If they were Packages, the referencing them from the PP would have been fine.
+
 ```xml
 	<rule id="rule-admin-action-cert-validity">
 	   <description>If "<h:i><xref to="sel-x509-adminset"/></h:i>" is selected then 
@@ -69,4 +81,3 @@ A simple rule:
         </rule>
 ```
 
-If there 
