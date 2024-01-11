@@ -1,4 +1,4 @@
-Updated 3 January 2024
+Updated 11 January 2024
 
 Common Criteria Components contain one or more Elements. Each Component is a requirement and each Element is a part of that requirement. Component names look like FCS_COP.1, Element names look like FCS_COP.1.1.
 
@@ -64,12 +64,12 @@ If a Component has both element- and component-level EAs, the Component level EA
 
 For more on Evaluation Activities, see [Evaluation Activities](https://github.com/commoncriteria/pp-template/wiki/Evaluation-Activities).
 
-### Rules
+### Validation Rules
 Rules are a new non-official construct used by the automation framework to help automate the validation of the CC Document by, for example, ensuring the consistency of selections across the document. They are completely optional.
 
 In the published document, rules generally appear as part of the App Notes and in an Appendix.
 
-For the details on Rules, see Rules.
+For the details on Rules, see [Validation Rules](https://github.com/commoncriteria/pp-template/wiki/Validation-Rules).
 
 
 
