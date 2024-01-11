@@ -9,9 +9,10 @@ In a PP, Rules are attached to Elements. But since they are not a part of the Co
 
 Rules appear in the Application Note of all SFRs that are referenced by the Rule. Generally, the PP Author attaches the Rule to an Element that includes a Selection that is refenced in the Rule. If the Rule also references a selection in another SFR, then in the published document, the Rule appears in the App Note for both SFRs.
 
-In Application Notes, Rules appear as a list under each SFR that is referenced by the Rule. Under a heading of "Validation Guidelines." Like this:
+In Application Notes, Rules appear as a list under each SFR that is referenced by the Rule. Under a heading of "Validation Guidelines." The below example shows a set of Rules in the Keyed Hash SFR that ensures that the corresponding selections are made in the Hash SFR.
 
 ![Example of a Rules in an AppNote](https://github.com/commoncriteria/pp-template/blob/master/wiki-images/Rules-in-SFR.bmp)
+
 
 
 They also appear in an Appendix if there is one with the title of e.g.
