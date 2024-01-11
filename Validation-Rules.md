@@ -11,7 +11,7 @@ Rules appear in the Application Note of all SFRs that are referenced by the Rule
 
 In Application Notes, Rules appear as a list under each SFR that is referenced by the Rule. Under a heading of "Validation Guidelines." Like this:
 
-
+![Example of a Rules in an AppNote](https://github.com/commoncriteria/pp-template/blob/master/wiki-images/Rules-in-SFR.bmp)
 
 
 They also appear in an Appendix if there is one with the title of e.g.
