@@ -58,7 +58,7 @@ Welcome to the PP Developers Wiki.
 * [Dependencies](https://github.com/commoncriteria/pp-template/wiki/Dependencies)
 * [Evaluation Activities](https://github.com/commoncriteria/pp-template/wiki/Evaluation-Activities)
 * [Management Functions](https://github.com/commoncriteria/pp-template/wiki/Management-Functions)
-* Rules
+* [Validation Rules](https://github.com/commoncriteria/pp-template/wiki/Validation-Rules)
 * Specifying HTML in XML
 * [Testing](https://github.com/commoncriteria/pp-template/wiki/Tests)
 
