@@ -13,6 +13,9 @@ In Application Notes, Rules appear as a list under each SFR that is referenced b
 
 ![Example of a Rules in an AppNote](https://github.com/commoncriteria/pp-template/blob/master/wiki-images/Rules-in-SFR.bmp)
 
+If the PP includes a Validation Guidelines Appendix, the Rules are automatically presented there as well:
+
+![Example of a Rules in an Appendix](https://github.com/commoncriteria/pp-template/blob/master/wiki-images/Rules-in-Appdx.bmp)
 
 
 They also appear in an Appendix if there is one with the title of e.g.
