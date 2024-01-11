@@ -1,3 +1,6 @@
+## 11 January 2024
+* Schema updated to allow _status_="optional" for ```<a-component>``` elements. This in anticipation of having optional SARs to support CC:2022.
+
 ## 10 January 2024
 * Fixed the annoying extra space that appeared before the closing bracket is all selections. It was really easy to fix, so I suspect I broke something else.
 
