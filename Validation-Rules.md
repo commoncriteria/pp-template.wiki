@@ -1,13 +1,13 @@
 11 January 2024
 
-Validation Rules are a new construct designed to help automate the validation of a Security Target. Rules allows a PP Author to make selections dependent on each other. For example, if a protocol is selected that required AES-CBC-256, then a Rule can be written to ensure that AES-CBC-256 is selected in FCS_COP.1 if that protocol is selected elsewhere.
+Validation Rules are a new construct designed to help automate the validation of a Security Target. Rules allows a PP Author to specify that selections dependent on each other. For example, if a protocol is selected that requires AES-CBC-256, then a Rule can be written to ensure that AES-CBC-256 is selected in FCS_COP.1.
 
 There are two ways that Rules can be used. They can be written into a PP and enforced as a ST is developed in an ST Authoring Tool. They can also be maintained as a separate file and applied by a validator after the ST is complete. Here we are concerned only with Rules that are written into PPs.
 
 ### In Published Documents
-In a PP, Rules are attached to Elements. But since they are not a part of the Common Criteria, in published PPs, Rules appear in of Application Notes. They may also appear in an automatically generated appendix.
+In a PP, Rules are attached to Elements. But since they are not a part of the Common Criteria, in published PPs Rules appear in Application Notes. They may also appear in an automatically generated appendix.
 
-Rules appear in the Application Note of all SFRs that are referenced by the Rule. Generally, the PP Author attaches the Rule to an Element that includes a Selection that is refenced in the Rule. If the Rule also references a selection in another SFR, then in the published document, the Rule appears in the App Note for both SFRs.
+Rules appear in the Application Notes of all SFRs that are referenced by the Rule. Generally, the PP Author attaches the Rule to an Element that includes a Selection that is refenced in the Rule. If the Rule also references a selection in another SFR, then in the published document, the Rule appears in the App Note for both SFRs.
 
 In Application Notes, Rules appear as a list under each SFR that is referenced by the Rule. Under a heading of "Validation Guidelines." The below example shows a set of Rules in the Keyed Hash SFR that ensures that the corresponding selections are made in the Hash SFR.
 
@@ -61,14 +61,12 @@ There is also an ```<or>...</or>``` construct to allow OR conditions in either t
 		"<h:i>Ability to configure name/address of directory server to bind with</h:i>" must be selected in the Client or Server module 
 		management function table.</description>
 	   <if><or><ref-id>sel-uau-x509-dirbased</ref-id><ref-id>sel-uau-ssh-dirbased</ref-id><ref-id>sel-uau-pwd-dirbased</ref-id></or></if>
-	   <then><doc ref="server-virt"><ref-id>sel-mf-dir-server</ref-id></doc></then>
+	   <then><ref-id>sel-mf-dir-server</ref-id></then>
         </rule>
 ```
+The above example specifies that if the "dirbased" selection is made in any of three places, then this one other selection must be claimed.
 
 The final example shows an example of references to selections in other documents. In this case, if the condition is true, the Rule specifies that one of the two selections in the ```<then>``` element must be made. One is in the Client Virtualization PP-Module and the other is in the Server Virtualization PP-Module. 
-
-The sharp-eyed will have noticed that these PP-Modules should not have been referenced from the Base PP. This is true. This Rule should be defined in both of the PP-Modules to reference a selection in the Base PP and not the other way around. If they were Packages, the referencing them from the PP would have been fine.
-
 ```xml
 	<rule id="rule-admin-action-cert-validity">
 	   <description>If "<h:i><xref to="sel-x509-adminset"/></h:i>" is selected then 
@@ -80,4 +78,4 @@ The sharp-eyed will have noticed that these PP-Modules should not have been refe
 		<doc ref="server-virt"><ref-id>sel-mf-cert-no-validity-action</ref-id></doc></or></then>
         </rule>
 ```
-
+The sharp-eyed will have noticed that these PP-Modules should not have been referenced from the Base PP. This is true. A Base PP should never reference PP-Modules outside of the Conformance Claims section. This Rule should have been defined in both of the PP-Modules to reference a selection in the Base PP and not the other way around. If they were Packages, the referencing them from the PP would have been fine.
