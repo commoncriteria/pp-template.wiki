@@ -1,4 +1,4 @@
-10 January 2024
+11 January 2024
 
 Validation Rules are a new construct designed to help automate the validation of a Security Target. Rules allows a PP Author to make selections dependent on each other. For example, if a protocol is selected that required AES-CBC-256, then a Rule can be written to ensure that AES-CBC-256 is selected in FCS_COP.1 if that protocol is selected elsewhere.
 
