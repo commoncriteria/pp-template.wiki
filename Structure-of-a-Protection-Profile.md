@@ -29,9 +29,11 @@
 * * * [Management Functions](https://github.com/commoncriteria/pp-template/wiki/Management-Functions)
 * * [Security Requirements Rationale](https://github.com/commoncriteria/pp-template/wiki/Security-Requirements-Rationale)
 * * Security Assurance Requirements
-* Appendix: Optional Requirements
-* Appendix: Selection-based Requirements
-* Appendix: Extended Component Definitions
+* Appendix A.1: [Optional Requirements](https://github.com/commoncriteria/pp-template/wiki/Optional-Requirements)
+* Appendix A.2: Objective Requirements
+* Appendix A.3: [Implementation-dependent Requirements](https://github.com/commoncriteria/pp-template/wiki/Implementation%E2%80%90dependent-Requirements)
+* Appendix B: Selection-based Requirements
+* Appendix C: Extended Component Definitions
 * Appendix: Implicitly Satisfied Requirements
 * Appendix: Entropy Documentation and Assessment
 * Appendix: Equivalency Guidelines
