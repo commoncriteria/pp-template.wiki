@@ -1,4 +1,4 @@
-Updated 18 December 2023
+Updated 16 January 2024
 
 There are currently three preferences that can be specified within this optional section. Each is indicated by an empty XML element.
 
@@ -15,3 +15,5 @@ Although it is optional, all PPs should include this element and specify the ```
                                      # proper boilerplate to be generated whether the PP is using CC:2022 or CC v3.5.
   </pp-preferences>
 ```
+
+Currently, the ```<using-cc2022>``` preference does little more than output different boilerplate text in a few places. Soon it will have bigger consequences.
