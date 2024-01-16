@@ -13,6 +13,7 @@ Welcome to the PP Developers Wiki.
 # Common Issues
 * [Classifying SFRs as Mandatory, Selection-based, etc.](https://github.com/commoncriteria/pp-template/wiki/Classifying-SFRs-as-Mandatory,-Selection%E2%80%90based,-etc.)
 * [Optional, Objective, and Implementation-dependent SFRs](https://github.com/commoncriteria/pp-template/wiki/Optional,-Objective,-and-Implementation%E2%80%90Dependent-SFRs)
+* [Specifying CC:2022](https://github.com/commoncriteria/pp-template/wiki/PP-Preferences)
 
 # PP Primitives
 * [Assignments and Selections](https://github.com/commoncriteria/pp-template/wiki/Assignments-and-Selections)
