@@ -1,5 +1,7 @@
 16 January 2024
 
+An Optional Requirement is an SFR that is claimed in the ST at the discretion of the St Author. Its claimiing is totally optional and without conditions.
+
 CC:2022 Part 1 defines two categories of optional requirements:
 > The first category of optional requirements is elective. Requirements in this category do not need
 > to be included in a PP/ST in order for the PP/ST to claim conformance (of any type) to the PP or
