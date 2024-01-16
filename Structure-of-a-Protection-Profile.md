@@ -26,6 +26,7 @@
 * * [Security Functional Requirements](https://github.com/commoncriteria/pp-template/wiki/Security-Functional-Requirements-Section)
 * * * [SFR Classes and Families](https://github.com/commoncriteria/pp-template/wiki/SFR-Classes-and-Families)
 * * * [Components](https://github.com/commoncriteria/pp-template/wiki/Components)
+* * * [Elements](https://github.com/commoncriteria/pp-template/wiki/Elements)
 * * * [Management Functions](https://github.com/commoncriteria/pp-template/wiki/Management-Functions)
 * * [Security Requirements Rationale](https://github.com/commoncriteria/pp-template/wiki/Security-Requirements-Rationale)
 * * Security Assurance Requirements
