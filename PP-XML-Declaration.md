@@ -1,10 +1,6 @@
-5 December 2023
+Updated 16 January 2024
 
-This does not cover the structure of a PP-Module. That wiki is coming. 
-
-## Structure of the XML code for a Valid NIAP Protection Profile (or cPP)
-
-The first thing in the file is some XML magic that makes it all work.  
+To declare a PP in XML, the first code in the document must be: 
 
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
@@ -24,22 +20,10 @@ If this is a cPP, the first element inside the ```<PP>``` element must be an emp
     boilerplate="yes"                                  # Whether to use boilerplate text by default (can be disabled in sections)
     short="Wid">                                       # A short name for the PP (e.g. App or MDF)
 
-    <cPP/>                                             # This must be here if this is a cPP. It must not be here if it is not.
+    <cPP/>                                             # This empty element must be here if this is a cPP. It must not be here if it is not.
 
     ...PP Body...
 	
 </PP>
 ```
-### Outline of the PP Body
 
-* [PP Reference](https://github.com/commoncriteria/pp-template/wiki/PP-Reference)
-* [Revision History](https://github.com/commoncriteria/pp-template/wiki/Revision-History)
-* [Included Packages](https://github.com/commoncriteria/pp-template/wiki/Included-Packages)
-* [Modules Reference](https://github.com/commoncriteria/pp-template/wiki/Modules-Reference)
-* [PP Preferences](https://github.com/commoncriteria/pp-template/wiki/PP-Preferences)
-* [Introduction Section](https://github.com/commoncriteria/pp-template/wiki/Introduction-Section)
-* Conformance Claims
-* Security Problem Description
-* Security Objectives
-* Security Requirements
-* Appendixes
