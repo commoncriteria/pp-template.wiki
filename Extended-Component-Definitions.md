@@ -4,5 +4,5 @@ The Common Criteria Requires Extended Component Definitions for all Extended Com
 
 NIAP's framework automatically generates an ECD Appendix based on information provided throughout the XML document.
 
-For Class- and Family-level information, see [SFR Classes and Families](https://github.com/commoncriteria/pp-template/wiki/SFR-Classes-and-Families).
-For Component-level information, see [Components](https://github.com/commoncriteria/pp-template/wiki/Components).
+* For Class- and Family-level information, see [SFR Classes and Families](https://github.com/commoncriteria/pp-template/wiki/SFR-Classes-and-Families).
+* For Component-level information, see [Components](https://github.com/commoncriteria/pp-template/wiki/Components).
