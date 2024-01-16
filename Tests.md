@@ -146,7 +146,8 @@ In this proposal, all tests must be defined within a ```<test>``` element. This 
 
       <test-steps>
           A <steplist>.
-          A step list could have have an id in case another test needs to reference it rather than repeat it. Once again, not for a conditional test.
+          A step list could have have an id in case another test needs to reference it rather than repeat it. Once again, not for a conditional test
+          Probably want an expected result for each step, as well as for the test as a whole.
       </test-steps>
 
       <test-expected-results>
