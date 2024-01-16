@@ -2,7 +2,7 @@
 
 The Common Criteria Requires Extended Component Definitions for all Extended Components defined in a document. That is, for all SFRs that are not pulled directly from the CC catalog or are refinements of SFRs from the CC Catalog.
 
-NIAP's framework automatically generates an ECD Appendix based on information provided throughout the XML document.
+NIAP's framework automatically generates ECD information into Appendix C of the document based on information provided throughout the XML document.
 
 The following wiki sections describe the details needed:
 
