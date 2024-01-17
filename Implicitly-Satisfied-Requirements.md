@@ -57,7 +57,7 @@ CC:2022 Part 1:
 
 What does this mean?
 
-Generally, when an SFR has a dependency on another SFR, the other SFR must be included in the evaluation. If it is not included, the exclusion must be rationalized as in (c) above.
+Generally, when an SFR has a dependency on another SFR, the other SFR must be included in the evaluation. If it is not included, its exclusion must be rationalized as in (c) above. This appendix contains a table of the rationalizations for claiming that dependent requirements are implicitly satisfied, and therefore do not need to be included in the PP. 
 
 The most common situation is when an SFR from the CC Catalog has a dependency that has been replaced by an extended component in the PP. For example, in CCv3.1r5, FCS_CKM.1 (Cryptographic key generation) depends on FCS_CKM.4 (Cryptographic key destruction). But most NIAP PPs replaced FCS_CKM.4 with the extended component FCS_CKM_EXT.4. Therefore, PPs that use FCS_CKM.1 must explain why the dependency on FCS_CKM.4 is satisfied by the inclusion of FCS_CKM_EXT.4 in the evaluation.
 
@@ -90,4 +90,3 @@ There is no shortcut for declaring this table. You have to do it by hand:
                .
    </h:table>
 ```
-
