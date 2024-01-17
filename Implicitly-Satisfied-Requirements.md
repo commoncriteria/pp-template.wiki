@@ -1,5 +1,18 @@
 16 January 2024
 
+
+Implicitly Satisfied Requirements are presented in an Appendix. The Appendix must be be declared in XML as follows:
+
+```xml
+       <appendix title="Implicitly Satisfied Requirements" id="apndx-satisfiedreqs">
+```
+The _name_ must be "Implicitly Satisfied Requirements." The _id_ must be unique to the document.
+
+This declaration causes boilerplate text to be generated that explains how these these requirements are considered met as long as the product is successfully evaluated against the PP or PP-Module. The text varies slightly between the versions of the CC because the specific reference to the CC differs. 
+
+In CC:2022, the following.
+
+
 CC:2022 Part 1:
 > 8.3 Dependencies between components
 > Dependencies may exist between components. Dependencies arise when a component is not self-
@@ -28,8 +41,42 @@ CC:2022 Part 1:
 > In case c), the justification that a security requirement is not included should address either:
 > — why the dependency is not necessary or useful; or
 > — that the dependency has been addressed by the operational environment of the TOE, in which
-> case the justification should describe how the security objectives for the operational
-> environment address this dependency; or
+>   case the justification should describe how the security objectives for the operational
+>   environment address this dependency; or
 > — that the dependency has been addressed by the other SFRs in some other manner (e.g.
-> extended SFRs, combinations of SFRs).
+>   extended SFRs, combinations of SFRs).
+
+What does this mean?
+
+Generally, when an SFR has a dependency on another SFR, the other SFR must be included in the evaluation. If it is not included, the exclusion must be rationalized as in (c) above.
+
+The most common situation is when an SFR from the CC Catalog has a dependency that has been replaced by an extended component in the PP. For example, in CCv3.1r5, FCS_CKM.1 (Cryptographic key generation) depends on FCS_CKM.4 (Cryptographic key destruction). But most NIAP PPs replaced FCS_CKM.4 with the extended component FCS_CKM_EXT.4. Therefore, PPs that use FCS_CKM.1 must explain why the dependency with FCS_CKM.4 is met by FCS_CKM_EXT.4.
+
+Implicitly Satiied Requirements are generally expressed in a table:
+
+![Example of a Implicitly Satisfied Requirements Table](https://github.com/commoncriteria/pp-template/blob/master/wiki-images/implsatreq.bmp)
+
+```xml
+   <h:b><ctr ctr-type="Table" pre="Table " id="imp-sat-reqs-table">: Implicitly Satisfied Requirements</ctr></h:b>
+   <h:table>	
+      <h:tr class="header"><h:td>Requirement</h:td><h:td>Rationale for Satisfaction</h:td></h:tr>
+      <h:tr>
+         <h:td>FCS_CKM.4 – Cryptographic Key Destruction</h:td>
+	 <h:td>
+	    FCS_CKM.1 has a dependency on FCS_CKM.4. The extended SFR FCS_CKM_EXT.4 addresses this dependency 
+	    by defining an alternate requirement for key destruction.
+	 </h:td>
+       </h:tr>
+       <h:tr>
+	  <h:td>FCS_CKM.4 – Cryptographic Key Destruction</h:td>
+	  <h:td>
+	     FCS_CKM.2 has a dependency on FCS_CKM.4. The extended SFR FCS_CKM_EXT.4 addresses this dependency by 
+	     defining an alternate requirement for key destruction.
+	  </h:td>
+       </h:tr> 
+               . 
+               .
+               .
+   </h:table>
+```
 
