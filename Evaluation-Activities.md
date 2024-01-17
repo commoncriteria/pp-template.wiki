@@ -8,7 +8,7 @@ All Components (and some Elements and Management Functions) have Evaluation Acti
 		The evaluator shall examine the TSS to determine...<h:p/>
 	</TSS>
 	<Guidance>
-		The evaluator shall examine the Operational Guidance determine...<h:p/>
+		The evaluator shall examine the Operational Guidance to determine...<h:p/>
 	</Guidance>	
 	<KMD>
 		The evaluator shall examine the KMD to determine...<h:p/>
