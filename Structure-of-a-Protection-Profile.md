@@ -1,4 +1,4 @@
-16 January 2024
+Updated 17 January 2024
 
 [Declaring a PP in XML](https://github.com/commoncriteria/pp-template/wiki/PP-XML-Declaration)
 * [PP Reference](https://github.com/commoncriteria/pp-template/wiki/PP-Reference)
