@@ -41,4 +41,4 @@ Updated 18 January 2024
 * Appendix: [Equivalency Guidelines](https://github.com/commoncriteria/pp-template/wiki/Equivalency-Guidelines)
 * Appendix: [Use Case Templates](https://github.com/commoncriteria/pp-template/wiki/Use-Case-Templates)
 * Appendix: [Acronyms](https://github.com/commoncriteria/pp-template/wiki/Acronyms-Appendix)
-* Appendix: Bibliography
+* Appendix: [Bibliography](https://github.com/commoncriteria/pp-template/wiki/Bibliography-Appendix)
