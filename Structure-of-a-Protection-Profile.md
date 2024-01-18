@@ -38,7 +38,7 @@ Updated 18 January 2024
 * Appendix C: [Extended Component Definitions](https://github.com/commoncriteria/pp-template/wiki/Extended-Component-Definitions)
 * Appendix: [Implicitly Satisfied Requirements](https://github.com/commoncriteria/pp-template/wiki/Implicitly-Satisfied-Requirements)
 * Appendix: [Entropy Documentation and Assessment](https://github.com/commoncriteria/pp-template/wiki/Entropy-Documentation)
-* Appendix: Equivalency Guidelines
+* Appendix: [Equivalency Guidelines](https://github.com/commoncriteria/pp-template/wiki/Equivalency-Guidelines)
 * Appendix: Use Case Templates
 * Appendix: Acronyms
 * Appendix: Bibliography
