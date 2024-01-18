@@ -1,4 +1,4 @@
-Updated 17 January 2024
+Updated 18 January 2024
 
 [Declaring a PP in XML](https://github.com/commoncriteria/pp-template/wiki/PP-XML-Declaration)
 * [PP Reference](https://github.com/commoncriteria/pp-template/wiki/PP-Reference)
@@ -37,7 +37,7 @@ Updated 17 January 2024
 * Appendix B: [Selection-based Requirements](https://github.com/commoncriteria/pp-template/wiki/Selection%E2%80%90based-Requirements)
 * Appendix C: [Extended Component Definitions](https://github.com/commoncriteria/pp-template/wiki/Extended-Component-Definitions)
 * Appendix: [Implicitly Satisfied Requirements](https://github.com/commoncriteria/pp-template/wiki/Implicitly-Satisfied-Requirements)
-* Appendix: Entropy Documentation and Assessment
+* Appendix: [Entropy Documentation and Assessment](https://github.com/commoncriteria/pp-template/wiki/Entropy-Documentation)
 * Appendix: Equivalency Guidelines
 * Appendix: Use Case Templates
 * Appendix: Acronyms
