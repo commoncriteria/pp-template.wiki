@@ -1,4 +1,4 @@
-Updated 28 December 2023
+Updated 18 January 2024
 
 ## Use Cases
 
@@ -67,5 +67,5 @@ For a PP-Module, the PP Author must for some reason insert an empty Appendix nea
 
 The _title_ attribute must match those words exactly. 
 
-
+See also, [Use Case Templates](https://github.com/commoncriteria/pp-template/wiki/Use-Case-Templates).
 
