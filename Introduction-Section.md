@@ -2,11 +2,13 @@ Updated 19 December 2023
 
 CC:2022 Part 1 (Annex B) requires only that the Introduction include a [PP Reference](https://github.com/commoncriteria/pp-template/wiki/PP-Reference) and a [PP Overview](https://github.com/commoncriteria/pp-template/wiki/PP-Overview). In NIAP PPs, the PP Reference appears before the Introduction, so technically only the PP Overview is required in the Introduction.
 
-But the Introduction is not limited to just the PP Overview. NIAP PPs include a Terminology Sections and optional sections for Use Cases, Platforms, and Features. And the PP Author can include other sections that they feel are necessary.
+CC:2022 Part 1 (Annex A) requires that Functional Packages include a Package Overview. In NIAP FPs, the Package Overview is included in the Introduction.
 
-In the XML there are some restrictions on the order of the sections. It is not required that the PP Overview be in the first section of the Introduction. It could be either before of after the Terminology Sections, but it should be before any Use Cases or Platform or Features Declarations.
+But the Introduction is not limited to just the Overview. NIAP PPs include Terminology Sections and optional sections for Use Cases, Platforms, and Features. Functional Packages include the Terminology Sections, but generally not Use Cases, Platforms, of Features sections. But the PP/FP Author can include other sections that they feel are necessary.
 
-* Introductory Text/[PP Overview](https://github.com/commoncriteria/pp-template/wiki/PP-Overview)
+In the XML there are some restrictions on the order of the sections. It is not required that the Overview be in the first section of the Introduction. It could be either before of after the Terminology Sections, but it should be before any Use Cases or Platform or Features Declarations.
+
+* [PP Overview](https://github.com/commoncriteria/pp-template/wiki/PP-Overview)
 * [Terminology Sections (CC Terms and Tech Terms)](https://github.com/commoncriteria/pp-template/wiki/Terminology-Sections)
 * [Other sections (optional)](https://github.com/commoncriteria/pp-template/wiki/Other-Introductory-Sections)
 * [Use Cases (optional)](https://github.com/commoncriteria/pp-template/wiki/Use-Cases-Section)
