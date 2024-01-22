@@ -9,6 +9,7 @@ Updated 18 January 2024
 * [Introduction](https://github.com/commoncriteria/pp-template/wiki/Introduction-Section)
 * * [FP Overview](https://github.com/commoncriteria/pp-template/wiki/Package-Overview)
 * * [Terminology Sections](https://github.com/commoncriteria/pp-template/wiki/Terminology-Sections)
+* * [Compliant Targets of Evaluation](https://github.com/commoncriteria/pp-template/wiki/Compliant-Targets-of-Evaluation-for-FPs)
 * * [Other Introductory Sections](https://github.com/commoncriteria/pp-template/wiki/Other-Introductory-Sections)
 
 * [Conformance Claims Section](https://github.com/commoncriteria/pp-template/wiki/Conformance-Claims-Section)
