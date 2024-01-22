@@ -1,7 +1,7 @@
 Updated 24 January 2024
 
 The revision history for the document. It is displayed on the page(s) in between the title page and the Table of Contents.
-It consists of one of more ```<entry>``` elements within a ```<Revision History>``` tag. There should be an entry for each release of the document. They will appear in the published document in the same order that they appear in the XML. An entry for the current release should be included.
+It consists of one of more ```<entry>``` elements within a ```<RevisionHistory>``` tag. There should be an entry for each release of the document. They will appear in the published document in the same order that they appear in the XML. An entry for the current release should be included.
 
 ```xml
 <RevisionHistory>
