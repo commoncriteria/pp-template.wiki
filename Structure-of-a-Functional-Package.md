@@ -2,7 +2,7 @@
 
 Updated 18 January 2024
 
-[Declaring a PP in XML](https://github.com/commoncriteria/pp-template/wiki/PP-XML-Declaration)
+[Declaring an FP in XML](https://github.com/commoncriteria/pp-template/wiki/PP-XML-Declaration)
 * [PP Reference](https://github.com/commoncriteria/pp-template/wiki/PP-Reference)
 * [Revision History](https://github.com/commoncriteria/pp-template/wiki/Revision-History)
 * [Included Packages](https://github.com/commoncriteria/pp-template/wiki/Included-Packages)
