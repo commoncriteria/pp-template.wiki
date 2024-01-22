@@ -2,8 +2,26 @@
 
 This is a section that commonly appears in the Introduction of a Functional Package. It often includes information about how to include the Package with PP and Modules. Most importantly, it specifies the dependencies that the Package has on the PP or Module that includes it.
 
+The ```<componentsneeded>``` XML element is used to the SFRs that do not appear in the Package, but are depended on by requirements within the Package. The structure is:
+
+```xml
+  <componentsneeded>                            # list of components needed
+    <componentneeded>                           # each component needed
+       <componentid>FCS_CKM.1</componentid>     # CC Id of component needed
+       <notes>                                  # Words explaining why the component is needed
+            To support TLS ciphersuites that use RSA, DHE or ECDHE for key exchange, the PP or PP-Module must
+            include FCS_CKM.1 and specify the corresponding key generation algorithm.</notes>
+    </componnentneeded>
+        . 
+        .
+  </componentsneeded>
+```
+
+A table is auto-generated to display the contents of the ```<componentsneeded>``` element.
+
 ![Example of a Components Needed section](https://github.com/commoncriteria/pp-template/blob/master/wiki-images/ComponentsNeeded.bmp)
 
+Below is an example of a complete section. This one is pulled from the TLS FP. 
 
 ```xml
   <sec:Compliant_Targets_of_Evaluation>
@@ -67,5 +85,5 @@ This is a section that commonly appears in the Introduction of a Functional Pack
     </sec:Compliant_Targets_of_Evaluation>
 ```
 
-The ```<componentneeded>``` XML element is used to specify each SFR does not appear in the Package, but is depended on by requirements within the Package.
+
 
