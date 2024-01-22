@@ -1,4 +1,4 @@
-6 December 2023
+Updated 22 January 2024
 
 After the Terminology Sections, the Introduction can have as many other sections as the PP Author wants to write. Each new section should have the following form:
 
@@ -20,6 +20,6 @@ In addition to Use Cases, Platforms, and Features, popular topics for Other Intr
 * TOE Operational Environment
 * Roles
 
-Functional Packages generally have a Compliant Targets of Evaluation section, but generally no others unless there is some other issue related to the Package that requires clarification or explanation. 
+Functional Packages generally have a [Compliant Targets of Evaluation](https://github.com/commoncriteria/pp-template/wiki/Compliant-Targets-of-Evaluation-for-FPs) section, but generally no others unless there is some other issue related to the Package that requires clarification or explanation. 
 
 
