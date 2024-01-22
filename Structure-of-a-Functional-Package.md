@@ -7,7 +7,7 @@ Updated 18 January 2024
 * [Revision History](https://github.com/commoncriteria/pp-template/wiki/Revision-History)
 * [PP Preferences](https://github.com/commoncriteria/pp-template/wiki/PP-Preferences)
 * [Introduction](https://github.com/commoncriteria/pp-template/wiki/Introduction-Section)
-* * [PP Overview](https://github.com/commoncriteria/pp-template/wiki/PP-Overview)
+* * [FP Overview](https://github.com/commoncriteria/pp-template/wiki/PP-Overview)
 * * [Terminology Sections](https://github.com/commoncriteria/pp-template/wiki/Terminology-Sections)
 * * [Other Introductory Sections](https://github.com/commoncriteria/pp-template/wiki/Other-Introductory-Sections)
 
