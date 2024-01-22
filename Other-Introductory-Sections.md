@@ -19,3 +19,5 @@ In addition to Use Cases, Platforms, and Features, popular topics for Other Intr
 * TOE Boundary
 * TOE Operational Environment
 * Roles
+
+Functional Packages generally do not have additional introductory sections. But they can if there is some issue related to the Package that requires clarification or explanation. 
