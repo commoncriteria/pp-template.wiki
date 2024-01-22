@@ -11,8 +11,8 @@ Updated 18 January 2024
 * * [Terminology Sections](https://github.com/commoncriteria/pp-template/wiki/Terminology-Sections)
 * * [Compliant Targets of Evaluation](https://github.com/commoncriteria/pp-template/wiki/Compliant-Targets-of-Evaluation-for-FPs)
 * * [Other Introductory Sections](https://github.com/commoncriteria/pp-template/wiki/Other-Introductory-Sections)
+* [Conformance Claims Section (for FPs)](https://github.com/commoncriteria/pp-template/wiki/Conformance-Claims-for-Functional-Packages)
 
-* [Conformance Claims Section](https://github.com/commoncriteria/pp-template/wiki/Conformance-Claims-Section)
 * [Security Problem Definition Section](https://github.com/commoncriteria/pp-template/wiki/Security-Problem-Definition)
 * * [Threats](https://github.com/commoncriteria/pp-template/wiki/Threats-Section)
 * * [Assumptions](https://github.com/commoncriteria/pp-template/wiki/Assumptions-Section)
@@ -36,8 +36,5 @@ Updated 18 January 2024
 * Appendix B: [Selection-based Requirements](https://github.com/commoncriteria/pp-template/wiki/Selection%E2%80%90based-Requirements)
 * Appendix C: [Extended Component Definitions](https://github.com/commoncriteria/pp-template/wiki/Extended-Component-Definitions)
 * Appendix: [Implicitly Satisfied Requirements](https://github.com/commoncriteria/pp-template/wiki/Implicitly-Satisfied-Requirements)
-* Appendix: [Entropy Documentation and Assessment](https://github.com/commoncriteria/pp-template/wiki/Entropy-Documentation)
-* Appendix: [Equivalency Guidelines](https://github.com/commoncriteria/pp-template/wiki/Equivalency-Guidelines)
-* Appendix: [Use Case Templates](https://github.com/commoncriteria/pp-template/wiki/Use-Case-Templates)
 * Appendix: [Acronyms](https://github.com/commoncriteria/pp-template/wiki/Acronyms-Appendix)
 * Appendix: [Bibliography](https://github.com/commoncriteria/pp-template/wiki/Bibliography-Appendix)
