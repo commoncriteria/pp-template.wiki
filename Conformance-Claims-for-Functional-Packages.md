@@ -38,5 +38,5 @@ If the boilerplate text were spelled out in XML, it would look something like th
 ```
 Naturally, this language needs to be updated for CC:2022.
 
-Also note that the CC Conformance Claims section talks about Part 3 although a Functional Package cannot include SARs. This probably does not need to be there.
+Also note that the CC Conformance Claims section talks about Part 3 although a Functional Package cannot include SARs. This probably does not need to be there. Additionally, a Functional Package should need neither a Package Claim nor PP Claim. But whatever.
 
