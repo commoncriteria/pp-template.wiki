@@ -1,6 +1,4 @@
-22 January 2024
-
-Updated 18 January 2024
+23 January 2024
 
 [Declaring an FP in XML](https://github.com/commoncriteria/pp-template/wiki/Declaring-an-FP-in-XML)
 * [PP Reference](https://github.com/commoncriteria/pp-template/wiki/PP-Reference)
@@ -12,12 +10,11 @@ Updated 18 January 2024
 * * [Compliant Targets of Evaluation](https://github.com/commoncriteria/pp-template/wiki/Compliant-Targets-of-Evaluation-for-FPs)
 * * [Other Introductory Sections](https://github.com/commoncriteria/pp-template/wiki/Other-Introductory-Sections)
 * [Conformance Claims Section (for FPs)](https://github.com/commoncriteria/pp-template/wiki/Conformance-Claims-for-Functional-Packages)
-
-* [Security Problem Definition Section](https://github.com/commoncriteria/pp-template/wiki/Security-Problem-Definition)
+* [Security Problem Definition Section (optional)](https://github.com/commoncriteria/pp-template/wiki/Security-Problem-Definition)
 * * [Threats](https://github.com/commoncriteria/pp-template/wiki/Threats-Section)
 * * [Assumptions](https://github.com/commoncriteria/pp-template/wiki/Assumptions-Section)
 * * [Organizational Security Policies](https://github.com/commoncriteria/pp-template/wiki/Organizational-Security-Policies-Section)
-* [Security Objectives Section](https://github.com/commoncriteria/pp-template/wiki/Security-Objectives-Section)
+* [Security Objectives Section (optional)](https://github.com/commoncriteria/pp-template/wiki/Security-Objectives-Section)
 * * [Security Objectives for the TOE](https://github.com/commoncriteria/pp-template/wiki/Security-Objectives-for-the-TOE)
 * * [Security Objectives for the Operational Environment](https://github.com/commoncriteria/pp-template/wiki/Security-Objectives-for-the-Operational-Environment)
 * * [Security Objectives Rationale](https://github.com/commoncriteria/pp-template/wiki/Security-Objectives-Rationale)
@@ -29,12 +26,10 @@ Updated 18 January 2024
 * * * [Audit Events](https://github.com/commoncriteria/pp-template/wiki/Audit-Events)
 * * * [Management Functions](https://github.com/commoncriteria/pp-template/wiki/Management-Functions)
 * * [Security Requirements Rationale](https://github.com/commoncriteria/pp-template/wiki/Security-Requirements-Rationale)
-* * Security Assurance Requirements
 * Appendix A.1: [Optional Requirements](https://github.com/commoncriteria/pp-template/wiki/Optional-Requirements)
 * Appendix A.2: [Objective Requirements](https://github.com/commoncriteria/pp-template/wiki/Objective-Requirements)
 * Appendix A.3: [Implementation-dependent Requirements](https://github.com/commoncriteria/pp-template/wiki/Implementation%E2%80%90dependent-Requirements)
 * Appendix B: [Selection-based Requirements](https://github.com/commoncriteria/pp-template/wiki/Selection%E2%80%90based-Requirements)
 * Appendix C: [Extended Component Definitions](https://github.com/commoncriteria/pp-template/wiki/Extended-Component-Definitions)
-* Appendix: [Implicitly Satisfied Requirements](https://github.com/commoncriteria/pp-template/wiki/Implicitly-Satisfied-Requirements)
 * Appendix: [Acronyms](https://github.com/commoncriteria/pp-template/wiki/Acronyms-Appendix)
 * Appendix: [Bibliography](https://github.com/commoncriteria/pp-template/wiki/Bibliography-Appendix)
