@@ -36,13 +36,16 @@ where table id is as foll0ws for teach of the pre-defined audit tables:
 * t-audit-impl-dep
 * t-audit-sel-based
 
-
-
-
-If the Appendix you want to refer to is auto-generated, such as the Optional SFRs appendix or the Selection-based SFRs appendix, you need to use a slightly different means.
-
-
-
+## Auto-generated Appendixes
+If the Appendix you want to refer to is auto-generated, such as the Optional SFRs appendix or the Selection-based SFRs appendix, you use the same construct:
+```xml
+   <xref g="apndxID"/>
+```
+where "apndxID" is one of the following:
+* optional-reqs - for Appendix A.1: Strictly Optional Requirements
+* objective-reqs - for Appendix A.2: Objective Requirements
+* feat-based-reqs - for Appendix A.3: Implementation-dependent Requirements
+* sel-based-reqs - for Appendix B: Selection-based Requirements
 
 ## Bibliography Entries
 To reference a Bibliography entry, simply include the 
