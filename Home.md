@@ -26,6 +26,7 @@ Welcome to the PP Developers Wiki.
 * [Validation Rules](https://github.com/commoncriteria/pp-template/wiki/Validation-Rules)
 * [Specifying HTML in XML](https://github.com/commoncriteria/pp-template/wiki/Specifying-HTML-in-XML)
 * [Testing](https://github.com/commoncriteria/pp-template/wiki/Tests)
+* References
 
 # Creating a new Repo (old version)
 * [Getting Started](https://github.com/commoncriteria/pp-template/wiki/Getting-Started)
