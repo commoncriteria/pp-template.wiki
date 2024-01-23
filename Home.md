@@ -24,7 +24,7 @@ Welcome to the PP Developers Wiki.
 * [Evaluation Activities](https://github.com/commoncriteria/pp-template/wiki/Evaluation-Activities)
 * [Management Functions](https://github.com/commoncriteria/pp-template/wiki/Management-Functions)
 * [Validation Rules](https://github.com/commoncriteria/pp-template/wiki/Validation-Rules)
-* Specifying HTML in XML
+* [Specifying HTML in XML](https://github.com/commoncriteria/pp-template/wiki/Specifying-HTML-in-XML)
 * [Testing](https://github.com/commoncriteria/pp-template/wiki/Tests)
 
 # Creating a new Repo (old version)
