@@ -1,3 +1,7 @@
+## 23 January 2024
+* Schema updated to allow xrefs to now-predefined Bibliography entry for the CEM. 
+* XSL updated to implement the above. 
+
 ## 11 January 2024
 * Schema updated to allow _status_="optional" for ```<a-component>``` elements. This in anticipation of having optional SARs to support CC:2022.
 
