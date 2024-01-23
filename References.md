@@ -11,8 +11,8 @@ If the name of an SFR appears anywhere in the document, a reference is automatic
 ## Acronyms
 If an acronym that is defined in the Terms section of the document appears anywhere in the document, the framework creates a hyperlink to the definition in the Acronyms Appendix.
 
-## Appendixes, Sections, Tables, and Figures
-To refer to any of these things, simply use the ```<xref>``` tag with the _to_ attribute set to the _id_ of the Section,  Appendix, Table, or Figure. For example, to refer to the Use Cases Appendix of a PP, you might use:
+## Appendixes, Sections, Tables, Figures, and Bibliography Entries
+To refer to any of these things, simply use the ```<xref>``` tag with the _to_ attribute set to the _id_ of the Section,  Appendix, Table, Figure, or Bibliography Entry. For example, to refer to the Use Cases Appendix of a PP, you might use:
 ```xml
      <xref to="apndx-use"/>
 ```
@@ -47,5 +47,8 @@ where "apndxID" is one of the following:
 * feat-based-reqs - for Appendix A.3: Implementation-dependent Requirements
 * sel-based-reqs - for Appendix B: Selection-based Requirements
 
-## Bibliography Entries
-To reference a Bibliography entry, simply include the 
+## Auto-generated Bibliography Entries
+To reference the pre-defined Bibliography entries for the CC and CEM, use
+```xml
+   <xref g="CC"/> or <xref g="CEM"/>
+```
