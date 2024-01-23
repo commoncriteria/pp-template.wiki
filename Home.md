@@ -7,7 +7,7 @@ Welcome to the PP Developers Wiki.
 * [Structure of a Protection Profile in XML](https://github.com/commoncriteria/pp-template/wiki/Structure-of-a-Protection-Profile)
 * Structure of a PP-Module in XML
 * Structure of a PP-Configuration in XML
-* Structure of a Functional Package in XML
+* [Structure of a Functional Package in XML](https://github.com/commoncriteria/pp-template/wiki/Structure-of-a-Functional-Package)
 * Structure of an Assurance Package in XML
 
 # Common Issues
