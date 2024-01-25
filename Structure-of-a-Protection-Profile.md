@@ -40,6 +40,6 @@ Updated 18 January 2024
 * Appendix: [Entropy Documentation and Assessment](https://github.com/commoncriteria/pp-template/wiki/Entropy-Documentation)
 * Appendix: [Equivalency Guidelines](https://github.com/commoncriteria/pp-template/wiki/Equivalency-Guidelines)
 * Appendix: [Use Case Templates](https://github.com/commoncriteria/pp-template/wiki/Use-Case-Templates)
-* Appendix: Other appendixes as needed
+* Appendix: [Other appendixes as needed](https://github.com/commoncriteria/pp-template/wiki/Other-Appendixes)
 * Appendix: [Acronyms](https://github.com/commoncriteria/pp-template/wiki/Acronyms-Appendix)
 * Appendix: [Bibliography](https://github.com/commoncriteria/pp-template/wiki/Bibliography-Appendix)
