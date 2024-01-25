@@ -27,7 +27,7 @@ In the unlikely event that there are no EAs for a requirement, or if the EAs can
         <no-tests>EAs for this SFR can be found at some other specific place.</no-tests>
    </aactivity>
 ```
-If you leave the ```<no-tests>``` element empty, some "TODO" will be dumped in to your document to remind you to explain why there are no tests.
+If you leave the ```<no-tests>``` element empty, a "TODO" will be dumped in to your document to remind you to explain why there are no tests.
 
 ### TSS
 ASE_TSS.1 requires that the developer provide a TOE Summary Specification (TSS) that describes how the TOE meets each SFR. Other SARs require that the TSS describe how the TOE protects itself against interference, logical tampering, and bypass.
