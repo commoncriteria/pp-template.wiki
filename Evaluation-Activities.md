@@ -1,4 +1,4 @@
-Updated 10 January 2024
+Updated 25 January 2024
 
 All Components (and some Elements and Management Functions) have Evaluation Activities (EAs). In XML, EAs are specified within ```<aactivity>``` elements. A typical EA section is structured like this:
 
