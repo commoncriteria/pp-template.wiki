@@ -40,7 +40,7 @@ The language of this activity should read something like:
 
 If there are no additional TSS activities, something like the following language should be used:
 
-> There are no TSS evaluation activities for this component/element/management function beyond what is specified in ASE_TSS.1 and ASE_TSS.2.
+> There are no additional TSS evaluation activities for this component/element/management function.
 
 The appropriate above text will be produced if you provide an empty ```<TSS/>``` element.
 
@@ -63,7 +63,7 @@ The language of this activity should read something like:
 
 If there are no additional Guidance activities, something like the following language should be used:
 
-> There are no Guidance evaluation activities for this component/element/management function beyond what is specified in AGD_OPE.1.
+> There are no additional Guidance evaluation activities for this component/element/management function.
 
 The appropriate above text will be produced if you provide an empty ```<Guidance/>``` element.
 
@@ -81,7 +81,7 @@ The language of this activity should read something like:
 
 If there are no KMD activities, something like the following language should be used:
 
-> There are no KMD evaluation activities for this component/element/management function.
+> There are no additional KMD evaluation activities for this component/element/management function.
 
 The appropriate above text will be produced if you provide an empty ```<KMD/>``` element.
 
