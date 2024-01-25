@@ -132,6 +132,7 @@ In this proposal, all tests must be defined within a ```<test>``` element. This 
       <depends on="some conditions"/>  <!-- there can be more than one of these -->
           <!-- For conditional tests (must be based on a selection, use case, platform, feature, SFR, or package (rigor!) -->
           <!-- if omitted, the test is unconditional. -->
+          <!-- There should also be a way to express conditions in only words, e.g. a test depends on the failure/success of a previous test -->
           <!-- This makes more sense than using the <h:div>, though that can still be used for arbitrary text.
 
       <test-purpose>
@@ -140,7 +141,7 @@ In this proposal, all tests must be defined within a ```<test>``` element. This 
 
       <test-setup>
           Description or steps needed to prepare the TOE for testing. Default is TOE in evaluated condition from operational guidance.
-          Can be free text or a <steplist> or both. This can reference another test (<test-ref ref="id">?). But not conditional tests. 
+          Can be free text or a <steplist> or both. This can reference another test (<test-ref ref="id">?). But not conditional tests? 
           This could be allowed at the <Tests> level if the same setup applies to more than one test. 
       </test-setup>
 
