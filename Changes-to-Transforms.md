@@ -1,3 +1,6 @@
+## 25 January 2024
+* Simplified the boilerplate text for empty EA sections.
+
 ## 23 January 2024
 * Schema updated to allow xrefs to now-predefined Bibliography entry for the CEM. 
 * XSL updated to implement the above. 
