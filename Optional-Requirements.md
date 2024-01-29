@@ -1,6 +1,6 @@
 Updated 29 January 2024
 
-An Optional Requirement is an SFR that is claimed in the ST at the discretion of the St Author. Its claiming is totally optional and without conditions.
+An Optional Requirement is an SFR or SAR that is claimed in the ST at the discretion of the St Author. Its claiming is totally optional and without conditions.
 
 CC:2022 Part 1 defines two categories of optional requirements:
 > The first category of optional requirements is elective. Requirements in this category do not need
