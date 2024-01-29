@@ -4,7 +4,7 @@ The Security Requirements section consists of three or four sub-sections:
 
 * [Security Functional Requirements (SFRs)](https://github.com/commoncriteria/pp-template/wiki/Security-Functional-Requirements-Section)
 * [Security Requirements Rationale](https://github.com/commoncriteria/pp-template/wiki/Security-Requirements-Rationale)
-* Security Assurance Requirements (SARs)
+* [Security Assurance Requirements (SARs)](https://github.com/commoncriteria/pp-template/wiki/Security-Assurance-Requirements)
 * Evaluation Methods/Activities
 
 In NIAP PPs the Evaluation Activities are specified with the SFRs. In cPP the EAs are specified separately in the Supporting Document. There is not a separate XML section for EAs. 
