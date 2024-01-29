@@ -1,10 +1,14 @@
-Updated 19 December 2023
+Updated 29 January 2024
 
 CC:2022 Part 1 (Annex B) requires only that the Introduction include a [PP Reference](https://github.com/commoncriteria/pp-template/wiki/PP-Reference) and a [PP Overview](https://github.com/commoncriteria/pp-template/wiki/PP-Overview). In NIAP PPs, the PP Reference appears before the Introduction, so technically only the PP Overview is required in the Introduction.
 
 CC:2022 Part 1 (Annex A) requires that Functional Packages include a Package Overview. In NIAP FPs, the Package Overview is included in the Introduction.
 
-But the Introduction is not limited to just the Overview. NIAP PPs include Terminology Sections and optional sections for Use Cases, Platforms, and Features. Functional Packages include the Terminology Sections, but generally not Use Cases, Platforms, of Features sections. But the PP/FP Author can include other sections that they feel are necessary.
+CC:2022 Part 1 (Annex C) requires that PP-Modules include a [PP-Module Reference](https://github.com/commoncriteria/pp-template/wiki/PP-Reference), Identification of PP-Module Base, and a [TOE Overview](https://github.com/commoncriteria/pp-template/wiki/PP-Overview). In NIAP PP-Modules, the Module Reference appears before the Introduction, and the module bases are identified in the TOE Overview.
+
+Note: For some reason CC:2022 Part 1 Annex A refers to a "Package Overview," Annex refers to a "PP Overview," while Annex C refers to a "TOE Overview." For purposes of this wiki, all those terms refer to the same thing.
+
+But the Introduction is not limited to just the Overview. NIAP requirements documents include Terminology Sections and optional sections for Use Cases, Platforms, and Features. Functional Packages include the Terminology Sections, but generally not Use Cases, Platforms, of Features sections. But the PP/FP/Module Author can include other sections that they feel are necessary.
 
 In the XML there are some restrictions on the order of the sections. It is not required that the Overview be in the first section of the Introduction. It could be either before of after the Terminology Sections, but it should be before any Use Cases or Platform or Features Declarations.
 
@@ -16,7 +20,7 @@ In the XML there are some restrictions on the order of the sections. It is not r
 * [Features Declaration (if there are Implementation-dependent requirements)](https://github.com/commoncriteria/pp-template/wiki/Features-Declaration)
 * [Other sections (optional)](https://github.com/commoncriteria/pp-template/wiki/Other-Introductory-Sections)
 
-The [PP Overview](https://github.com/commoncriteria/pp-template/wiki/PP-Overview) may be in the Introductory Text Section or in one of the other optional sections. Generally it includes sub-sections defining Compliant Targets of Evaluation, the TOE Boundary, and expected operational environments.
+The [PP Overview](https://github.com/commoncriteria/pp-template/wiki/PP-Overview) may be in the Introductory Text Section or in one of the other optional sections. Generally it includes sub-sections defining Compliant Targets of Evaluation, the TOE Boundary, and expected operational environments. For PP-Modules, it should identify all the Base PPs that the PP-Module may share a PP-Configuration with.
 
 The PP Author may include as many sections as are needed.
 
