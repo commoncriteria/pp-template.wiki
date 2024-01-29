@@ -4,7 +4,7 @@ Security Assurance Requirements (SARs) define the approach for evaluating a prod
 
 Of particular note is ALC_TSU, which is not uniform across all PPs. NIAP hopes to devise a uniform version of this SAR, but it might not happen.
 
-Also, all future NIAP PPs are to include ALC_FLR.1, ALC_FLR.2, and ALC_FLR.3 as Optional SARs. They are not included in the example below.
+Also, all future NIAP PPs are to include ALC_FLR.1, ALC_FLR.2, and ALC_FLR.3 as Optional SARs. They are not included in the example below. For more on ALC_FLR, go farther down the page.
 
 ```xml
     <section title="Security Assurance Requirements" id="SARs">
