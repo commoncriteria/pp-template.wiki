@@ -1,13 +1,23 @@
 25 January 2024
 
-Security Assurance Requirements (SARs) define the approach for evaluating a product against the SFRs in a Protection Profile. The SAR section of every Protection Profile can be different, but NIAP PPs generally include the same SARs. Below is the most current version as of the date above. The references within the text below might not correspond to the sections of any particular PP.
+Security Assurance Requirements (SARs) define the approach for evaluating a product against the SFRs in a Protection Profile. The SAR section of every Protection Profile can be different, but NIAP PPs generally include the same SARs. Below is the most current version from the AppPP as of the date above. The references within the text below might not correspond to the sections of any particular PP, and there may be language specific to the AppPP that would need to be modified for use in another PP.
 
 Of particular note is ALC_TSU, which is not uniform across all PPs. NIAP hopes to devise a uniform version of this SAR, but it might not happen.
 
 Also, all future NIAP PPs are to include ALC_FLR.1, ALC_FLR.2, and ALC_FLR.3 as Optional SARs. They are not included in the example below. For more on ALC_FLR, go farther down the page.
 
+### SAR Section Declaration
+As usual, the Security Assurance Requirements section can be defined in one of the usual three ways:
 ```xml
-    <section title="Security Assurance Requirements" id="SARs">
+  <section title="Security Assurance Requirements" id="sec-uniqueId">
+
+  <sec:Security_Assurance_Requirements>
+
+  <sec:secareq title="Security Assurance Requirements">
+```
+After the section declaration, you can throw in a bunch of text:
+```xml
+    <section title="Security Assurance Requirements" id="sec-SARs">
 	<h:p>
 	The Security Objectives for the TOE in <xref to="Security_Objectives_for_the_TOE"/> were constructed to address 
         threats identified in <xref to="Threats"/>. The Security Functional Requirements (SFRs) in <xref to="SFRs"/> are a formal
@@ -36,20 +46,25 @@ Also, all future NIAP PPs are to include ALC_FLR.1, ALC_FLR.2, and ALC_FLR.3 as 
 	</h:p>
 ```
 
+### Class ASE: Security Target
+NIAP uses this class unchanged from the CC.
 ```xml
-    <section title="Class ASE: Security Target" id="ase">
+    <section title="Class ASE: Security Target" id="class-ase">
 	As per ASE activities defined in <xref to="bibCEM"/>.
     </section> <!-- Class ASE -->
 ```
 
+### Class ADV: Development
+This class defines requirements for the TOE Security Specification (TSS) that are addressed in TSS EAs. This should be pretty much the same between all PPs.
 ```xml	
-    <section title="Class ADV: Development" id="adv">The information about the TOE
+    <section title="Class ADV: Development" id="class-adv">The information about the TOE
         is contained in the guidance documentation available to the end user as
         well as the TSS portion of the ST. The TOE developer 
         must concur with the description of the product that is contained in the TSS as it relates 
         to the functional requirements. The evaluation activities contained in 
         <xref to="SFRs"/> should provide the ST authors with sufficient information to 
         determine the appropriate content for the TSS section. 
+
         <a-component cc-id="adv_fsp.1" name="Basic Functional Specification (ADV_FSP.1)">
                 The functional specification describes the TSFIs. It is not necessary
 		to have a formal or complete specification of these interfaces. Additionally, because
@@ -116,8 +131,10 @@ Also, all future NIAP PPs are to include ALC_FLR.1, ALC_FLR.2, and ALC_FLR.3 as 
     </section>  <!-- Class ADV -->
 ```
 
+### Class AGD: Guidance Documentation
+This class contains requirements for the Guidance documentation referenced in the Guidance EAs.
 ```xml	  
-    <section id="agd" title="Class AGD: Guidance Documentation">
+    <section id="class-agd" title="Class AGD: Guidance Documentation">
 	The guidance documents will be
         provided with the ST. Guidance must include a description of how the IT personnel verifies
         that the Operational Environment can fulfill its role for the security functionality. The
@@ -256,14 +273,17 @@ Also, all future NIAP PPs are to include ALC_FLR.1, ALC_FLR.2, and ALC_FLR.3 as 
   </section>  <!-- Class AGD -->
 ```
 
+### Class ALC: Life-cycle Support
+This class covers requirements for evidence regarding the developer's development process and life-cycle support. 
 ```xml  
-    <section id="alc" title="Class ALC: Life-cycle Support">
+    <section id="class-alc" title="Class ALC: Life-cycle Support">
         At the assurance level provided for TOEs conformant to this PP, life-cycle support is limited
         to end-user-visible aspects of the life-cycle, rather than an examination of the TOE vendor’s
         development and configuration management process. This is not meant to diminish the
         critical role that a developer’s practices play in contributing to the overall trustworthiness of a
         product; rather, it is a reflection on the information to be made available for evaluation at this
         assurance level.
+
         <a-component cc-id="alc_cmc.1" name="Labeling of the TOE (ALC_CMC.1)">
 		This component is targeted at identifying the TOE such that it can be distinguished from
 		other products or versions from the same vendor and can be easily specified when being
@@ -333,8 +353,9 @@ Also, all future NIAP PPs are to include ALC_FLR.1, ALC_FLR.2, and ALC_FLR.3 as 
 				<!--	      </TSS>
 				<Guidance> -->
 				<h:p>
-				The evaluator shall ensure that the developer has identified (in guidance documentation for application
-				developers concerning the targeted platform) one or more development environments
+                                <!-- This is specific to App PP -->
+				The evaluator shall ensure that the developer has identified (in guidance documentation 
+                                for application developers concerning the targeted platform) one or more development environments
 				appropriate for use in developing applications for the developer’s platform. For each
 				of these development environments, the developer shall provide information on how to
 				configure the environment to ensure that buffer overflow protection mechanisms in the
@@ -351,7 +372,7 @@ Also, all future NIAP PPs are to include ALC_FLR.1, ALC_FLR.2, and ALC_FLR.3 as 
 	</a-component>
 	
 	<!-- ALC_TSU -->
-        <!-- ALC_TSU is not uniform across all NIAP PPs -->
+        <!-- ALC_TSU is not uniform across all NIAP PPs. This is specific to App PP. -->
         <a-component cc-id="alc_tsu_ext.1" name="Timely Security Updates">
 		This component requires the TOE developer, in conjunction with any other necessary parties,
 		to provide information as to how the end-user devices are updated to address security issues
@@ -422,8 +443,11 @@ Also, all future NIAP PPs are to include ALC_FLR.1, ALC_FLR.2, and ALC_FLR.3 as 
     </section>  <!-- Class ALC -->
 ```
 
+### Class ATE: Tests
+Requirements for testing. This includes the NIAP-specific requirement that at least one TOE configuration be tested completely
+regardless of Equivalency as defined in the Equivalency Guidelines appendix.
 ```xml	  
-    <section id="ate" title="Class ATE: Tests">
+    <section id="class-ate" title="Class ATE: Tests">
 	Testing is specified for functional aspects of
         the system as well as aspects that take advantage of design or implementation weaknesses.
         The former is done through the ATE_IND family, while the latter is through the AVA_VAN
@@ -446,8 +470,9 @@ Also, all future NIAP PPs are to include ALC_FLR.1, ALC_FLR.2, and ALC_FLR.3 as 
 		component’s evaluation activities are covered by the evaluation activities listed for ALC_CMC.1. 
                 <a-element type="D">
 			<title>The developer shall provide the TOE for testing.</title>
-			<note role="application">The developer must provide at least one product instance of the TOE for complete testing on at least one
-				platform regardless of equivalency. See the Equivalency Appendix for more details.
+			<note role="application">The developer must provide at least one product instance of the TOE 
+                                for complete testing on at least one platform regardless of equivalency. 
+                                See the Equivalency Appendix for more details.
 			</note>
                 </a-element>         
                 <a-element type="C">
@@ -507,8 +532,13 @@ Also, all future NIAP PPs are to include ALC_FLR.1, ALC_FLR.2, and ALC_FLR.3 as 
     </section>  <!-- Class ATE -->
 ```
 
-```xml	  
-    <section id="ava" title="Class AVA: Vulnerability Assessment">
+### Class AVA: Vulnerability Assessment
+NIAP PPs require only that there are no known vulnerabilities in certified products. This is because NIAP believes
+that there is little value in evaluators spending time and money on searching for additional vulnerabilities, when everyone
+knows there will be more vulnerabilities no matter how many a lab may find. Also, it is unclear whether finding vulnerabilities
+says more about the quality of the product or about the quality of the lab. So here we are.
+```xml
+    <section id="class-ava" title="Class AVA: Vulnerability Assessment">
 	For the current generation of
         this protection profile, the evaluation lab is expected to survey open sources to discover
         what vulnerabilities have been discovered in these types of products. In most cases, these
@@ -572,7 +602,10 @@ Also, all future NIAP PPs are to include ALC_FLR.1, ALC_FLR.2, and ALC_FLR.3 as 
     </section>  <!-- Security Assurance Requirements -->
 ```
 
-# Flaw Remediation (ALC_FLR)
+## Family ALC_FLR: Flaw Remediation
+The Flaw Remediation SARs (ALC_FLR.1, ALC_FLR.2, and ALC_FLR.3) are optional in all NIAP PPs starting with CC:2022. Flaw Remediation is required to comply with the new EUCC scheme, but is not required for NIAP certification. So it's up to the ST Author whether or not to claim these optional SARs.
+
+In XML, these SARs should have the _status_ attribute set to "optional." The optional SARs should be defined with all the other SARs, but in the finished document, the framework will place them in Appendix A.1 with the other Strictly Optional requirements.
 
 12.6 Flaw remediation (ALC_FLR)
 12.6.1 Objectives
