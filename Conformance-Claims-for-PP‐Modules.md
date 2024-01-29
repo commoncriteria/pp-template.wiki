@@ -49,7 +49,7 @@ To be pedantic, this statement should refer to the ISO standards rather than the
 
 ### Package Claims
 #### Functional Packages
-``
+```
   c) may include a conformance claim made with respect to functional packages. More than one
      functional package may be claimed by a PP-Module;
 
