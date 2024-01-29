@@ -1,10 +1,10 @@
-Updated 19 December 2023
+Updated 29 January 2024
 
-The Included Packages section specifies the Functional Packages that may be claimed in an evaluation against this PP. 
+The Included Packages section specifies the Functional Packages that may be claimed in an evaluation against this PP or PP-Module. 
 
 Assurance Packages are currently not supported in this construct.
 
-This construct exists solely to support automation and does not have any relationship to what appears in the Conformance Claims section of the PP. Eventually this will change, but it is not imminent.
+This construct exists solely to support automation and does not have any relationship to what appears in the Conformance Claims section of the PP. Eventually this will change. Possibly soon.
 
 Each ```<include-pkg>``` element specifies each package, and the location of the correct version of the package. If inclusion of the package in the Security Target depends on a selection, feature, or use case, the element must include a ```<depends>``` tag specifying the dependency or dependencies. If the package is always included, the ```<depends>``` tag should be omitted. 
 
