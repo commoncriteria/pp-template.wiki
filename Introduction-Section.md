@@ -20,7 +20,7 @@ In the XML there are some restrictions on the order of the sections. It is not r
 * [Features Declaration (if there are Implementation-dependent requirements)](https://github.com/commoncriteria/pp-template/wiki/Features-Declaration)
 * [Other sections (optional)](https://github.com/commoncriteria/pp-template/wiki/Other-Introductory-Sections)
 
-The [PP Overview](https://github.com/commoncriteria/pp-template/wiki/PP-Overview) may be in the Introductory Text Section or in one of the other optional sections. Generally it includes sub-sections defining Compliant Targets of Evaluation, the TOE Boundary, and expected operational environments. For PP-Modules, it should identify all the Base PPs that the PP-Module may share a PP-Configuration with.
+The PP or TOE Overview may be in the Introductory Text Section or in one of the other optional sections. Generally it includes sub-sections defining Compliant Targets of Evaluation, the TOE Boundary, and expected operational environments. For PP-Modules, it should identify all the Base PPs that the PP-Module may share a PP-Configuration with.
 
 The PP Author may include as many sections as are needed.
 
