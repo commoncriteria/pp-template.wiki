@@ -603,172 +603,193 @@ says more about the quality of the product or about the quality of the lab. So h
 ```
 
 ## Family ALC_FLR: Flaw Remediation
-The Flaw Remediation SARs (ALC_FLR.1, ALC_FLR.2, and ALC_FLR.3) are optional in all NIAP PPs starting with CC:2022. Flaw Remediation is required to comply with the new EUCC scheme, but is not required for NIAP certification. So it's up to the ST Author whether or not to claim these optional SARs.
+
+The Flaw Remediation SARs (ALC_FLR.1, ALC_FLR.2, and ALC_FLR.3) are optional in all NIAP PPs starting with CC:2022. Flaw Remediation must be claimed in order to comply with the new EUCC scheme, but is not required for NIAP certification. So it's up to the ST Author whether or not to claim these optional SARs.
 
 In XML, these SARs should have the _status_ attribute set to "optional." The optional SARs should be defined with all the other SARs, but in the finished document, the framework will place them in Appendix A.1 with the other Strictly Optional requirements.
 
-12.6 Flaw remediation (ALC_FLR)
-12.6.1 Objectives
-Flaw remediation requires that discovered security flaws be tracked and corrected by the
-developer. Although future compliance with flaw remediation procedures cannot be determined
-at the time of the TOE evaluation, it is possible to evaluate the policies and procedures that a
-developer has in place to track and correct flaws, and to distribute the flaw information and
-corrections.
-12.6.2 Component levelling
-The components in this family are levelled on the basis of the increasing extent in scope of the
-flaw remediation procedures and the rigour of the flaw remediation policies.
-12.6.3 Application notes
-This family provides assurance that the TOE will be maintained and supported in the future,
-requiring the TOE developer to track and correct flaws in the TOE. Additionally, requirements are
-included for the distribution of flaw corrections. However, this family does not impose evaluation
-requirements beyond the current evaluation.
-The TOE user is considered to be the focal point in the user organization that is responsible for
-receiving and implementing fixes to security flaws. This is not necessarily an individual user, but
-may be an organisational representative who is responsible for the handling of security flaws.
-The use of the term TOE user recognizes that different organisations have different procedures
-Class ALC: Life-cycle support
-November 2022 CC:2022 Page 121 of 211
-for handling flaw reporting, which may be done either by an individual user, or by a central
-administrative body.
-The flaw remediation procedures should describe the methods for dealing with all types of flaws
-encountered. These flaws may be reported by the developer, by users of the TOE, or by other
-parties with familiarity with the TOE. Some flaws may not be reparable immediately. There may
-be some occasions where a flaw cannot be fixed and other (e.g. procedural) controls must be
-taken. The documentation provided should cover the procedures for providing the operational
-sites with fixes and providing information on flaws where fixes are delayed (and what to do in
-the interim) or when fixes are not possible.
-Changes applied to a TOE after its release render it unevaluated; although some information from
-the original evaluation may still apply. The phrase “release of the TOE” used in this family
-therefore refers to a version of a product that is a release of a certified TOE, to which changes
-have been applied.
-12.6.4 ALC_FLR.1 Basic flaw remediation
-Dependencies: No dependencies.
-Developer action elements
-ALC_FLR.1.1D
-The developer shall document and provide flaw remediation procedures addressed to TOE
-developers.
-Content and presentation elements
-ALC_FLR.1.1C
-The flaw remediation procedures documentation shall describe the procedures used to
-track all reported security flaws in each release of the TOE.
-ALC_FLR.1.2C
-The flaw remediation procedures shall require that a description of the nature and effect
-of each security flaw be provided, as well as the status of finding a correction to that flaw.
-ALC_FLR.1.3C
-The flaw remediation procedures shall require that corrective actions be identified for
-each of the security flaws.
-ALC_FLR.1.4C
-The flaw remediation procedures documentation shall describe the methods used to
-provide flaw information, corrections and guidance on corrective actions to TOE users.
-Evaluator action elements
-ALC_FLR.1.1E
-The evaluator shall confirm that the information provided meets all requirements for
-content and presentation of evidence.
-12.6.5 ALC_FLR.2 Flaw reporting procedures
-Dependencies: No dependencies.
-Class ALC: Life-cycle support
-Page 122 of 211 CC:2022 November 2022
-Objectives
-In order for the developer to be able to act appropriately upon security flaw reports from TOE
-users, and to know to whom to send corrective fixes, TOE users need to understand how to submit
-security flaw reports to the developer. Flaw remediation guidance from the developer to the TOE
-user ensures that TOE users are aware of this important information.
-Developer action elements
-ALC_FLR.2.1D
-The developer shall document and provide flaw remediation procedures addressed to TOE
-developers.
-ALC_FLR.2.2D
-The developer shall establish a procedure for accepting and acting upon all reports of
-security flaws and requests for corrections to those flaws.
-ALC_FLR.2.3D
-The developer shall provide flaw remediation guidance addressed to TOE users.
-Content and presentation elements
-ALC_FLR.2.1C
-The flaw remediation procedures documentation shall describe the procedures used to track all
-reported security flaws in each release of the TOE.
-ALC_FLR.2.2C
-The flaw remediation procedures shall require that a description of the nature and effect of each
-security flaw be provided, as well as the status of finding a correction to that flaw.
-ALC_FLR.2.3C
-The flaw remediation procedures shall require that corrective actions be identified for each of the
-security flaws.
-ALC_FLR.2.4C
-The flaw remediation procedures documentation shall describe the methods used to provide flaw
-information, corrections and guidance on corrective actions to TOE users.
-ALC_FLR.2.5C
-The flaw remediation procedures shall describe a means by which the developer receives
-from TOE users reports and enquiries of suspected security flaws in the TOE.
-ALC_FLR.2.6C
-The procedures for processing reported security flaws shall ensure that any reported
-flaws are remediated and the remediation procedures issued to TOE users.
-ALC_FLR.2.7C
-The procedures for processing reported security flaws shall provide safeguards that any
-corrections to these security flaws do not introduce any new flaws.
-ALC_FLR.2.8C
-The flaw remediation guidance shall describe a means by which TOE users report to the
-developer any suspected security flaws in the TOE.
-Class ALC: Life-cycle support
-November 2022 CC:2022 Page 123 of 211
-Evaluator action elements
-ALC_FLR.2.1E
-The evaluator shall confirm that the information provided meets all requirements for content and
-presentation of evidence.
-12.6.6 ALC_FLR.3 Systematic flaw remediation
-Dependencies: No dependencies.
-Objectives
-In order for the developer to be able to act appropriately upon security flaw reports from TOE
-users, and to know to whom to send corrective fixes, TOE users need to understand how to submit
-security flaw reports to the developer, and how to register themselves with the developer so that
-they may receive these corrective fixes. Flaw remediation guidance from the developer to the TOE
-user ensures that TOE users are aware of this important information.
-Developer action elements
-ALC_FLR.3.1D
-The developer shall document and provide flaw remediation procedures addressed to TOE
-developers.
-ALC_FLR.3.2D
-The developer shall establish a procedure for accepting and acting upon all reports of security
-flaws and requests for corrections to those flaws.
-ALC_FLR.3.3D
-The developer shall provide flaw remediation guidance addressed to TOE users.
-Content and presentation elements
-ALC_FLR.3.1C
-The flaw remediation procedures documentation shall describe the procedures used to track all
-reported security flaws in each release of the TOE.
-ALC_FLR.3.2C
-The flaw remediation procedures shall require that a description of the nature and effect of each
-security flaw be provided, as well as the status of finding a correction to that flaw.
-ALC_FLR.3.3C
-The flaw remediation procedures shall require that corrective actions be identified for each of the
-security flaws.
-ALC_FLR.3.4C
-The flaw remediation procedures documentation shall describe the methods used to provide flaw
-information, corrections and guidance on corrective actions to TOE users.
-ALC_FLR.3.5C
-The flaw remediation procedures shall describe a means by which the developer receives from
-TOE users reports and enquiries of suspected security flaws in the TOE.
-ALC_FLR.3.6C
-The flaw remediation procedures shall include a procedure requiring timely response and
-the automatic distribution of security flaw reports and the associated corrections to
-registered users who might be affected by the security flaw.
-Class ALC: Life-cycle support
-Page 124 of 211 CC:2022 November 2022
-ALC_FLR.3.7C
-The procedures for processing reported security flaws shall ensure that any reported flaws are
-remediated and the remediation procedures issued to TOE users.
-ALC_FLR.3.8C
-The procedures for processing reported security flaws shall provide safeguards that any
-corrections to these security flaws do not introduce any new flaws.
-ALC_FLR.3.9C
-The flaw remediation guidance shall describe a means by which TOE users report to the
-developer any suspected security flaws in the TOE.
-ALC_FLR.3.10C
-The flaw remediation guidance shall describe a means by which TOE users may register
-with the developer, to be eligible to receive security flaw reports and corrections.
-ALC_FLR.3.11C
-The flaw remediation guidance shall identify the specific points of contact for all reports
-and enquiries about security issues involving the TOE.
-Evaluator action elements
-ALC_FLR.3.1E
-The evaluator shall confirm that the information provided meets all requirements for content and
-presentation of evidence.
+It should be possible to copy and paste the below into the ALC Class of an the Security Assurance Requirements section of an XML document.
+```xml
+        <a-component cc-id="alc_flr.1" name="Basic flaw remediation (ALC_FLR.1)" status="optional">
+		Flaw remediation requires that discovered security flaws be tracked and corrected by the
+                developer. Although future compliance with flaw remediation procedures cannot be determined
+                at the time of the TOE evaluation, it is possible to evaluate the policies and procedures that a
+                developer has in place to track and correct flaws, and to distribute the flaw information and
+                corrections.<h:br/>
+                This family provides assurance that the TOE will be maintained and supported in the future,
+                requiring the TOE developer to track and correct flaws in the TOE. Additionally, requirements are
+                included for the distribution of flaw corrections. However, this family does not impose evaluation
+                requirements beyond the current evaluation.
+                <a-element type="D">
+			<title>The developer shall document and provide flaw remediation procedures addressed to TOE
+                               developers.</title>
+                </a-element>
+		<a-element type="C">
+ 			<title>The flaw remediation procedures documentation shall describe the procedures used to
+                               track all reported security flaws in each release of the TOE.</title>
+		</a-element>
+		<a-element type="C">
+ 			<title>The flaw remediation procedures shall require that a description of the nature and effect
+                               of each security flaw be provided, as well as the status of finding a correction to that flaw.</title>
+		</a-element>
+		<a-element type="C">
+ 			<title>The flaw remediation procedures shall require that corrective actions be identified for
+                               each of the security flaws.</title>
+		</a-element>
+		<a-element type="C">
+ 			<title>The flaw remediation procedures documentation shall describe the methods used to
+                               provide flaw information, corrections and guidance on corrective actions to TOE users.</title>
+		</a-element>
+		<a-element type="E">
+ 			<title>The evaluator shall confirm that the information provided meets all requirements for
+                               content and presentation of evidence.</title>
+		</a-element>
+        </a-component>
 
+        <a-component cc-id="alc_flr.2" name="Flaw reporting procedures (ALC_FLR.2)" status="optional">
+                In order for the developer to be able to act appropriately upon security flaw reports from TOE
+                users, and to know to whom to send corrective fixes, TOE users need to understand how to submit
+                security flaw reports to the developer. Flaw remediation guidance from the developer to the TOE
+                user ensures that TOE users are aware of this important information.
+		<a-element type="D">
+ 			<title>The developer shall document and provide flaw remediation procedures addressed to TOE
+                               developers.</title>
+		</a-element>
+		<a-element type="D">
+ 			<title>The developer shall establish a procedure for accepting and acting upon all reports of
+                               security flaws and requests for corrections to those flaws.
+                        </title>
+		</a-element>
+		<a-element type="D">
+ 			<title>The developer shall provide flaw remediation guidance addressed to TOE users.</title>
+		</a-element>
+		<a-element type="C">
+ 			<title>The flaw remediation procedures documentation shall describe the procedures used to track all
+                               reported security flaws in each release of the TOE.
+                        </title>
+		</a-element>
+		<a-element type="C">
+ 			<title>The flaw remediation procedures shall require that a description of the nature and effect of each
+                               security flaw be provided, as well as the status of finding a correction to that flaw.
+                        </title>
+		</a-element>
+		<a-element type="C">
+ 			<title>The flaw remediation procedures shall require that corrective actions be identified for each of the
+                               security flaws.
+                        </title>
+		</a-element>
+		<a-element type="C">
+ 			<title>The flaw remediation procedures documentation shall describe the methods used to provide flaw
+                               information, corrections and guidance on corrective actions to TOE users.
+                        </title>
+		</a-element>
+		<a-element type="C">
+ 			<title>The flaw remediation procedures shall describe a means by which the developer receives
+                               from TOE users reports and enquiries of suspected security flaws in the TOE.
+                        </title>
+		</a-element>
+		<a-element type="C">
+ 			<title>The procedures for processing reported security flaws shall ensure that any reported
+                               flaws are remediated and the remediation procedures issued to TOE users.
+                        </title>
+		</a-element>
+		<a-element type="C">
+ 			<title>The procedures for processing reported security flaws shall provide safeguards that any
+                               corrections to these security flaws do not introduce any new flaws.
+                        </title>
+		</a-element>
+		<a-element type="C">
+ 			<title>The flaw remediation guidance shall describe a means by which TOE users report to the
+                               developer any suspected security flaws in the TOE.
+                        </title>
+		</a-element>
+		<a-element type="E">
+ 			<title>The evaluator shall confirm that the information provided meets all requirements for content and
+                               presentation of evidence.
+                        </title>
+		</a-element>
+        </a-component>
+
+        <a-component cc-id="alc_flr.3" name="Systematic flaw remediation (ALC_FLR.3)" status="optional">
+                In order for the developer to be able to act appropriately upon security flaw reports from TOE
+                users, and to know to whom to send corrective fixes, TOE users need to understand how to submit
+                security flaw reports to the developer, and how to register themselves with the developer so that
+                they may receive these corrective fixes. Flaw remediation guidance from the developer to the TOE
+                user ensures that TOE users are aware of this important information.
+		<a-element type="D">
+ 			<title>The developer shall document and provide flaw remediation procedures addressed to TOE
+                               developers.
+                        </title>
+		</a-element>
+		<a-element type="D">
+ 			<title>The developer shall establish a procedure for accepting and acting upon all reports of security
+                               flaws and requests for corrections to those flaws.
+                        </title>
+		</a-element>
+		<a-element type="D">
+ 			<title>The developer shall provide flaw remediation guidance addressed to TOE users.
+                        </title>
+		</a-element>
+		<a-element type="C">
+ 			<title>The flaw remediation procedures documentation shall describe the procedures used to track all
+                               reported security flaws in each release of the TOE.
+                        </title>
+		</a-element>
+		<a-element type="C">
+ 			<title>The flaw remediation procedures shall require that a description of the nature and effect of each
+                               security flaw be provided, as well as the status of finding a correction to that flaw.
+                        </title>
+		</a-element>
+		<a-element type="C">
+ 			<title>The flaw remediation procedures shall require that corrective actions be identified for each of the
+                               security flaws.
+                        </title>
+		</a-element>
+		<a-element type="C">
+ 			<title>The flaw remediation procedures documentation shall describe the methods used to provide flaw
+                               information, corrections and guidance on corrective actions to TOE users.
+                        </title>
+		</a-element>
+		<a-element type="C">
+ 			<title>The flaw remediation procedures shall describe a means by which the developer receives from
+                               TOE users reports and enquiries of suspected security flaws in the TOE.
+                        </title>
+		</a-element>
+		<a-element type="C">
+ 			<title>The flaw remediation procedures shall include a procedure requiring timely response and
+                               the automatic distribution of security flaw reports and the associated corrections to
+                               registered users who might be affected by the security flaw.
+                        </title>
+		</a-element>
+		<a-element type="C">
+ 			<title>The procedures for processing reported security flaws shall ensure that any reported flaws are
+                               remediated and the remediation procedures issued to TOE users.
+                        </title>
+		</a-element>
+		<a-element type="C">
+ 			<title>The procedures for processing reported security flaws shall provide safeguards that any
+                               corrections to these security flaws do not introduce any new flaws.
+                        </title>
+		</a-element>
+		<a-element type="C">
+ 			<title>The flaw remediation guidance shall describe a means by which TOE users report to the
+                               developer any suspected security flaws in the TOE.
+                        </title>
+		</a-element>
+		<a-element type="C">
+ 			<title>The flaw remediation guidance shall describe a means by which TOE users may register
+                               with the developer, to be eligible to receive security flaw reports and corrections.
+                        </title>
+		</a-element>
+		<a-element type="C">
+ 			<title>The flaw remediation guidance shall identify the specific points of contact for all reports
+                               and enquiries about security issues involving the TOE.
+                        </title>
+		</a-element>
+		<a-element type="C">
+ 			<title>The evaluator shall confirm that the information provided meets all requirements for content and
+                               presentation of evidence.
+                        </title>
+		</a-element>
+        </a-component>
+```
