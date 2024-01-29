@@ -1,4 +1,4 @@
-Updated 18 January 2024
+Updated 29 January 2024
 
 ## Use Cases
 
@@ -23,7 +23,7 @@ SFRs can be included in the ST through use cases by specifying them by _id_ in t
 
 The ```<config>``` element is optional. If it is not included, then the use cases are just words that appear in the document and have no effect on ST claims.
 
-The PP Author needs to create a section for the Use Cases. A complete Use Case section could look something like this.
+The XML document Author needs to create a section for the Use Cases. A complete Use Case section could look something like this.
 
 ```xml
     <section title="Use Cases" id="sec-usecases">
