@@ -83,10 +83,11 @@ Typically, the package claims are presented in NIAP PP-Modules something like th
 ```xml
       <cclaim name="Package Claims">
         <description>
-          <htm:ul>
-            <htm:li>This PP-Module is Package Conformant with the Functional Package for TLS, Version 1.1.</htm:li>
-            <htm:li>This PP-Module is Package Conformant with the Functional Package for SSH, Version 1.0.</htm:li>
-          </htm:ul>
+          <h:ul>
+            <h:li>This PP-Module is Package Conformant with the Functional Package for TLS, Version 1.1.</h:li>
+            <h:li>This PP-Module is Package Conformant with the Functional Package for SSH, Version 1.0.</h:li>
+            <h:li>This PP-Module does not conform to any assurance packages.</h:li>          
+          </h:ul>
         </description>
       </cclaim>
 ```
