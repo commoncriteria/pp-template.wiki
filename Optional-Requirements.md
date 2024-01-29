@@ -1,6 +1,6 @@
-16 January 2024
+Updated 29 January 2024
 
-An Optional Requirement is an SFR that is claimed in the ST at the discretion of the St Author. Its claimiing is totally optional and without conditions.
+An Optional Requirement is an SFR that is claimed in the ST at the discretion of the St Author. Its claiming is totally optional and without conditions.
 
 CC:2022 Part 1 defines two categories of optional requirements:
 > The first category of optional requirements is elective. Requirements in this category do not need
@@ -18,7 +18,7 @@ In NIAP PPs, the first category ("elective") is called "optional" or "strictly o
 
 See the below references for details on how to specify Optional Requirements in a document.
 
-Optional Requirements specified in a Protection Profile or Functional Package automatically appear in Appendix A.1 of the document, entitled "Strictly Optional Requirements."
+Optional Requirements specified in a Protection Profile or Functional Package automatically appear in Appendix A.1 of the document, entitled "Strictly Optional Requirements." This includes both optional SFRs and optional SARs.
 
 The same is true for Optional Requirements defined in the main body of a PP-Module. Optional Requirements defined in the Additional SFRs section under a Base PP in a PP-Module appear in the same Additional SFRs section with a header indicating that the SFR is optional.
 
