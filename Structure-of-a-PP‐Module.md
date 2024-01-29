@@ -7,9 +7,9 @@
 * [Revision History](https://github.com/commoncriteria/pp-template/wiki/Revision-History)
 * [Included Packages](https://github.com/commoncriteria/pp-template/wiki/Included-Packages)
 * [PP Preferences](https://github.com/commoncriteria/pp-template/wiki/PP-Preferences)
-
 * [Introduction](https://github.com/commoncriteria/pp-template/wiki/Introduction-Section)
-* * [PP Overview](https://github.com/commoncriteria/pp-template/wiki/PP-Overview)
+* * [TOE Overview](https://github.com/commoncriteria/pp-template/wiki/PP-Overview)
+
 * * [Terminology Sections](https://github.com/commoncriteria/pp-template/wiki/Terminology-Sections)
 * * [Use Cases Section](https://github.com/commoncriteria/pp-template/wiki/Use-Cases-Section)
 * * [Platforms Declaration](https://github.com/commoncriteria/pp-template/wiki/Platforms-Declaration)
