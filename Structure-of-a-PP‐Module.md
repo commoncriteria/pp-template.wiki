@@ -24,15 +24,15 @@
 * * [Security Objectives for the Operational Environment](https://github.com/commoncriteria/pp-template/wiki/Security-Objectives-for-the-Operational-Environment)
 * * [Security Objectives Rationale](https://github.com/commoncriteria/pp-template/wiki/Security-Objectives-Rationale)
 * [Security Requirements Section (PP-Modules)](https://github.com/commoncriteria/pp-template/wiki/Security-Requirements-Section)
-* * Requirements for Base-PPs
-* * [Security Functional Requirements](https://github.com/commoncriteria/pp-template/wiki/Security-Functional-Requirements-Section)
+* * Security Functional Requirements for Each Base-PP
+* * [Security Functional Requirements for All Base PPs](https://github.com/commoncriteria/pp-template/wiki/Security-Functional-Requirements-Section)
 * * * [SFR Classes and Families](https://github.com/commoncriteria/pp-template/wiki/SFR-Classes-and-Families)
 * * * [Components](https://github.com/commoncriteria/pp-template/wiki/Components)
 * * * [Elements](https://github.com/commoncriteria/pp-template/wiki/Elements)
 * * * [Audit Events](https://github.com/commoncriteria/pp-template/wiki/Audit-Events)
 * * * [Management Functions](https://github.com/commoncriteria/pp-template/wiki/Management-Functions)
 * * [Security Requirements Rationale](https://github.com/commoncriteria/pp-template/wiki/Security-Requirements-Rationale)
-* * Security Assurance Requirements
+* * Security Assurance Requirements for PP-Modules
 * Appendix A.1: [Optional Requirements](https://github.com/commoncriteria/pp-template/wiki/Optional-Requirements)
 * Appendix A.2: [Objective Requirements](https://github.com/commoncriteria/pp-template/wiki/Objective-Requirements)
 * Appendix A.3: [Implementation-dependent Requirements](https://github.com/commoncriteria/pp-template/wiki/Implementation%E2%80%90dependent-Requirements)
