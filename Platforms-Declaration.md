@@ -1,6 +1,6 @@
 5 December 2023
 
-This section allows the PP-Author to allow the ST Author to declare the platforms (or Operational Environments) on which the
+This section allows the PP Author to allow the ST Author to declare the platforms (or Operational Environments) on which the
 particular TOE instance under evaluation operates on. So far, this construct is used only by the Application Software PP to 
 allow different EAs for different operating systems on which the Application is tested.
 
