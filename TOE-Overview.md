@@ -1,6 +1,6 @@
 29 January 2024 
 
-The TOE Overview is a required part of the Introduction to a PP-Module.
+The TOE Overview is a required part of the Introduction of a PP-Module.
 
 It should enumerate the Base PPs and describe how the PP-Module extends the TOE type of each Base PP. 
 
