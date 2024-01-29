@@ -1,4 +1,4 @@
-8 December 2023
+Updated 29 January 2024
 
 CC:2022: "The SPD describes the assumptions that are made on the operational environment in order to be able to provide security functionality. If the TOE is placed in an operational environment that does not meet these assumptions, there is a possibility that the TOE will be unable to provide all of its security functionality. Assumptions may be on physical, personnel and connectivity of the operational environment."
 
@@ -39,3 +39,5 @@ Each assumption includes a description, a reference to one or more Objectives or
 		</objective-refer>
 	</assumption>
 ```
+
+If there are no assumptions, the Assumptions section should contain a single empty ```<assumptions/>``` element.
