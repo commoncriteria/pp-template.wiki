@@ -1,7 +1,7 @@
 29 January 2024
 
 
-[Declaring a PP in XML](https://github.com/commoncriteria/pp-template/wiki/PP-XML-Declaration)
+[Declaring a PP-Module in XML]()
 * [PP Reference](https://github.com/commoncriteria/pp-template/wiki/PP-Reference)
 * [Revision History](https://github.com/commoncriteria/pp-template/wiki/Revision-History)
 * [Included Packages](https://github.com/commoncriteria/pp-template/wiki/Included-Packages)
@@ -23,7 +23,8 @@
 * * [Security Objectives for the TOE](https://github.com/commoncriteria/pp-template/wiki/Security-Objectives-for-the-TOE)
 * * [Security Objectives for the Operational Environment](https://github.com/commoncriteria/pp-template/wiki/Security-Objectives-for-the-Operational-Environment)
 * * [Security Objectives Rationale](https://github.com/commoncriteria/pp-template/wiki/Security-Objectives-Rationale)
-* [Security Requirements Section](https://github.com/commoncriteria/pp-template/wiki/Security-Requirements-Section)
+* [Security Requirements Section (PP-Modules)](https://github.com/commoncriteria/pp-template/wiki/Security-Requirements-Section)
+* * Requirements for Base-PPs
 * * [Security Functional Requirements](https://github.com/commoncriteria/pp-template/wiki/Security-Functional-Requirements-Section)
 * * * [SFR Classes and Families](https://github.com/commoncriteria/pp-template/wiki/SFR-Classes-and-Families)
 * * * [Components](https://github.com/commoncriteria/pp-template/wiki/Components)
