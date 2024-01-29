@@ -9,12 +9,12 @@
 * [PP Preferences](https://github.com/commoncriteria/pp-template/wiki/PP-Preferences)
 * [Introduction](https://github.com/commoncriteria/pp-template/wiki/Introduction-Section)
 * * [TOE Overview](https://github.com/commoncriteria/pp-template/wiki/TOE-Overview)
-
 * * [Terminology Sections](https://github.com/commoncriteria/pp-template/wiki/Terminology-Sections)
-* * [Use Cases Section](https://github.com/commoncriteria/pp-template/wiki/Use-Cases-Section)
-* * [Platforms Declaration](https://github.com/commoncriteria/pp-template/wiki/Platforms-Declaration)
-* * [Features Declaration](https://github.com/commoncriteria/pp-template/wiki/Features-Declaration)
-* * [Other Introductory Sections](https://github.com/commoncriteria/pp-template/wiki/Other-Introductory-Sections)
+* * [Use Cases Section (optional)](https://github.com/commoncriteria/pp-template/wiki/Use-Cases-Section)
+
+* * [Platforms Declaration (optional)](https://github.com/commoncriteria/pp-template/wiki/Platforms-Declaration)
+* * [Features Declaration (optional)](https://github.com/commoncriteria/pp-template/wiki/Features-Declaration)
+* * [Other Introductory Sections (optional)](https://github.com/commoncriteria/pp-template/wiki/Other-Introductory-Sections)
 * [Conformance Claims Section](https://github.com/commoncriteria/pp-template/wiki/Conformance-Claims-Section)
 * [Security Problem Definition Section](https://github.com/commoncriteria/pp-template/wiki/Security-Problem-Definition)
 * * [Threats](https://github.com/commoncriteria/pp-template/wiki/Threats-Section)
