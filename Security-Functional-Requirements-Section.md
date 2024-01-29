@@ -1,6 +1,6 @@
-Updated 14 December 2023
+Updated 29 January 2024
 
-The SFR section constitutes the bulk of most PPs. It can be declared in one of the usual three ways:
+The SFR section constitutes the bulk of most PPs. In PP-Modules, the SFR section contains all the functional requirements that are common to all Base PPs. It can be declared in one of the usual three ways:
 
 ```xml
   <section title="Security Functional Requirements" id="sec-uniqueId">
@@ -18,7 +18,7 @@ Ideally, the Auditable Events Table for Mandatory SFRs should be the first item 
 	</section>
 ```
 
-If the auditable events are defined with the SFRs as recommended, then the contents of this table will be auto-generated from the audit events defined with all the mandatory SFRs.
+If the auditable events are defined with the SFRs as recommended, then the contents of this table are auto-generated from the audit events defined with all the mandatory SFRs.
 
 It is not required that Auditable Events be displayed in this form. The this table can be placed anywhere, but this makes the most sense given how audit events are presented for selection-based and optional requirements.
 
