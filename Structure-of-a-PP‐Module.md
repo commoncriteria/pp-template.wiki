@@ -11,7 +11,6 @@
 * * [TOE Overview](https://github.com/commoncriteria/pp-template/wiki/TOE-Overview)
 * * [Terminology Sections](https://github.com/commoncriteria/pp-template/wiki/Terminology-Sections)
 * * [Use Cases Section (optional)](https://github.com/commoncriteria/pp-template/wiki/Use-Cases-Section)
-
 * * [Platforms Declaration (optional)](https://github.com/commoncriteria/pp-template/wiki/Platforms-Declaration)
 * * [Features Declaration (optional)](https://github.com/commoncriteria/pp-template/wiki/Features-Declaration)
 * * [Other Introductory Sections (optional)](https://github.com/commoncriteria/pp-template/wiki/Other-Introductory-Sections)
