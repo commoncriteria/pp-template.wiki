@@ -1,13 +1,13 @@
-Updated 22 January 2024
+Updated 29 January 2024
 
 # PP Reference
 
-The PP Reference section is the first sub-element within the ```<PP>``` element of a Protection Profile XML document or the ```<Package>``` element of a Functional Package XML document. It is used to populate the title page of the document.
+The PP Reference section is the first sub-element within the ```<PP>```, ```<Package>```, or ```<Module>``` element of a NIAP XML requirements document
 
 ```xml
    <PPReference>
      <ReferenceTable>
-       <PPTitle>Widgets</PPTitle>          # Title of PP: "Protection Profile for ..." or "Functional Package for ..."
+       <PPTitle>Widgets</PPTitle>          # Title of document: "Protection Profile for ..." or "Functional Package for ..."
        <PPVersion>1.6</PPVersion>          # Document version number
        <PPAuthor>National Information Assurance Partnership</PPAuthor>
        <PPPubDate>2021-04-15</PPPubDate>   # Publication date
