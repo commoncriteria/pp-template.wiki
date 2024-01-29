@@ -1,6 +1,6 @@
-Updated 23 January 2024
+Updated 29 January 2024
 
-CC:2022 requires that all PPs include a Security Problem Definition (SPD) that includes Threats, Organizational Security Policies, and Assumptions. An SPD section is optional for Functional Packages.
+CC:2022 requires that all PP and PP-Modules include a Security Problem Definition (SPD) that includes Threats, Organizational Security Policies, and Assumptions. An SPD section is optional for Functional Packages.
 
 In XML, this section can be defined using any of the following three elements:
 
