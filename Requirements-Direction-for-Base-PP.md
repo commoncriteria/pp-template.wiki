@@ -70,11 +70,32 @@ If there are no Modified SFRs for a Base PP, use an empty ```<modified-sfrs/>```
 See also, [Components](https://github.com/commoncriteria/pp-template/wiki/Components)
 
 ### Additional SFRs
+The Additional SFRs section is the same as the Modified SFRs section, with a couple of exceptions. First, this section supports having an Audit Table, but it must be manually included in the XML. Second, Additional SFRs can be extended components, so the appropriate Family Behaviors and ECD information should be included with the Families and Components. 
+```xml
+    <additional-sfrs>
+	<!-- Audit table for Additional SFRs -->
+        <section id="sec-at-os-addnl" title="Auditable Events for GPOS Additional SFRs">
+        	<audit-table id="at-os-addnl" table="tab-at-os-addnl" title="Auditable Events for GPOS Additional SFRs"/>
+        </section>	
 
+        <section title="Cryptographic Support (FCS)" id="os-a-fcs">
+          <ext-comp-def title="Cryptographic Key Management" fam-id="FCS_CKM_EXT">
+            <fam-behavior>Components in this family describe requirements for key management functionality such as key
+		storage and destruction.</fam-behavior>
+            </ext-comp-def>
+          # Additional SFRs from the FCS Family
+        </section>
 
+        <section title="Security Management (FMT)" id="os-m-fmt">    
+          # Additional SFRs from the FMT Family
+        </section>
+            .
+            .
+    </additional-sfrs>
+```
+If there are no Additional SFRs for a Base PP, use an empty ```<additional-sfrs/>``` tag.
 
-
-See also, [Components](https://github.com/commoncriteria/pp-template/wiki/Components)
+See [Components](https://github.com/commoncriteria/pp-template/wiki/Components) and [Classes and Familiies](https://github.com/commoncriteria/pp-template/wiki/SFR-Classes-and-Families)
 
 ### Consistency of TOE Type
 
