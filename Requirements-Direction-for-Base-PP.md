@@ -2,7 +2,7 @@
 
 PP-Modules must declare at least one Base PP for them to be in a configuration with. For some reason, this is called a "Security Functional Requirements Direction." The structure in XML is as follows:
 
-* Base-PP Declaration and Reference (```<base-pp>```)
+* Base-PP Declaration and Reference (```<base-pp>```, ```<git>```, ```<url>```, and ```<branch>```)
 * * SFR Direction (```<sec-func-req-dir>```)
 * * Modified SFRs (```<modified-sfrs>```)
 * * Additional SFRs (```<additional-sfrs>```)
@@ -31,21 +31,52 @@ Base PPs are declared using the ```<base-pp>``` element. The published documents
       # URL of Base PP on the NIAP website
       <url>https://www.niap-ccevs.org/Profile/Info.cfm?PPID=417&amp;id=417</url>
 ```
-		<sec-func-req-dir>
+
+### Security Functional Requirements Direction
+The contents of the ```<sec-func-req-dir>``` tag appears under the "Direction" heading for the Base PP.
+```xml
+  <sec-func-req-dir>
       In a PP-Configuration that includes the MDF PP, the VPN client is expected to rely on some of the
       security functions implemented by the OS as a whole and evaluated against the Base-PP.
       In this case, the following sections describe any modifications that the ST author must make to the SFRs
       defined in the Base-PP in addition to what is mandated by section 5.5.
-		  
-		  <!-- <h:br/><h:br/>
-      Full EAs are not repeated in the SD for the requirements in this section that are
-      references to the MDF PP; only the additional testing needed to supplement what has already been
-      captured in the MDF PP is included.  -->
-		</sec-func-req-dir>	
+  </sec-func-req-dir>	
+```
 
 ### Modified SFRs
+The Modified SFRs section contains SFRs that appear in the Base PP, but are modified when the Base PP is in a configuration with the PP-Module. Ideally, each SFR should be fully reproduced in this section. It is, however, possible to write abbreviated SFRs that discuss only the differences. 
+
+Unlike in PPs, Sections are not automatically generated for Families for Modified SFRs. So these must be manually generated:
+```xml
+    <modified-sfrs>
+       <section title="Identification and Authentication (FIA)" id="md-m-fia">    
+          # Modified SFRs from the FIA Family
+       </section>
+       <section title="Security Management (FMT)" id="md-m-fmt">    
+          # Modified SFRs from the FMT Family
+       </section>
+            .
+            .
+    </modified-sfrs>
+```
+It's particularly important to make sure the _id_ attributes for these sections and SFRs are unique in the document, since there is likely to be more than one instance of each Family in the document.
+
+Since these SFRs already appear in the Base PP, there is no need to provide ECD information for extended components.
+
+Currently, the Modified SFRs section does not support audit events. You can attach audit events to the SFRs, but they will not be displayed anywhere.
+
+If there are no Modified SFRs for a Base PP, use an empty ```<modified-sfrs/>``` tag.
+
+See also, [Components](https://github.com/commoncriteria/pp-template/wiki/Components)
 
 ### Additional SFRs
+
+
+
+
+See also, [Components](https://github.com/commoncriteria/pp-template/wiki/Components)
+
+### Consistency of TOE Type
 
 	  <!-- 6.2 MDF PP Base -->
 	  <!-- 6.2.1 Consistency of TOE Type -->
@@ -53,14 +84,19 @@ Base PPs are declared using the ```<base-pp>``` element. The published documents
 		The TOE boundary is simply extended to include VPN client functionality that is built in to the device’s
 		software so that additional security functionality is claimed within the scope of the TOE.  </con-toe>
 
+### Consistency of Security Problem Definition
 	  <!-- 6.2.2 Consistency of Security Problem Description -->
       <con-sec-prob>The threats and assumptions defined by this PP-Module (see sections 3.1 and 3.2) supplement those
 		defined in the MDF PP as follows: </con-sec-prob>
 
-	    <!-- 6.2.3 -->
+### Consistency of Objectives
       <con-obj>The security objectives defined by this PP-Module (see sections 4.1 and 4.2) supplement those defined
 		in the MDF PP as follows:</con-obj>		
+
+### Consistency of Operational Environment Objectives
       <con-op-en></con-op-en>
+
+### Consistency of Requirements (```<con-mod>```)
 
 	  <!-- 6.2.2 Consistency of Security Problem Description -->
       <con-mod ref="T.UNAUTHORIZED_ACCESS">The threat of an attacker gaining access to a network interface or data
@@ -163,5 +199,4 @@ Base PPs are declared using the ```<base-pp>``` element. The published documents
         applies to the establishment of IPsec connections.</con-mod>
       <con-mod ref="fia-psk-ext-5">This SFR relates to use of pre-shared keys, which is behavior that only
         applies to the establishment of IPsec connections.</con-mod>
-    </base-pp>
 
