@@ -23,7 +23,7 @@
 * * [Security Objectives for the TOE](https://github.com/commoncriteria/pp-template/wiki/Security-Objectives-for-the-TOE)
 * * [Security Objectives for the Operational Environment](https://github.com/commoncriteria/pp-template/wiki/Security-Objectives-for-the-Operational-Environment)
 * * [Security Objectives Rationale](https://github.com/commoncriteria/pp-template/wiki/Security-Objectives-Rationale)
-* [Security Requirements Section (PP-Modules)](https://github.com/commoncriteria/pp-template/wiki/Security-Requirements-Section)
+* [Security Requirements Section (PP-Modules)](https://github.com/commoncriteria/pp-template/wiki/Security-Requirements-Section-for-PP%E2%80%90Modules)
 * * Security Functional Requirements for Each Base-PP
 * * [Security Functional Requirements for All Base PPs](https://github.com/commoncriteria/pp-template/wiki/Security-Functional-Requirements-Section)
 * * * [SFR Classes and Families](https://github.com/commoncriteria/pp-template/wiki/SFR-Classes-and-Families)
