@@ -4,7 +4,7 @@ The Security Requirements section for PP-Modules consists of three sub-sections.
 
 These sections are followed by the requirements that apply across all Base-PPs. These are organized by sections for mandatory, optional, objective, selection-based, and implementation-dependent SFRs. There is also an optional section for any SARs that may be introduced by the PP-Module.
 
-* Requirements Direction for Each Base PP
+* [Requirements Direction for Each Base PP](https://github.com/commoncriteria/pp-template/wiki/Requirements-Direction-for-Base-PP)
 * * Modified SFRs
 * * Additional SFRs
 * * Consistency Information
