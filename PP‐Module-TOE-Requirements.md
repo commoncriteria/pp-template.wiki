@@ -46,4 +46,10 @@ Each SFR section should begin with an audit table. See [Audit Tables](https://gi
     </impl-dep-sfrs>
 ```
 
+### SAR Section
+PP-Modules seldom add SARs, and the SARs of the Base PP are used in an evaluation. If the ```<mod-sars>``` tag is omitted, then the whole issue of SARs is ignored. If an empty ```<mod-sars/>``` tag is provided, then a "TOE Security Assurance Requirements" section is auto-generated containing the following text:
+
+> This PP-Module does not define any Security Assurance requirements. The SARs from the Base-PP must be satisfied.
+
+If the ```<mod-sars>``` tag includes at least one ```<a-component>``` tag, then the section is generated and it is filled with the SARs. See [Security Assurance Requirements](https://github.com/commoncriteria/pp-template/wiki/Security-Assurance-Requirements).
 
