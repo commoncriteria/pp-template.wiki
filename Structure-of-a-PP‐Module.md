@@ -31,7 +31,7 @@
 * * * [Elements](https://github.com/commoncriteria/pp-template/wiki/Elements)
 * * * [Audit Events](https://github.com/commoncriteria/pp-template/wiki/Audit-Events)
 * * * [Management Functions](https://github.com/commoncriteria/pp-template/wiki/Management-Functions)
-* * [Security Requirements Rationale](https://github.com/commoncriteria/pp-template/wiki/Security-Requirements-Rationale)
+* * [TOE Security Requirements Rationale](https://github.com/commoncriteria/pp-template/wiki/Security-Requirements-Rationale)
 * * Security Assurance Requirements for PP-Modules
 * Appendix A.1: [Optional Requirements](https://github.com/commoncriteria/pp-template/wiki/Optional-Requirements)
 * Appendix A.2: [Objective Requirements](https://github.com/commoncriteria/pp-template/wiki/Objective-Requirements)
