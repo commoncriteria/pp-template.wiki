@@ -1,7 +1,6 @@
-# How to use them in Protection Profiles, Packages, and Modules
-
-## BLUF
 Updated 12 December 2023
+
+# How to use them in Protection Profiles, Packages, and Modules
 
 1. In NIAP PPs, cPPs, Functional Packages, and PP-Modules, all “optional” requirements should appear in Appendix A “Optional SFRs.” But some of these SFRs are more optional than others, so it is important to classify your SFRs correctly. This is the case whether or not you are developing in XML.
 
