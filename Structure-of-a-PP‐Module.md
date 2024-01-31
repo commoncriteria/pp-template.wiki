@@ -33,6 +33,7 @@
 * * * [Management Functions](https://github.com/commoncriteria/pp-template/wiki/Management-Functions)
 * * [TOE Security Requirements Rationale](https://github.com/commoncriteria/pp-template/wiki/Security-Requirements-Rationale)
 * * Security Assurance Requirements for PP-Modules
+* Consistency Rationale
 * Appendix A.1: [Optional Requirements](https://github.com/commoncriteria/pp-template/wiki/Optional-Requirements)
 * Appendix A.2: [Objective Requirements](https://github.com/commoncriteria/pp-template/wiki/Objective-Requirements)
 * Appendix A.3: [Implementation-dependent Requirements](https://github.com/commoncriteria/pp-template/wiki/Implementation%E2%80%90dependent-Requirements)
