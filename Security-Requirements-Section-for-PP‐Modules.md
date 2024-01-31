@@ -15,7 +15,7 @@ These sections are followed by the requirements that apply across all Base-PPs. 
 * * Selection-based SFRs
 * * Objective SFRs
 * * Implementation-dependent SFRs
-* [Security Requirements Rationale](https://github.com/commoncriteria/pp-template/wiki/Security-Requirements-Rationale)
+* [TOE Security Requirements Rationale](https://github.com/commoncriteria/pp-template/wiki/Security-Requirements-Rationale)
 
 This input is generated into several sections of the final document:
 * Security Requirements
