@@ -8,7 +8,7 @@ These sections are followed by the requirements that apply across all Base-PPs. 
 * * Modified SFRs
 * * Additional SFRs
 * * Consistency Information
-* [PP-Module TOE Requirements](https://github.com/commoncriteria/pp-template/wiki/Security-Requirements-Section-for-PP%E2%80%90Modules)
+* [PP-Module TOE Requirements](https://github.com/commoncriteria/pp-template/wiki/PP%E2%80%90Module-TOE-Requirements)
 * * Mandatory SFRs
 * * SARs (optional)
 * * Optional SFRs
