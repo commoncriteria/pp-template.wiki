@@ -25,7 +25,7 @@
 * * [Security Objectives Rationale](https://github.com/commoncriteria/pp-template/wiki/Security-Objectives-Rationale)
 * [Security Requirements Section (PP-Modules)](https://github.com/commoncriteria/pp-template/wiki/Security-Requirements-Section-for-PP%E2%80%90Modules)
 * * [Security Functional Requirements for Each Base-PP](https://github.com/commoncriteria/pp-template/wiki/Requirements-Direction-for-Base-PP)
-* * [Security Functional Requirements for All Base PPs](https://github.com/commoncriteria/pp-template/wiki/Security-Requirements-Section-for-PP%E2%80%90Modules)
+* * [Security Functional Requirements for All Base PPs (TOE SFRs)](https://github.com/commoncriteria/pp-template/wiki/PP%E2%80%90Module-TOE-Requirements)
 * * * [SFR Classes and Families](https://github.com/commoncriteria/pp-template/wiki/SFR-Classes-and-Families)
 * * * [Components](https://github.com/commoncriteria/pp-template/wiki/Components)
 * * * [Elements](https://github.com/commoncriteria/pp-template/wiki/Elements)
