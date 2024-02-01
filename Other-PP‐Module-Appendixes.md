@@ -1,4 +1,4 @@
-31 January 2024
+1 February 2024
 
 All NIAP PP-Modules have an Appendix A for "optional" requirements and an Appendix B for selection-based requirements. All PP-Modules that include Extended Components have Appendix C for the Extended Component Definitions (ECD). Also, all PP-Modules end with an Acronyms Appendix and a Bibliography.
 
