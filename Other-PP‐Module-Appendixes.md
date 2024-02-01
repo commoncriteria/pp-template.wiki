@@ -29,9 +29,14 @@ The Network Device collaborative Protection Profile is the only NIAP-endorsed Pr
 This Appendix defines which components of a distributed TOE must meet which requirements. This is indicated in a table where each SFR is assigned a value of "All" (all components must satisfy the requirement), "One" (at least one component must satisfy the requirement), or "Feature Dependent" (components that implement the feature must satisfy the requirement). Currently, there is no special support for this Appendix in NIAP XML, so the table must be manually generated. Once NDcPP is translated into NIAP XML, there should be a way to auto-generate this table based on tags or attributes of the SFRs.
 
 ## Peripheral Sharing Devices
+The PSD PP has it's own constellation of PP-Modules with their own special Appendixes.
 
+### Appendix: Isolation Documentation and Assessment 
+The PSD PP includes an Appendix describing a requirement for supplementary information for on the way isolation is implemented between two computers connected by a PSD. PSD PP-Modules include this Appendix, if only to state that no other information is required than that that is required by the Base PP. 
 
+### Appendix: Peripheral Device Connections
+This Appendix lists devices and protocols that are not authorized for connection using the PSD.
 
-
-
+### Appendix: Interactions between PP‐Modules
+Some PSD PP-Modules can appear in a configuration with each other. "This appendix provides any additional guidance  required  to address interactions between multiple PP‐Modules when they are both contained within a PP‐Configuration."
 
