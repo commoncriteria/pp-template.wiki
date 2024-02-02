@@ -1,3 +1,6 @@
+## 2 Feb 2024
+* Optional Security Problem Description and Security Objectives sections now supported in Functional Packages.
+
 ## 25 January 2024
 * Simplified the boilerplate text for empty EA sections.
 
