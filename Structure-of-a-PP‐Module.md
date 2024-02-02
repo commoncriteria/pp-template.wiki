@@ -39,6 +39,6 @@
 * Appendix A.3: [Implementation-dependent Requirements](https://github.com/commoncriteria/pp-template/wiki/Implementation%E2%80%90dependent-Requirements)
 * Appendix B: [Selection-based Requirements](https://github.com/commoncriteria/pp-template/wiki/Selection%E2%80%90based-Requirements)
 * Appendix C: [Extended Component Definitions](https://github.com/commoncriteria/pp-template/wiki/Extended-Component-Definitions)
-* Appendix: [Other PP-Module appendixes as needed](https://github.com/commoncriteria/pp-template/wiki/Other-Appendixes)
+* Appendix: [Other PP-Module appendixes as needed](https://github.com/commoncriteria/pp-template/wiki/Other-PP%E2%80%90Module-Appendixes)
 * Appendix: [Acronyms](https://github.com/commoncriteria/pp-template/wiki/Acronyms-Appendix)
 * Appendix: [Bibliography](https://github.com/commoncriteria/pp-template/wiki/Bibliography-Appendix)
