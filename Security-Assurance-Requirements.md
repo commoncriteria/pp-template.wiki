@@ -1,10 +1,10 @@
-25 January 2024
+Updated 5 February 2024
 
 Security Assurance Requirements (SARs) define the approach for evaluating a product against the SFRs in a Protection Profile. The SAR section of every Protection Profile can be different, but NIAP PPs generally include the same SARs. Below is the most current version from the AppPP as of the date above. The references within the text below might not correspond to the sections of any particular PP, and there may be language specific to the AppPP that would need to be modified for use in another PP.
 
 Of particular note is ALC_TSU, which is not uniform across all PPs. NIAP hopes to devise a uniform version of this SAR, but it might not happen.
 
-Also, all future NIAP PPs are to include ALC_FLR.1, ALC_FLR.2, and ALC_FLR.3 as Optional SARs. They are not included in the example below. For more on ALC_FLR, go farther down the page.
+Also, all future NIAP PPs are to include ALC_FLR.1, ALC_FLR.2, and ALC_FLR.3 as Optional SARs. For more on ALC_FLR, go farther down the page.
 
 ### SAR Section Declaration
 As usual, the Security Assurance Requirements section can be defined in one of the usual three ways:
@@ -603,10 +603,9 @@ says more about the quality of the product or about the quality of the lab. So h
 ```
 
 ## Family ALC_FLR: Flaw Remediation
-
 The Flaw Remediation SARs (ALC_FLR.1, ALC_FLR.2, and ALC_FLR.3) are optional in all NIAP PPs starting with CC:2022. Flaw Remediation must be claimed in order to comply with the new EUCC scheme, but is not required for NIAP certification. So it's up to the ST Author whether or not to claim these optional SARs.
 
-In XML, these SARs should have the _status_ attribute set to "optional." The optional SARs should be defined with all the other SARs, but in the finished document, the framework will place them in Appendix A.1 with the other Strictly Optional requirements.
+In XML, these SARs should have the _status_ attribute set to "optional." The optional SARs should be defined in the Security Assurance Requirements section with all the other SARs, but in the finished document, the framework places them in Appendix A.1 with the other Strictly Optional requirements.
 
 It should be possible to copy and paste the below into the ALC Class of an the Security Assurance Requirements section of an XML document.
 ```xml
