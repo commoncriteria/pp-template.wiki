@@ -3,7 +3,7 @@
 ### Support for Optional SARs in PPs
 Transforms has been updated to properly handle optional SARs. Optional SARs are defined in the Security Assurance Requirements section with all the other SARs by defining the ```<a-component>``` tags with _status_="optional." In the generated requirements document, optional SARs appear in Appendix A.1 along with the other Strictly Optional Requirements. The "optional" status is the only recognized status for SARs. If you try to make a SAR "objective" or "invisible" it will not go well for you.
 
-This change has been tested for PPs, but not for Modules. Of course, there are no SARs in FPs.
+This change has been implemented for PPs, but not for PP-Modules.
 
 ## 2 February 2024
 * Optional Security Problem Description and Security Objectives sections now supported in Functional Packages.
