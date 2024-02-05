@@ -786,7 +786,7 @@ It should be possible to copy and paste the below into the ALC Class of an the S
                                and enquiries about security issues involving the TOE.
                         </title>
 		</a-element>
-		<a-element type="C">
+		<a-element type="E">
  			<title>The evaluator shall confirm that the information provided meets all requirements for content and
                                presentation of evidence.
                         </title>
