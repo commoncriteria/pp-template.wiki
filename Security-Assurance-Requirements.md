@@ -1,4 +1,4 @@
-Updated 5 February 2024
+Updated 6 February 2024
 
 Security Assurance Requirements (SARs) define the approach for evaluating a product against the SFRs in a Protection Profile. The SAR section of every Protection Profile can be different, but NIAP PPs generally include the same SARs. Below is the most current version from the AppPP as of the date above. The references within the text below might not correspond to the sections of any particular PP, and there may be language specific to the AppPP that would need to be modified for use in another PP.
 
