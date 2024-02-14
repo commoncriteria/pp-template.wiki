@@ -1,4 +1,4 @@
-23 January 2024
+Updated 14 February 2024
 
 [Declaring an FP in XML](https://github.com/commoncriteria/pp-template/wiki/Declaring-an-FP-in-XML)
 * [PP Reference](https://github.com/commoncriteria/pp-template/wiki/PP-Reference)
