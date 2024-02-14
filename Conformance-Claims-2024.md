@@ -9,10 +9,12 @@ The old ways:
 * [Conformance Claims Section for PP-Modules: ](https://github.com/commoncriteria/pp-template/wiki/Conformance-Claims-for-PP%E2%80%90Modules)
 * [Conformance Claims Section for FPs: ](https://github.com/commoncriteria/pp-template/wiki/Conformance-Claims-for-Functional-Packages)
 
-## Declaring the Conformance Claims section
+## The New Way
+### Declaring the Conformance Claims section
 The Conformance Claims section should defined using the ```<section>``` element:
-
 ```xml
   <section title="Conformance Claims" id="sec-unique-id" boilerplate="no">
 ```
+If you are using the ```<CClaimsInfo>``` element, you should set _boilerplate_ to "no" to avoid boilerplate conflicts.
+
 
