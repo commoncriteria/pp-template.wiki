@@ -14,7 +14,67 @@ The old ways:
 The Conformance Claims section should defined using the ```<section>``` element:
 ```xml
   <section title="Conformance Claims" id="sec-unique-id" boilerplate="no">
+    or
+  <sec:Conformance_Claims  boilerplate="no">
 ```
 If you are using the ```<CClaimsInfo>``` element, you should set _boilerplate_ to "no" to avoid boilerplate conflicts.
 
+### The ```<CClaimsInfo>``` Structure
+All the information needed to generate a Conformance Claims section is provided by the PP-Author in the ```<CClaimsInfo>``` section.
+
+```xml
+<CClaimsInfo 
+    cc-version="cc-2022r1"                            <!-- CC Version: cc-2022r1 or cc-31r5   -->
+    cc-approach="standard">                           <!-- Approach: standard or direct-rationale  -->
+```
+Eventually, the _cc-version_ attribute here will replace the ```uses-cc2022``` preference for indicating that the document is using CC:2022 rather than the old CC 3.1. New legal values will be added as revisions to CC:2022 are released. Maybe.
+
+The _cc-approach_ attribute indicates whether the document is using the standard approach or the Direct Rationale approach. Direct Rationale is not yet supported by transforms, but this will be how a document is specified to use Direct Rationale.
+
+### Conformance Claims
+```xml
+	<cc-st-conf>exact</cc-st-conf>                <!-- Conformance for STs: exact, strict, or demonstrable -->
+```
+The Conformance Claim is mainly boilerplate. The following text is generated form the single line above:
+```
+   An ST must claim exact conformance to this PP.
+
+   The evaluation methods used for evaluating the TOE are a combination of the workunits defined in [CEM] 
+   as well as the Evaluation Activities for ensuring that individual SFRs and SARs have a sufficient level of supporting evidence
+   in the Security Target and guidance documentation and have been sufficiently tested by the laboratory as part of completing 
+   ATE_IND.1. Any functional packages this PP claims similarly contain their own Evaluation Activities that are used in this same manner.
+```
+
+
+	<cc-pt2-conf>extended</cc-pt2-conf>           <!-- Part 2 conformance: extended or conformant -->
+	<cc-pt3-conf>extended</cc-pt3-conf>           <!-- Part 3 conformance: extended or conformant -->
+
+
+	<cc-pp-conf/>                                 
+	<cc-pp-config-with>
+	        <PP-cc-ref>Protection Profile for Mobile Device Management Version 4.0</PP-cc-ref>
+		<Mod-cc-ref>PP-Module for File Encryption, Version 1.0</Mod-cc-ref>
+		<Mod-cc-ref>PP-Module for File Encryption Enterprise Management, Version 1.0</Mod-cc-ref>
+		<Mod-cc-ref>PP-Module for VPN Clients, Version 2.2</Mod-cc-ref>
+		<Mod-cc-ref>PP-Module for VPN Clients, Version 2.3</Mod-cc-ref>
+		<Mod-cc-ref>PP-Module for VPN Clients, Version 2.4</Mod-cc-ref>
+		<Mod-cc-ref>PP-Module for Endpoint Detection and Response, Version 1.0</Mod-cc-ref>
+		<Mod-cc-ref>PP-Module for Host Agent, Version 1.0</Mod-cc-ref>
+		<Mod-cc-ref>PP-Module for Voice and Video over IP (VVoIP), Version 1.0</Mod-cc-ref>
+		<Mod-cc-ref>PP-Module for Email Clients, Version 1.0</Mod-cc-ref>
+		<Mod-cc-ref>PP-Module for Web Browsers, Version 1.0</Mod-cc-ref>
+		<Mod-cc-ref>PP-Module for Redaction Tools, Version 1.0</Mod-cc-ref>
+	</cc-pp-config-with>
+	<cc-pkg-claim>
+		<FP-cc-ref conf="conformant">Functional Package for TLS Version 1.1</FP-cc-ref>
+		<FP-cc-ref conf="conformant">Functional Package for TLS Version 2.0</FP-cc-ref>
+		<FP-cc-ref conf="conformant">Functional Package for SSH Version 1.0</FP-cc-ref>
+	</cc-pkg-claim>
+	<cc-claims-addnl-info>
+		All security requirements in these claimed functional packages are intended to satisfy 
+		the O.PROTECTED_COMMS TOE security objective of this PP.
+	</cc-claims-addnl-info>
+</CClaimsInfo>	
+
+```
 
