@@ -105,21 +105,36 @@ This section lists the Functional and Assurance Packages that the document may c
 ```
 This section automatically generates some boilerplate text as well.
 ```
-This [PP](https://commoncriteria.github.io/application/master/application-release.html#abbr_PP) is Functional Package for [TLS](https://commoncriteria.github.io/application/master/application-release.html#abbr_TLS) Version 1.1 Conformant.
-This [PP](https://commoncriteria.github.io/application/master/application-release.html#abbr_PP) is Functional Package for [TLS](https://commoncriteria.github.io/application/master/application-release.html#abbr_TLS) Version 2.0 Conformant.
-This [PP](https://commoncriteria.github.io/application/master/application-release.html#abbr_PP) is Functional Package for [SSH](https://commoncriteria.github.io/application/master/application-release.html#abbr_SSH) Version 1.0 Conformant.
-This [PP](https://commoncriteria.github.io/application/master/application-release.html#abbr_PP) does not conform to any assurance packages.
-   - 
-Functional Package for [TLS](https://commoncriteria.github.io/application/cc-reform/application-release.html#abbr_TLS) Version 2.0
-Functional Package for [SSH](https://commoncriteria.github.io/application/cc-reform/application-release.html#abbr_SSH) Version 1.0
-This [PP](https://commoncriteria.github.io/application/cc-reform/application-release.html#abbr_PP) does not conform to any assurance packages.
-The functional packages to which the [PP](https://commoncriteria.github.io/application/cc-reform/application-release.html#abbr_PP) conforms may include [SFRs](https://commoncriteria.github.io/application/cc-reform/application-release.html#abbr_SFR) that are not mandatory to claim for the sake of conformance. An [ST](https://commoncriteria.github.io/application/cc-reform/application-release.html#abbr_ST) that claims one or more of these functional packages may include any non-mandatory [SFRs](https://commoncriteria.github.io/application/cc-reform/application-release.html#abbr_SFR) that are appropriate to claim based on the capabilities of the [TSF](https://commoncriteria.github.io/application/cc-reform/application-release.html#abbr_TSF) and on any triggers for their inclusion based inherently on the [SFR](https://commoncriteria.github.io/application/cc-reform/application-release.html#abbr_SFR) selections made.
+   - This PP is Functional Package for TLS Version 1.1 conformant.
+   - This PP is Functional Package for TLS Version 2.0 conformant.
+   - This PP is Functional Package for SSH Version 1.0 conformant.
+   - This PP does not conform to any assurance packages.
 
+   The functional packages to which the PP conforms may include SFRs that are not mandatory to claim for the sake of
+   conformance. An ST that claims one or more of these functional packages may include any non-mandatory SFRs that are 
+   appropriate to claim based on the capabilities of the TSF and on any triggers for their inclusion based inherently on
+   the SFR selections made.
+```
 
-	<cc-claims-addnl-info>
-		All security requirements in these claimed functional packages are intended to satisfy 
-		the O.PROTECTED_COMMS TOE security objective of this PP.
-	</cc-claims-addnl-info>
+### Evaluation Methods
+This is an optional section to be used if the requirement document uses a published Evaluation Methods document for some or 
+all of its evaluation activities. 
+```
+   <cc-eval-methods">
+	<EM-cc-ref>Name of document</EM-cc-ref>
+                         .
+                         .
+   </cc-eval-methods>
+```
+Eventually this element will be expanded to allow the complete specification of the Evaluation Methods document rather than just the textual name. 
+
+### Additional Information
+The final optional section allows for document-specific information to be added to the end of the Conformance Claims section.
+```
+   <cc-claims-addnl-info>
+	All security requirements in these claimed functional packages are intended to satisfy 
+	the O.PROTECTED_COMMS TOE security objective of this PP.
+   </cc-claims-addnl-info>
 </CClaimsInfo>	
 
 ```
