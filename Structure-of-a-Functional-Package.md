@@ -9,7 +9,7 @@
 * * [Terminology Sections](https://github.com/commoncriteria/pp-template/wiki/Terminology-Sections)
 * * [Compliant Targets of Evaluation](https://github.com/commoncriteria/pp-template/wiki/Compliant-Targets-of-Evaluation-for-FPs)
 * * [Other Introductory Sections](https://github.com/commoncriteria/pp-template/wiki/Other-Introductory-Sections)
-* [Conformance Claims Section (for FPs)](https://github.com/commoncriteria/pp-template/wiki/Conformance-Claims-for-Functional-Packages)
+* [Conformance Claims Section (for FPs)](https://github.com/commoncriteria/pp-template/wiki/Conformance-Claims-2024)
 * [Security Problem Definition Section (optional)](https://github.com/commoncriteria/pp-template/wiki/Security-Problem-Definition)
 * * [Threats](https://github.com/commoncriteria/pp-template/wiki/Threats-Section)
 * * [Assumptions](https://github.com/commoncriteria/pp-template/wiki/Assumptions-Section)
