@@ -1,3 +1,9 @@
+## 14 February 2024
+### Support for a new Conformance Claims Construct
+There is a new way for defining the Conformance Claims section. The new construct is mandatory for Direct Rationale documents (although Direct Rationale is not yet supported), and encouraged for CC:2022 documents.
+
+See a description of the new ```<CClaimsInfo>``` XML element [here.](https://github.com/commoncriteria/pp-template/wiki/Conformance-Claims-2024)
+
 ## 6 February 2024
 
 ### Support for Optional SARs in PP-Modules
