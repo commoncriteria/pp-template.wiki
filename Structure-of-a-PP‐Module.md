@@ -1,4 +1,4 @@
-2 February 2024
+Updated 14 February 2024
 
 [Declaring a PP-Module in XML](https://github.com/commoncriteria/pp-template/wiki/Declaring-a-PP%E2%80%90Module-in-XML)
 * [PP Reference](https://github.com/commoncriteria/pp-template/wiki/PP-Reference)
@@ -12,7 +12,7 @@
 * * [Platforms Declaration (optional)](https://github.com/commoncriteria/pp-template/wiki/Platforms-Declaration)
 * * [Features Declaration (optional)](https://github.com/commoncriteria/pp-template/wiki/Features-Declaration)
 * * [Other Introductory Sections (optional)](https://github.com/commoncriteria/pp-template/wiki/Other-Introductory-Sections)
-* [Conformance Claims (for PP-Modules)](https://github.com/commoncriteria/pp-template/wiki/Conformance-Claims-for-PP%E2%80%90Modules)
+* [Conformance Claims (for PP-Modules)](https://github.com/commoncriteria/pp-template/wiki/Conformance-Claims-2024)
 * [Security Problem Definition Section](https://github.com/commoncriteria/pp-template/wiki/Security-Problem-Definition)
 * * [Threats](https://github.com/commoncriteria/pp-template/wiki/Threats-Section)
 * * [Assumptions](https://github.com/commoncriteria/pp-template/wiki/Assumptions-Section)
