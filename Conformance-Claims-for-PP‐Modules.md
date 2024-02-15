@@ -1,4 +1,5 @@
-29 January 2024
+Updated 15 February 2024
+to conform with C:2022 errata
 
 The Conformance Claims section is used to express the linkages between the PP-Module and the Common Criteria. Eventually this section should be automatically generated from XML data structures (for example, the ```<included-packages>```). 
 But for the time being, the simplest thing is to write this as free text within the Conformance Claims section, or as a series of  ```<cclaim>``` elements containing ```<description>``` elements with free HTML text.
@@ -62,17 +63,17 @@ To be pedantic, this statement should refer to the ISO standards rather than the
      If a functional package claim is made, it shall consist of one of the following claims for each
      package:
      — “Package Conformant”;
-       A PP-Module is conformant to a package if all constituent parts of the functional package,
+       A PP-Module is conformant to a functional package if all constituent parts of the functional package,
        including the SPD, security objectives, and SFRs, of that functional package are present
        in the corresponding parts of the PP-Module without modification;
      — “Package Augmented”;
-       A PP-Module claims an augmentation of a package if all constituent parts of the functional
+       A PP-Module claims an augmentation of a functional package if all constituent parts of the functional
        package, including the SPD, security objectives, and SFRs, contained in the PP-Module
        are identical to those given in the functional package, but shall also contain at least one
        SFR that is either additional or hierarchically higher than an SFR in the functional
        package;
      — “Package Tailored”.
-       A PP-Module claims tailoring of a package if all constituent parts of the functional
+       A PP-Module claims tailoring of a functional package if all constituent parts of the functional
        package, including the SPD, Security Objectives, and SFRs, contained in the PP-Module
        are identical to those given in the functional package, but shall have additional selection
        items for an SFR with existing selections in the package, and optionally, at least one
