@@ -108,7 +108,7 @@ Typically, the package claims are presented in NIAP PP-Modules something like th
          A PP-Module claims an augmentation of an assurance package if all constituent parts
          of the assurance package contained in the PP-Module are identical to those given in
          the assurance package, but shall also contain at least one SAR that is either additional
-         or hierarchically higher than those SARs contained in the package;
+         or hierarchically higher than those SARs contained in the functional package;
 ```
 NIAP PPs or PP-Modules have never claimed conformance to an Assurance Package. If this were to happen, the Assurance Package would simply appear in the ```<cclaim>``` element with the Functional Packages.
 
