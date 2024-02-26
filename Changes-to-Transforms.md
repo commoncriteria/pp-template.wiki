@@ -1,3 +1,7 @@
+## 26 February 2024
+### Conformance Claims Construct
+The _display_ attribute has been added to the ```<CClaimsInfo>``` element. If the attribute is set to 'no', then the contents of the ```<CClaimsInfo>``` are used for purposes of Direct Rationale, etc., but are not be displayed in the Conformance Claims section. 
+
 ## 14 February 2024
 ### Support for a new Conformance Claims Construct
 There is a new way for defining the Conformance Claims section. The new construct is mandatory for Direct Rationale documents (although Direct Rationale is not yet supported), and encouraged for CC:2022 documents.
