@@ -1,4 +1,4 @@
-14 February 2024
+Updated 26 February 2024
 
 The Conformance Claims section of most documents should be mostly boilerplate text. There is a new XML construct that automatically generates a Conformance Claims section based on information provided by the PP Author in the ```<CClaimsInfo>``` element. This construct is mandatory for Direct Rationale documents, and will soon be mandatory for CC:2022 documents. 
 
@@ -25,11 +25,14 @@ All the information needed to generate a Conformance Claims section is provided 
 ```xml
 <CClaimsInfo 
     cc-version="cc-2022r1"                            <!-- CC Version: cc-2022r1 or cc-31r5   -->
-    cc-approach="standard">                           <!-- Approach: standard or direct-rationale  -->
+    cc-approach="standard"                            <!-- Approach: standard or direct-rationale  -->
+    display="no">                                     <!-- Should this info be displayed in the Conformance Claims section? -->
 ```
 Eventually, the _cc-version_ attribute here will replace the ```uses-cc2022``` preference for indicating that the document is using CC:2022 rather than the old CC 3.1. New legal values will be added as revisions to CC:2022 are released. Maybe.
 
 The _cc-approach_ attribute indicates whether the document is using the standard approach or the Direct Rationale approach. Direct Rationale is not yet supported by transforms, but this will be how a document is specified to use Direct Rationale.
+
+The _display_ attribute can be set to "no" to indicate that the Conformance Claims section should not be auto-generated from the contents of the ```<CClainsInfo>``` tag.
 
 ### Conformance Claims
 ```xml
