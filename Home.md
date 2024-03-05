@@ -22,6 +22,7 @@ Welcome to the PP Developers Wiki.
 * [Components](https://github.com/commoncriteria/pp-template/wiki/Components) and [Elements](https://github.com/commoncriteria/pp-template/wiki/Elements)
 * [Cross-References](https://github.com/commoncriteria/pp-template/wiki/References)
 * [Dependencies](https://github.com/commoncriteria/pp-template/wiki/Dependencies)
+* [Direct Rationale](https://github.com/commoncriteria/pp-template/wiki/Direct-Rationale-Documents)
 * [Evaluation Activities](https://github.com/commoncriteria/pp-template/wiki/Evaluation-Activities)
 * [Management Functions](https://github.com/commoncriteria/pp-template/wiki/Management-Functions)
 * [Specifying HTML in XML](https://github.com/commoncriteria/pp-template/wiki/Specifying-HTML-in-XML)
