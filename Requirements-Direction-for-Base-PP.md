@@ -154,7 +154,7 @@ The contents of this tag serve to introduce the "Consistency of OE Objectives" t
 The ```<con-mod>``` tag references the _id_ of a Threat, Assumption, OE Assumption, Objective, OE Objective, or SFR; and associates text with the _id. This information is presented in auto-generated tables in the Consistency Rationale section for each Base PP of the PP-module, as described above.
 
 * Threats and Assumptions are presented in the "Consistency of Security Problem Definition" table.
-* Objectives are presented in the "Consistency of Objectives" table.
+* Security Objectives are presented in the "Consistency of Objectives" table. Except Direct Rationale PPs and PP-Modules.
 * Operational Environment Objectives are presented in the "Consistency of OE Objectives" table.
 * SFRs are presented in the "Consistency of Requirements" table.
 
@@ -173,6 +173,7 @@ Some examples:
       <con-mod ref="OE.NO_TOE_BYPASS">This objective addresses behavior that is out of scope of the MDF PP
 		and does not define an environment that an MDF TOE is incapable of existing in.</con-mod>
 ```
+Direct Rationale PPs and PP-Modules do not have Security Objectives, so obviously there would be no ```<con-mod>``` entries for Security Objectives. Operational Environment Objectives (if any) are included in this section.
 
 ### Consistency of Requirements
 The "Consistency of Requirements" table presents the contents of the ```<con-mod>``` tags that reference SFRs. The table is grouped into several sections:
