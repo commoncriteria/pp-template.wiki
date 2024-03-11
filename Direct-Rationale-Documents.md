@@ -24,3 +24,10 @@ For example
                         that the TSF rely on platform-provided random bit generation services.</rationale> 
         </threat>
 ```
+
+### Display of Threat-to-SFR Mapping
+Waiting on feedback from NIAP on whether to display the mapping in the Threat section under each threat, or to use the TOE SFR Rationale table to display the mapping.
+
+Naturally, the Security Objectives are removed from the PP or Module. The Objectives for the Operational Environment and mappings to Assumptions and Operational Security Policies are still displayed.
+
+In PP-Modules, the Security Objectives Rationale table for each Base-PP is removed.
