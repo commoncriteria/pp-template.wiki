@@ -1,4 +1,6 @@
-8 December 2023
+Updated 11 March 2024
+
+This section is omitted for Direct Rationale PPs and PP-Modules.
 
 CC:2022: "The TOE provides security functionality to solve a certain part of the problem defined by the SPD.
 This part-wise solution is called the security objectives for the TOE and consists of a set of
