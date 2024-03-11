@@ -1,6 +1,8 @@
-Updated 29 January 2024
+Updated 11 March 2024
 
 A Security Objectives Section is required Protection Profiles and PP-modules unless they are Direct Rationale. For a Functional Package, the Security Objectives section is always optional.
+
+Specifically, for Direct Rationale documents there are still Security Objectives for the Operational Environment, but no Security Objectives for the TOE. 
 
 CC:2022: "The security objectives are a concise statement of the intended solution to the security problem.
 The role of the security objectives is threefold:
