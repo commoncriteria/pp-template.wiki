@@ -1,4 +1,4 @@
-5 March 2024
+11 March 2024
 
 Direct Rationale is an "approach" to protection profiles that eschews Security Objectives. Rather than mapping Threats to Objectives and Objectives to SFRs, in Direct Rationale PPs, Threats are mapped directly to SFRs.
 
