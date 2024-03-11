@@ -1,4 +1,4 @@
-30 January 2024
+Updated 11 March 2024
 
 PP-Modules must declare at least one Base PP for them to be in a configuration with. For some reason, this is called a "Security Functional Requirements Direction." The structure in XML is as follows:
 
@@ -142,6 +142,7 @@ The contents of this tag serve to introduce the "Consistency of Objectives" tabl
 		in the MDF PP as follows:
       </con-obj>		
 ```
+This section may be omitted for Direct Rationale documents. If it is not omitted, it is ignored. 
 
 ### Consistency of Operational Environment Objectives: ```<con-op-en>```
 The contents of this tag serve to introduce the "Consistency of OE Objectives" table for this Base PP. The Table is auto-generated from the Operational Objectives in the ```<con-mod>``` tags below. This table appears in the same subsection as the above "Consistency of Objectives," so it is not necessary to provide introductory text and the tag can be left empty.
