@@ -25,7 +25,7 @@ All Selections use the confusingly similar ```<selectables>``` and ```<selectabl
            <selectable>The last thing</selectable>
        </selectables>
 ```
-Which results in HTML that looks something like this: **[selection:** _The first thing, The second thing. The last thing_**]**.
+Which results in HTML that looks something like this: ```**[selection:** _The first thing, The second thing. The last thing_**]**```.
 
 The semantics of this basic Selection is that you must select at least one thing, and you may select more than one.
 
