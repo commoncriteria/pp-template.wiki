@@ -25,9 +25,9 @@ All Selections use the confusingly similar ```<selectables>``` and ```<selectabl
            <selectable>The last thing</selectable>
        </selectables>
 ```
-Which results in HTML that looks something like this: ```**[selection:** _The first thing, The second thing. The last thing_**]**```.
+Which results in HTML that looks something like this: **[selection:** _The first thing, The second thing. The last thing_**]**.
 
-The semantics of this basic Selection is that you must select at least one thing, and you may select more than one.
+The semantics of a basic Selection is that you must select at least one thing, and you may select more than one.
 
 ##### selection, choose one of
 If you want to limit selection to only one item, use the _onlyone_ attribute on the ```<selectables>``` element.
