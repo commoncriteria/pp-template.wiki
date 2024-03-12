@@ -1,4 +1,4 @@
-2 January 2024
+Updated 12 March 2024
 
 ### Assignments
 Assignments are specified using the ```<assignable>``` tag:
@@ -90,7 +90,7 @@ The appearance of individual Selections can be modified using the _style_ attrib
 ##### Non-Selectable Selections
 A non-selectable selection is necessary when an SFR is refined by striking through one or more items in a Selection. The items need to be displayed, but can't be selected. For this corner case, use the ```<not-selectable>``` element in place of the ```<selectable>``` element and supply your own text formatting.
 ```xml
-       <selectables="yes">
+       <selectables>
            <selectable id="sel-fcs-cop-1-1stthing">The first thing</selectable>
            <not-selectable><h:i><h:s>The second thing</h:s></h:i></not-selectable>
            <selectable exclusive="yes">No other thing</selectable>
