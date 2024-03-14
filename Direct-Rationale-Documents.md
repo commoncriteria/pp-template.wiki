@@ -26,8 +26,9 @@ For example
 ```
 
 ### Display of Threat-to-SFR Mapping
-Waiting on feedback from NIAP on whether to display the mapping in the Threat section under each threat, or to use the TOE SFR Rationale table to display the mapping.
+CC:2022 recommends--but does not require--that the Threat-to-SFR mapping be displayed in the Threats section after each threat. For documents written in NIAP XML, the mapping is displayed in the TOE SFR Rationale section. This is because it is the simplest way to do it given that the information was already being generated for the TOE SFR Rationale table.
 
-Naturally, the Security Objectives are removed from the PP or Module. The Objectives for the Operational Environment and mappings to Assumptions and Operational Security Policies are still displayed.
+### Other Resulting Changes
+Naturally, no Security Objectives are included in the PP or Module, so they are not displayed. The Objectives for the Operational Environment and mappings to Assumptions and Operational Security Policies are still displayed.
 
 In PP-Modules, the Security Objectives Rationale table for each Base-PP is removed.
