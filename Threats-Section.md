@@ -44,7 +44,7 @@ In standard approach documents, each threat includes a description of the threat
 ```
 
 ### Direct Rationale Approach Documents
-In Direct Rationale approach documents, each threat includes a description of the threat, mappings to the SFRs that address the threat, and a rationale explaining how the SFRs addresses the threat. The rationale is used to auto-generate the TOE Security Functional Requirements Rationale section. 
+In Direct Rationale approach documents, each threat includes a description of the threat, mappings to the SFRs that address the threat, and a rationale explaining how the SFRs addresses the threat. The rationale is used to auto-generate the TOE Security Functional Requirements Rationale section, which is where the mapping of threats to SFRs is displayed.
 
 ```xml
  <threat name="T.UPDATE_COMPROMISE">
