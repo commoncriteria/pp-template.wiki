@@ -1,3 +1,7 @@
+## 15 March 2024
+### Support for Direct Rationale Documents
+Direct Rationale PPs and PP-Modules are now supported. See [Direct Rationale Documents](https://github.com/commoncriteria/pp-template/wiki/Direct-Rationale-Documents) for details on the changes, and on how to declare a document to use the Direct Rationale approach.
+
 ## 26 February 2024
 ### Conformance Claims Construct
 The _display_ attribute has been added to the ```<CClaimsInfo>``` element. If the attribute is set to 'no', then the contents of the ```<CClaimsInfo>``` are used for purposes of Direct Rationale, etc., but are not be displayed in the Conformance Claims section. 
