@@ -17,5 +17,5 @@ The rest of the file consists of a single ```<Package>``` element that contains 
 
     ...FP Body...
 	
-</PP>
+</Package>
 ```
