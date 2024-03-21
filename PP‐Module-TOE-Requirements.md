@@ -1,4 +1,4 @@
-Updated 6 February 2024
+Updated 21 March 2024
 
 This section contains Security Requirements that apply to all Base PPs of a PP-Module. For some reason, it is organized very differently than the same section in Protection Profiles.
 
@@ -21,7 +21,7 @@ Because the requirements are organized by "status," there is generally no need t
 In the unlikely event that a PP-Module includes an Optional SAR, this is indicated by including the Optional SAR in the Optional SFR section--not in the Mandatory SARs section. This is because of implementation decisions made long ago. It would be surprisingly difficult to specify optional SARs in the SAR section and display them in the Optional SFRs section. It's just not worth the effort for something that is unlikely to come up.
 
 ### SFR Sections (```<man-sfrs>```, ```<opt-sfrs>```, ```<obj-sfrs>```, ```<sel-sfrs>``` ```<impl-dep-sfrs>```)
-Each SFR section should begin with an audit table. See [Audit Tables](https://github.com/commoncriteria/pp-template/wiki/Audit-Tables). And unlike in PPs, sections are not auto-generated for Families, so they must be included manually. Also, as it true for SFRs the world over, if they are Extended [Components](https://github.com/commoncriteria/pp-template/wiki/Components), then the ECD information must be included. For example:
+Each SFR section should begin with an audit table. See [Audit Tables](https://github.com/commoncriteria/pp-template/wiki/Audit-Tables). As it true for SFRs the world over, if they are Extended [Components](https://github.com/commoncriteria/pp-template/wiki/Components), then the ECD information must be included. For example:
 ```xml
    <impl-dep-sfrs>
      <section id="sib-audit-table" title="Auditable Events for Implementation-Dependent SFRs">
