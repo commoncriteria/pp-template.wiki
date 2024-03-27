@@ -13,7 +13,7 @@ To create a new Project in the Commoncriteria github you need to access to the g
 - ```cd pp-template.git```
 
 This can also be done through the Git Extensions GUI by cloning
-the pp-template repo and selecting the --bare checkbox
+the pp-template repo and selecting the ```--bare``` checkbox
 
 #### Push the contents of ```pp-template``` into your new repo
 
