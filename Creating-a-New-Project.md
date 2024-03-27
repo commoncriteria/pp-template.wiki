@@ -1,6 +1,6 @@
 To create a new Project in the Commoncriteria github you need to access to the github repo and you need a command line interface to a local git installation. Your local installation can be in Linux, in a Linux subsystem on a Windows machine, or through a tool like Git Extensions.
 
-1. Create a new repo using the web interface
+#### Create a new repo using the web interface
  - Go to ```github.com/orgs/commoncriteria```
 - Select the Repositories tab
 - New Repository
@@ -8,34 +8,33 @@ To create a new Project in the Commoncriteria github you need to access to the g
 - Make it public
 - add a README file
 
-1. On your local machine, make a bare clone the ```pp-template``` repo 
+#### On your local machine, make a bare clone the ```pp-template``` repo 
 - ```git clone --bare https://github.com/commoncriteria/pp-template.git```
 - ```cd pp-template.git```
 
 This can also be done through the Git Extensions GUI by cloning
 the pp-template repo and selecting the --bare checkbox
 
-1. Push the contents of ```pp-template``` into your new repo
+#### Push the contents of ```pp-template``` into your new repo
 
 - In Git Extensions use the Console to do this.
 - ```git push --mirror http://github.com/commoncriteria/widget.git```
 
-1. Remove the local copy of the pp-template repo (or leave it)
+#### Remove the local copy of the pp-template repo (or leave it)
 - ```cd ..```
 - ```rm -rf pp-template.git```
 
-1. Do a full clone of your new project
+#### Do a full clone of your new project
 - ```git clone --recursive http://github.com/commoncriteria/widget.git```
 - Or use a new instance of Git Extensions to clone the new repo
 
-1. Rename your local copy of the main XML file in the input directory
+#### Rename your local copy of the main XML file in the input directory
 from pp-template.xml to widget.xml (or whatever the name of your project is).
 
-1. If creating a PP-Module, edit the Makefile in the main directory and replace
+#### If creating a PP-Module, edit the Makefile in the main directory and replace
 ```include $(TRANS)/Helper.make``` with ```include $(TRANS)/module/Module.make```
 
-1. Commit and push the project back to github
-
+#### Commit and push the project back to github
 ```
 git commit
 git push
