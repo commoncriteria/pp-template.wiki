@@ -29,10 +29,10 @@ the pp-template repo and selecting the ```--bare``` checkbox
 - Or use a new instance of Git Extensions to clone the new repo
 
 #### Rename your local copy of the main XML file in the input directory
-from pp-template.xml to widget.xml (or whatever the name of your project is).
+- From ```pp-template.xml``` to ```widget.xml``` (or whatever the name of your project is).
 
-#### If creating a PP-Module, edit the Makefile in the main directory and replace
-```include $(TRANS)/Helper.make``` with ```include $(TRANS)/module/Module.make```
+#### If creating a PP-Module, edit the Makefile in the main directory
+-  Replace ```include $(TRANS)/Helper.make``` with ```include $(TRANS)/module/Module.make```
 
 #### Commit and push the project back to github
 ```
