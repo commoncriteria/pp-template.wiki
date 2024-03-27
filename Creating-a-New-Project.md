@@ -36,5 +36,7 @@ from pp-template.xml to widget.xml (or whatever the name of your project is).
 
 1. Commit and push the project back to github
 
+```
 git commit
 git push
+```
