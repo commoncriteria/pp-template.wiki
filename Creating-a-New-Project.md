@@ -39,3 +39,9 @@ the pp-template repo and selecting the ```--bare``` checkbox
 git commit
 git push
 ```
+
+#### Update the README of the new project to refer to the correct repo etc.
+* Replace "QQQQ" with the name of the requirements document
+* Replace "Protection Profile" with "Functional Package" or "Protection Profile Module" if necessary
+* Replace "pp-template" with the name of your new repo
+
