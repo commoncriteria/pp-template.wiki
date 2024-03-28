@@ -44,4 +44,5 @@ git push
 * Replace "QQQQ" with the name of the requirements document
 * Replace "Protection Profile" with "Functional Package" or "Protection Profile Module" if necessary
 * Replace "pp-template" with the name of your new repo
+* Delete the next at the top that tells you what to do
 
