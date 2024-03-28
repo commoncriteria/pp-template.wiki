@@ -1,3 +1,7 @@
+## 28 March 2024
+### Minor schema updates for validation
+* Allow ```<implements>``` tag almost anywhere 
+
 ## 15 March 2024
 ### Support for Direct Rationale Documents
 Direct Rationale PPs and PP-Modules are now supported. See [Direct Rationale Documents](https://github.com/commoncriteria/pp-template/wiki/Direct-Rationale-Documents) for details on the changes, and on how to declare a document to use the Direct Rationale approach.
