@@ -49,3 +49,12 @@ Go to the Actions tab for the project on the github site. The QuickBuild and Val
 * Replace "pp-template" with the name of your new repo
 * Delete the next at the top that tells you what to do
 
+#### Start Working on the Document
+* By editing the input/widget.xml file
+* Typically, you should work on the master branch
+* Every commit causes html and pdf versions of the document to be generated to https://commoncriteria.github.io/widget/master/ (assuming your repo is called widget and you are working on the master branch)
+* When ready for release, you should create a release branch from the master (e.g. release-1.0)
+* And then continue working on the master branch
+* 
+
+
