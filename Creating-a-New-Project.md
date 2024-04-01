@@ -40,6 +40,9 @@ git commit
 git push
 ```
 
+#### See if it validates and builds
+Go to the Actions tab for the project on the github site. The QuickBuild and Validate actions should both show green badges.
+
 #### Update the README of the new project to refer to the correct repo etc.
 * Replace "QQQQ" with the name of the requirements document
 * Replace "Protection Profile" with "Functional Package" or "Protection Profile Module" if necessary
