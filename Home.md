@@ -29,5 +29,6 @@ Welcome to the PP Developers Wiki.
 * [Testing](https://github.com/commoncriteria/pp-template/wiki/Tests)
 * [Validation Rules](https://github.com/commoncriteria/pp-template/wiki/Validation-Rules)
 
-# Creating a new Repo (old version)
-* [Getting Started](https://github.com/commoncriteria/pp-template/wiki/Getting-Started)
+# Creating a new Repo
+* [Creating a New Project (new version)](https://github.com/commoncriteria/pp-template/wiki/Creating-a-New-Project)
+* [Getting Started (old version)](https://github.com/commoncriteria/pp-template/wiki/Getting-Started)
