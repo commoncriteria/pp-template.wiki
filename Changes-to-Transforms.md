@@ -1,6 +1,6 @@
-## 24 April 2024
-### Additional attributes for ```<selectables>```
-* Allow _only-one_ and _choose-one-of_ attributes on ```<selectables>``` to mean the same thing as _onlyone_, that is, **[selection, choose one of...]**.
+## 30 April 2024
+### Additional attribute for ```<selectables>```
+* Allow _choose-one-of_ attribute on ```<selectables>``` to mean the same thing as _onlyone_, that is, **[selection, choose one of...]**.
 
 ## 28 March 2024
 ### Minor schema updates for validation
