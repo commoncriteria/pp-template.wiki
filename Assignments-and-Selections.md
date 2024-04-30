@@ -30,7 +30,7 @@ Which results in HTML that looks something like this: **[selection:** _The first
 The semantics of a basic Selection is that you must select at least one thing, and you may select more than one.
 
 ##### selection, choose one of
-If you want to limit selection to only one item, use the _choose-one-of_, _only-one_, or _onlyone_ attribute on the ```<selectables>``` element. In the past, only the _onlyone_ attribute was allowed, but now any one of the three attributes can be used and they all behave the same way. We recommend using the _choose-one-of_ attribute in order to reduce confusion with the _exclusive_ attribute. 
+If you want to limit selection to only one item, use the _choose-one-of_ or _onlyone_ attribute on the ```<selectables>``` element. In the past, only the _onlyone_ attribute was allowed, but either of the two attributes can be used and they both behave the same way. We recommend using the _choose-one-of_ attribute in order to reduce confusion with the _exclusive_ attribute. 
 
 ```xml
        <selectables choose-one-of="yes">
