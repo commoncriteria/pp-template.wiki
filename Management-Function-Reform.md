@@ -38,7 +38,7 @@ All roles should be defined in the ```<roles>``` tag, whether the roles are mand
 
 If that is something necessary then I don't know how to do that.
 
-The ```<roles>``` element is displayed wherever it appears in the document, which is why it should be in the Introduction. For maximum flexibility, the ```display="no"``` attribute can be specified on the ```<roles>``` tag. But then the PP Author will need to manually generate the information elsewhere.
+The ```<roles>``` element is displayed wherever it appears in the document, which is why it should be in the Introduction. For maximum flexibility, the ```display="no"``` attribute can be specified on the ```<roles>``` tag. But then the PP Author will need to manually generate the information elsewhere. The problem is that the Role name will xref to the invisible text. So maybe this isn't such a good idea.
 
 In FMT_SMR.1, the PP Author should refer to the roles by their R.BLAH names in FMT_SMR.1:
 
