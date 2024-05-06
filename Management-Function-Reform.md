@@ -1,11 +1,11 @@
 ## Ideas for Reform
-Management functions generally have three interrelated pieces: Roles, Functions, and a Permissions Mapping.
+Management functions generally have three interrelated pieces: Roles, Functions, and a Permissions Mapping. 
 
 These appear in FMT_SMR.1, FMT_SMF.1, and FMT_MOF.1, respectively.
 
-### Roles (proposed)
+The strategy is to standardize the way these pieces are defined, and allow some flexibility in the way they are displayed by separating the specification from he presentation.
 
-The definition and the presentation of the roles are separated for maximum flexibility.
+### Roles
 
 In PPs, Roles should be defined and presented in the Introduction using the ```<roles>``` tag.
 
@@ -34,12 +34,14 @@ In PPs, Roles should be defined and presented in the Introduction using the ```<
 	</roles>
   </section>
 ```
-All roles should be defined in the ```<roles>``` tag, whether the roles are mandatory or optional.  I don't see why an ST author should be allowed to define additional roles, since the PP does not define requirements for any additional roles.
+All roles should be defined in the ```<roles>``` tag, whether the roles are mandatory or optional.  
 
-If that is something necessary then I don't know how to do that.
+The ```<roles>``` element is displayed wherever it appears in the document, which is why it should be in the Introduction, but it could be, for example in the AppNote for FMT_SMR.1 or FMT_MOF.1. If the PP Author defines R.ADMIN-style names for the roles, they will appear in the document as links back to the role definition. 
 
-The ```<roles>``` element is displayed wherever it appears in the document, which is why it should be in the Introduction. For maximum flexibility, the ```display="no"``` attribute can be specified on the ```<roles>``` tag. But then the PP Author will need to manually generate the information elsewhere. The problem is that the Role name will xref to the invisible text. So maybe this isn't such a good idea.
+This mechanism does not support an ST Author adding roles that do not appear in the PP. I don't see why an ST author should be allowed to define additional roles, since the PP does not define requirements for any additional roles. Nothing stops the PP Author from using an assignment or selection to support arbitrary additional Roles, but they will not be linked or be automatable. At least not immediately so.
 
+Described above is the specification of the Roles. below describes their presentation.
+ 
 In FMT_SMR.1, the PP Author should refer to the roles by their R.BLAH names in FMT_SMR.1:
 
 ```
@@ -70,6 +72,8 @@ In FMT_SMR.1, the PP Author should refer to the roles by their R.BLAH names in F
 		</f-element>
 	</f-component>
  ```
+
+### Management Functions
 
 
 
