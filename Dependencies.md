@@ -1,4 +1,4 @@
-7 May 2024
+Updated 7 May 2024
 
 The XML ```<depends>``` element is used to indicate to whether the text represented by the next higher level XML element should be included in the Security Target. It is most often used in ```<f-component>``` elements to indicate whether an SFR should be included in the ST.
 
