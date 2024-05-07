@@ -12,7 +12,12 @@ Most often this is done through a selection:
 ```
 In the above example, FAU_GEN.1 is included in the ST if the ST Author makes the selection with "sel-rot2-audit" elsewhere in the document.
 
-Pretty much any XML element with an _id_ can be used as a dependency.
+Many different XML elements with an _id_ can be used as a dependency.  The _id_ attribute of the following are supported:
+* Selection (selectable): Dependency on the ST Author making a selection.
+* SFR (f-component): Dependency on an SFR being included in the ST.
+* Use Case (usecase): Dependency on the ST Author claiming a defined Use Case.
+* Feature (feature): Dependency on the TOE implementing a defined product feature.
+* Platform (selectable within a choice): Dependency on the ST Author claiming a defined TOE platform/environment.
 
 ```xml
 	<f-component id="sfr-fcs-ckm-1-ak" cc-id="fcs_ckm.1" iteration="AK" 
