@@ -1,4 +1,4 @@
-19 December 2023
+7 May 2024
 
 The XML ```<depends>``` element is used to indicate to whether the text represented by the next higher level XML element should be included in the Security Target. It is most often used in ```<f-component>``` elements to indicate whether an SFR should be included in the ST.
 
@@ -26,6 +26,8 @@ Many different XML elements with an _id_ can be used as a dependency.  The _id_ 
 		<depends on-uc="uc-server-basic"/>		    <!-- Inclusion based on a use case -->
 		<depends on-incl="sfr-fcs-ipsec-ext-1"/>  	    <!-- Inclusion based on inclusion of another SFR -->
 ```
+
+You can include more than one _id_ in each ```<depends>``` tag as long as they are all of the same type. That is, all selections or all SFRs. Also, the attribute for each _id_ must be unique and must not be "id." It's simpler just to have one dependency per ```<depends>``` tag.
 
 There are a couple of special cases to indicate that an SFR is optional or objective. This comes up most often when an SFR can be either selection-based or optional. Such SFRs should have status="sel-based" and the dependency is used to indicate that it is also optional. 
 
