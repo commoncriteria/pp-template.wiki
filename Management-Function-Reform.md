@@ -18,6 +18,8 @@ In PPs, Roles should be defined and presented in the Introduction using the ```<
 	This section defines the roles of users with respect to managagement of the TOE. These roles are described here and are  
 	specified in FMT_SMR.1.
 	<roles>
+                <!-- Name would be used to refer to the Role anywhere in the document -->
+                <!-- short would be used at the top of a column in the MF table -->
 		<role name="R.USER" display-name="User" short="User">
 			<description>
 				A user of the device who does not need additional credentials beyond those for using the device.
@@ -127,7 +129,9 @@ Not worried yet about the display of this mess, but it should probably be either
 
 ### MOF
 
+This requirement is about the mapping of Roles to Functions. In our environment, maybe this part of the construct should simply define the actions that can be taken e.g., enable, disable, modify the behavior of, invoke). 
 ??????
 
-
+### MF Tables
+I'm thinking .... ugh
 
