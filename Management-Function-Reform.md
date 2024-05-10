@@ -79,5 +79,55 @@ In FMT_SMR.1, the PP Author should refer to the roles by their R.BLAH names in F
 
 ### Management Functions
 
+Thinking about defining management functions in an XML element called ```<mgmt-func-list>```, which is just a list of these:
+
+```
+	<!-- 36 -->
+        <mgmt-func-def name="M.MDF36">     <!-- Name probably should be mandatory, even if not used -->
+
+
+                <!-- Dependency: this MF depends on inclusion of an SFR 
+                     Could also be a selection, use-case, feature, maybe platform.
+                     Or <depends><optional/><depends> if truly optional
+                     <depends/> if mandatory 
+                     If omitted, it's mandatory -->
+		<depends on-incl="fta-tab-1"/>   
+      
+                <!-- Text of the MF -->
+                <text>                            
+                    configure the unlock banner 
+                </text>
+
+                <!-- The Mapping of Roles to this MF: No idea how to do this -->
+                <!-- The ?????? stuff will probably be defined in FMT_MOF. So, it probably
+                     will need to refer to the kinds of actions that the Roles are allowed to perform 
+                     with respect to the MFs. Keep in mind these could be optional or dependent on 
+                     something, and at a per-Role/Action level. This is going to be complicated. -->
+                <mof role="R.ADMIN"> ??????? </mof>
+                <mof role="R.USER"> ??????? </mof>
+
+                <!-- App Note should describe selections within the MF if any, and describe the dependencies, if any. -->
+		<app-note>
+		      Function M.UNLOCK_BANNER must be included in the selection if FTA_TAB.1 is included in the ST.
+		</app-note>
+
+                <!-- MF-specific EAs -->
+ 	        <aactivity>
+                    <TSS>
+                       The evaluator shall verify that the TSS describes any restrictions in banner
+                       settings (e.g., character limitations).
+		    </TSS>
+                    <Tests>
+		       The test of this function is performed in conjunction with FTA_TAB.1.
+		    </Tests>
+                </aactivity>
+	    </mgmt-func-def>
+```
+Not worried yet about the display of this mess, but it should probably be either the bulleted/selection-style or the table-style.
+
+# MOF
+
+??????
+
 
 
