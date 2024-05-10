@@ -5,6 +5,10 @@ These appear in FMT_SMR.1, FMT_SMF.1, and FMT_MOF.1, respectively.
 
 The strategy is to standardize the way these pieces are defined, and allow some flexibility in the way they are displayed by separating the specification from he presentation.
 
+Ideally, the specification of the Roles, Functions, and Mappings would be independent from the presentation, but that could be difficult.
+
+In any case, the priority is to define the XML constructs to include all the information necessary to automate and display a PP's management functions, and do it in a way that works for all the PPs. Then we'll worry about display.
+
 ### Roles
 
 In PPs, Roles should be defined and presented in the Introduction using the ```<roles>``` tag.
