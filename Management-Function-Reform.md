@@ -132,6 +132,34 @@ Not worried yet about the display of this mess, but it should probably be either
 This requirement is about the mapping of Roles to Functions. In our environment, maybe this part of the construct should simply define the actions that can be taken e.g., enable, disable, modify the behavior of, invoke). 
 ??????
 
-### MF Tables
-I'm thinking .... ugh
+FMT_MOF.1.1
+The TSF shall restrict the ability to [selection: determine the behaviour of, disable, enable,
+modify the behaviour of] the functions [assignment: list of functions] to [assignment: the
+authorized identified roles].
 
+### MF Tables
+This is a start, but it is not enough.
+
+``` 
+   ?????
+   <mof-def title="enable" abbr="E">Enable the function.</mof-def>
+   <mof-def title="disable" abbr="D">Disable the function.</mof-def>
+   <mof-def title="determine the behaviour of" abbr="B">Determine the behavior of the function.</mof-def>
+   <mof-def title="modify the behaviour of" abbr="M">Modify the behavior of the function.</mof-def>
+
+   <mof-def title="Invoke" abbr="I">Invoke the function.</mof-def>
+
+```
+
+Maybe it makes more sense to put the full mapping in here as opposed to in the ```<mof>``` element in the ```<mgmt-func-def>```
+
+```
+  ?????
+  <mof-def val="M" title="Mandatory"><depends/></mof-def>
+  <mof-def val="O" title="Optional"><depends>optional/></depends></mof-def>
+  <mof-def val="C" title="Conditional"><depends on="wbatever"/></mof-def>
+
+
+  <mof role="R.ADMIN" func="M.MDF03">M
+
+```
