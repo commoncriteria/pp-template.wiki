@@ -130,36 +130,54 @@ Not worried yet about the display of this mess, but it should probably be either
 ### MOF
 
 This requirement is about the mapping of Roles to Functions. In our environment, maybe this part of the construct should simply define the actions that can be taken e.g., enable, disable, modify the behavior of, invoke). 
-??????
 
+```
 FMT_MOF.1.1
 The TSF shall restrict the ability to [selection: determine the behaviour of, disable, enable,
 modify the behaviour of] the functions [assignment: list of functions] to [assignment: the
 authorized identified roles].
+```
 
-### MF Tables
-This is a start, but it is not enough.
+Certainly, the XML should be at least able to represent the CC version of MOF. So, it needs to define a set of actions, and be able to map the actions to Roles and Functions.
 
+```
+  <mof-action-def title="B">determine the behavior of</mof-action-def>
+  <mof-action-def title="D">disable</mof-action-def>
+  <mof-action-def title="E">enable</mof-action-def>
+  <mof-action-def title="M">modify t he behavior of</mof-action-def>
 ``` 
-   ?????
-   <mof-def title="enable" abbr="E">Enable the function.</mof-def>
-   <mof-def title="disable" abbr="D">Disable the function.</mof-def>
-   <mof-def title="determine the behaviour of" abbr="B">Determine the behavior of the function.</mof-def>
-   <mof-def title="modify the behaviour of" abbr="M">Modify the behavior of the function.</mof-def>
 
-   <mof-def title="Invoke" abbr="I">Invoke the function.</mof-def>
+MDF actions could be:
+```
+  <mof-action-def title="M">perform the management function</mof-action-def>
+  <mof-action-def title="O">optionally perform the management function</mof-action-def>
+  <mof-action-def title="C">conditionally perform the management function</mof-action-def>
+  <mof-action-def title="X">may not perform the management function</mof-action-def>
 
 ```
 
-Maybe it makes more sense to put the full mapping in here as opposed to in the ```<mof>``` element in the ```<mgmt-func-def>```
+And then an actual mapping might look something like this:
+```
+  <mof role="R.ADMIN" func="M.MDF03" action="M"/>
+  <mof role="R.USER" func="M.MDF03" action="O"><depends><optional/><depends></mof>
+
+  <mof role="R.ADMIN" func="M.MDF04" action="O"><depends><optional/></depends></mof>
+
+  <mof role="R.ADMIN" func="M.MDF06" action="C">
+     <depends on-sel="sel-blah"/>
+  </mof>
 
 ```
-  ?????
-  <mof-def val="M" title="Mandatory"><depends/></mof-def>
-  <mof-def val="O" title="Optional"><depends>optional/></depends></mof-def>
-  <mof-def val="C" title="Conditional"><depends on="wbatever"/></mof-def>
+
+The MFs can be displayed either a bulleted list in FMT_SMF (with selections or assignments) or as a table.
+
+It should be a table if it's complicated and FMT.SMF should point to the management function table. If the ST Author is allowed to make up more MFs that should be in the requirement and not in the table. The MFT really could be dropped anywhere, but I expect it will be in FMT_SMF.
+
+Column 1: The MF ID (M.MDF01 or whatever)
+Column 2: Description of the MF
+Column 3: Conditions under which the MF is implemented. Mandatory, Optional, Conditional. If conditional, the condition can be right there or it can be listed in the AppNote (which should be right under each function). 
+The rest of the columns: One for each Role as defined in SMR. Each entry is the corresponding action as defined in MOF. 
+If the action is conditional, it has to be indicated somehow. Maybe with a footnote in the AppNote.
 
 
-  <mof role="R.ADMIN" func="M.MDF03">M
 
-```
