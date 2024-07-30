@@ -173,11 +173,12 @@ The MFs can be displayed either a bulleted list in FMT_SMF (with selections or a
 
 It should be a table if it's complicated and FMT.SMF should point to the management function table. If the ST Author is allowed to make up more MFs that should be in the requirement and not in the table. The MFT really could be dropped anywhere, but I expect it will be in FMT_SMF.
 
+```
 Column 1: The MF ID (M.MDF01 or whatever)
 Column 2: Description of the MF
 Column 3: Conditions under which the MF is implemented. Mandatory, Optional, Conditional. If conditional, the condition can be right there or it can be listed in the AppNote (which should be right under each function). 
 The rest of the columns: One for each Role as defined in SMR. Each entry is the corresponding action as defined in MOF. 
 If the action is conditional, it has to be indicated somehow. Maybe with a footnote in the AppNote.
-
+```
 
 
