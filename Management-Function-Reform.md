@@ -3,6 +3,18 @@ Management functions generally have three interrelated pieces: Roles, Functions,
 
 These appear in FMT_SMR.1, FMT_SMF.1, and FMT_MOF.1, respectively.
 
+In addition, each management function can have an AppNote, an EA, and dependencies.
+
+So, the XML for management functions must support:
+* An ID for the management function (e.g. M.RADIO)
+* XML that defines the management function
+* An AppNote of arbitrary text
+* An evaluation activity
+* dependencies for the MF (e.g. the MF is only active if a selection is made or in certain use cases)
+* Roles that can perform actions relating to the MF
+* The actions that can be performed on the MF
+* The mapping of actions to Roles
+
 The strategy is to standardize the way these pieces are defined, and allow some flexibility in the way they are displayed by separating the specification from he presentation.
 
 Ideally, the specification of the Roles, Functions, and Mappings would be independent from the presentation, but that could be difficult.
