@@ -1,3 +1,6 @@
+## 19 July 2024
+* Updated boilerplate.xml to fix typo (mbdowne).
+
 ## 30 April 2024
 ### Additional attribute for ```<selectables>```
 * Allow _choose-one-of_ attribute on ```<selectables>``` to mean the same thing as _onlyone_, that is, **[selection, choose one of...]**.
