@@ -32,7 +32,7 @@ Eventually, the _cc-version_ attribute here will replace the ```uses-cc2022``` p
 
 The _cc-approach_ attribute indicates whether the document is using the standard approach or the Direct Rationale approach. Direct Rationale is not yet supported by transforms, but this will be how a document is specified to use Direct Rationale.
 
-The _display_ attribute can be set to "no" to indicate that the Conformance Claims section should not be auto-generated from the contents of the ```<CClainsInfo>``` tag.
+The _display_ attribute can be set to "no" to indicate that the Conformance Claims section should not be auto-generated from the contents of the ```<CClaimsInfo>``` tag.
 
 ### Conformance Claims
 ```xml
