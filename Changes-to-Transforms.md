@@ -1,3 +1,7 @@
+## 9 August 2024
+* Removed links from ```<componentid>``` tags of ```<componentsneeded>``` elements in FPs.
+* Added ECD elements to Package schema for ```<f-components>```. So FPs with ECD elements will now validate. 
+
 ## 19 July 2024
 * Updated boilerplate.xml to fix typo (mbdowne).
 
