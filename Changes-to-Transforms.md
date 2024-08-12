@@ -1,3 +1,6 @@
+## 12 August 2024
+* Changed Module SD generation to use ```<base-pp>``` attributes. This should also fix a problem with section numbering in Module's SDs. 
+
 ## 9 August 2024
 * Removed links from ```<componentid>``` tags of ```<componentsneeded>``` elements in FPs. These are references to SFRs in other documents, so they should not be links.
 * Added ECD elements to Package schema for ```<f-components>```. You could add ECD information to these SFRs, but they would fail validation. Now they will validate.
