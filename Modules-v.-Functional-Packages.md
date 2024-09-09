@@ -16,6 +16,12 @@ Currently there is no way to declare that certain selections (or XML ids) are ex
 
 Suitable for things like protocols that are used by many PPs and can be dropped in. e.g. SSH, TLS, X509.
 
+Can FPs be imported in part> Or only as a whole? Only as a whole. Can there be use cases in a package? 
+
+How do you select only one SFR from a Package?
+
+All SFRs in the Package would have to be optional or conditional. But an SFR in a Package cannot be dependent on a selection in a PP. Could it be part of a use case? I guess, but not a use case in the PP. Only in the Package. I think the way to do this is to have the base PP invoke a use case from the package. The use case contains the requirements needed by the PP.
+
 ### Summary
 You can reference FPs from PPs, Modules, and other FPs. You may not reference a PP or Module from an FP. 
 
