@@ -1,4 +1,4 @@
-Updated 14 May 2024
+Updated 9 September 2024
 
 The Included Packages section specifies the Functional Packages that may be claimed in an evaluation against this PP or PP-Module. 
 
@@ -14,7 +14,7 @@ Each ```<include-pkg>``` element specifies each package, and the location of the
       <url>https://github.com/commoncriteria/ssh</url>  # location of the github repo for the package
       <branch>release-1.0</branch>                      # name of the github branch for the proper version of the package
     </git>
-    <url>https://www.niap-ccevs.org/Profile/Info.cfm?PPID=459&amp;id=459</url>   # path to the package on the NIAP website
+    <url>https://www.niap-ccevs.org/protectionprofiles/459</url>   # path to the package folder on the NIAP website
     <depends on-sel="sel_all_ssh"/>                     # selection(s) within this document on which inclusion depends
   </include-pkg>
   
@@ -23,7 +23,7 @@ Each ```<include-pkg>``` element specifies each package, and the location of the
       <url>https://github.com/commoncriteria/tls</url>
       <branch>release-2.0</branch>
     </git>
-    <url>https://www.niap-ccevs.org/Profile/Info.cfm?PPID=439&amp;id=439</url>
+    <url>https://www.niap-ccevs.org/protectionprofiles/465</url>
     <depends on-sel="sel_all_tls" on-also="sel_all_dtls"/>
   </include-pkg>
 ```
