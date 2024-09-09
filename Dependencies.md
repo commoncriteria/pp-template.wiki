@@ -1,4 +1,4 @@
-Updated 7 May 2024
+Updated 9 September 2024
 
 The XML ```<depends>``` element is used to indicate to whether the text represented by the next higher level XML element should be included in the Security Target. It is most often used in ```<f-component>``` elements to indicate whether an SFR should be included in the ST.
 
@@ -79,10 +79,10 @@ You can expect that this construct will be used more in the future to better aut
 
 ### Dependencies on External Documents
 
-In theory, dependencies can point at selections in other documents. For example,
+Dependencies can point at selections in other documents. For example,
 ```xml
      <depends on="sel-aes-cbc-128">
         <external-doc ref="pkg-tls"/>
      </depends>
 ```
-would create a dependency on the selection with id="sel-aes-cbc-128" in the TLS package as defined in the ```<include-pkg>``` section. But I am skeptical as to whether this currently works. Certainly it should. If it doesn't, then someday it will.
+would create a dependency on the selection with id="sel-aes-cbc-128" in the TLS package as defined in the ```<include-pkg>``` section.
