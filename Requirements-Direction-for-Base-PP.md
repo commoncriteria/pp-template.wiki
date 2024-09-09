@@ -1,4 +1,4 @@
-Updated 11 March 2024
+Updated 9 September 2024
 
 PP-Modules must declare at least one Base PP for them to be in a configuration with. For some reason, this is called a "Security Functional Requirements Direction." The structure in XML is as follows:
 
@@ -30,7 +30,7 @@ Base PPs are declared using the ```<base-pp>``` element. The published documents
       </git>
 
       # URL of Base PP on the NIAP website
-      <url>https://www.niap-ccevs.org/Profile/Info.cfm?PPID=417&amp;id=417</url>
+      <url>https://www.niap-ccevs.org/protectionprofiles/468</url>
 ```
 
 ### Security Functional Requirements Direction
