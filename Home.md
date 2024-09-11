@@ -9,6 +9,7 @@ Welcome to the PP Developers Wiki.
 * [Structure of a PP-Module in XML](https://github.com/commoncriteria/pp-template/wiki/Structure-of-a-PP%E2%80%90Module)
 * Structure of a PP-Configuration in XML
 * Structure of an Assurance Package in XML
+* Structure of an SFR Catalog in XML
 
 # Common Issues
 * [Classifying SFRs as Mandatory, Selection-based, etc.](https://github.com/commoncriteria/pp-template/wiki/Classifying-SFRs-as-Mandatory,-Selection%E2%80%90based,-etc.)
