@@ -123,7 +123,7 @@ This section automatically generates some boilerplate text as well.
 This is an optional section to be used if the requirement document uses a published Evaluation Methods document for some or 
 all of its evaluation activities. 
 ```
-   <cc-eval-methods">
+   <cc-eval-methods>
 	<EM-cc-ref>Name of document</EM-cc-ref>
                          .
                          .
