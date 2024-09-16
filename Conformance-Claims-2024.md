@@ -1,6 +1,6 @@
-Updated 9 September 2024
+Updated 16 September 2024
 
-The Conformance Claims section of most documents should be mostly boilerplate text. There is a new XML construct that automatically generates a Conformance Claims section based on information provided by the PP Author in the ```<CClaimsInfo>``` element. This construct is mandatory for Direct Rationale documents, and will soon be mandatory for CC:2022 documents. 
+The Conformance Claims section of most documents should be mostly boilerplate text. There is a new XML construct that automatically generates a Conformance Claims section based on information provided by the PP Author in the ```<CClaimsInfo>``` element. This construct is mandatory for CC:2022 documents.
 
 Currently, the schema and transforms support either the old way or this new way, or both!
 
@@ -9,7 +9,7 @@ For the old ways, and for more detail on specific aspects of Conformance Claims,
 * [Conformance Claims Section for PP-Modules: ](https://github.com/commoncriteria/pp-template/wiki/Conformance-Claims-for-PP%E2%80%90Modules)
 * [Conformance Claims Section for FPs: ](https://github.com/commoncriteria/pp-template/wiki/Conformance-Claims-for-Functional-Packages)
 
-## The New Way
+## The New Way (Mandatory for CC:2022 documents)
 ### Declaring the Conformance Claims section
 The Conformance Claims section should defined using the ```<section>``` element:
 ```xml
