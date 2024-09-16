@@ -1,5 +1,5 @@
 ## 16 September 2024
-* Deprecated and removed the ```<using-cc2022>``` preference from the schema and transforms. Instead, requirements documents must specify CC:2022 from within the ```<CClaimsInfo>```. See  
+* Deprecated and removed the ```<using-cc2022>``` preference from the schema and transforms. Instead, requirements documents must specify CC:2022 from within the ```<CClaimsInfo>```. See [Conformance Claims](https://github.com/commoncriteria/pp-template/wiki/Conformance-Claims-2024).
 
 ## 12 August 2024
 * Changed Module SD generation to use ```<base-pp>``` attributes. This should also fix problems with the names and section numbers for Module's SDs (not tested).
