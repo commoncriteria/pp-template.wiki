@@ -9,7 +9,34 @@ There are some shortcomings to the management function table. Namely, there is n
 
 This is currently under consideration.
 
-
+```xml
+	<management-function id="mf-determine-update-failure-action">	
+		<depends on-sfr="sel-tud2-admin-det"/>
+		<depends on-sfr="sfr-fpt-tud-ext-3"/>							
+		<text>
+			Ability to determine the action to take on update failure.
+		</text>
+		<O ref="A">
+			<depends on-sel="sel-tud2-admin-det"/>
+			<depends on-sel="sel-tud3-admin-det"/> 
+		</O>
+		<O ref="U">
+			<depends on-sel="sel-tud2-user-det"/>
+			<depends on-sel="sel-tud3-user-det"/>
+		</O>
+                <app-note>
+			This Function must be claimed if FPT_TUD_EXT.2 or FPT_TUD_EXT.3 are claimed in 
+			the ST.<h:p/>
+			The Administrator Option must be selected if "<h:i>by express determination of an [Administrator]</h:i>" 
+			is selected in FPT_TUD_EXT.2.5 or FPT_TUD_EXT.3.4. <h:p/>
+			The User Option must be selected if "<h:i>by express determination of an [User]</h:i>" 
+			is selected in FPT_TUD_EXT.2.5 or FPT_TUD_EXT.3.4.
+		</app-note>
+                <aactivity>
+                        blah blah blah 
+                </aactivity>
+	</management-function>
+```
 
 
 
