@@ -1,4 +1,19 @@
-## Ideas for Reform
+## Quick and Easy Reforms
+After considerable study, given the wide variety of ways for presenting management functions, it seems to be too difficult to expressly map the functions to SFRs the way it is done for audit events. So, we have fallen back on one of two implementations for management functions, at the discretion of the TC.
+
+* Use the ```<management-function-set>``` construct and display the management functions in a table. or
+* Do whatever you want, but don't use a table.
+
+### Updates to the Management Function Table
+There are some shortcomings to the management function table. Namely, there is no way to express that management functions are conditional, and there is no way to express that the application of roles to management function is conditional.
+
+This is currently under consideration.
+
+
+
+
+
+## Ideas for Further Reform
 Management functions generally have three interrelated pieces: Roles, Functions, and a Permissions Mapping. 
 
 These appear in FMT_SMR.1, FMT_SMF.1, and FMT_MOF.1, respectively.
