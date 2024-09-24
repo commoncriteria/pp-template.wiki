@@ -86,6 +86,14 @@ The column assignments are little more complicated.
 ```
 The above means that the column with _cid_="I" gets the value "M." The column with _cid_="U" gets the value "NA." And so on.
 
+The following status marker tags are defined:
+```
+     O - Optional/Conditional/Selection-based
+     M - Mandatory
+     NA - Not applicable
+     X - Not permitted
+```
+
 The ```<O>``` tag may have one or more associated dependencies. These are required, for example, when an Admin must exercise the management function based on a selection.
 ```xml
          <O ref="A">
