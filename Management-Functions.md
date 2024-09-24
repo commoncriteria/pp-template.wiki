@@ -1,6 +1,6 @@
-5 January 2024
+Updated 24 September 2024
 
-Management functions, like Audit Events, are associated with SFRs. But NIAP PPs do not enforce this association. In the future, management functions will be specified with their SFRs, but for the time being, management functions are defined in a Management Functions Table. This is generally placed in one of the FMT-class SFRs, such as FMT_SMF or FMT_MOF. It probably should be in FMT_SMR.
+Management functions, like Audit Events, are associated with SFRs. But NIAP PPs do not enforce this association. Management Functions may be expressed as plain text or a list of selections. The most complicated PPs generally express management functions in a Management Function Table.
 
 ### The Management Function Table
 In the XML, the SFR that includes the management function table should look something like this:
@@ -28,9 +28,11 @@ The above XML produces a table that looks like this (the first management functi
 
 ![Example of a Management Function Table](https://github.com/commoncriteria/pp-template/blob/master/wiki-images/MgmtFuncTable.bmp)
 
-The ```<management-function>``` tag defines the columns and column headings. The columns can really be for anything, but generally indicate whether implementation of the management function is mandatory or optional, and what entities are permitted or required to be able to exercise the function.
+The ```<management-function-set>``` tag defines the columns and column headings. The columns can really be for anything, but generally indicate whether implementation of the management function is mandatory or optional, and what entities are permitted or required to be able to exercise the function.
 
 The _default_ attribute indicates the value for columns that are not specified within the individual ```<management-function>``` elements.
+
+There is also a _notes-in-table_ attribute. When set to _yes_, this attribute indicates that management-function-specific app-notes are presented as a column in the table. By default, app-notes appear after the table.
 
 The ```<manager>``` tag is used to define the columns and assign identifiers for each column. These are used in the ```<management-function>``` tags to set the values for each column. See below. 
 
@@ -72,6 +74,10 @@ Each management function is represented in XML by a ```<management-function>``` 
 	 </aactivity>
       </management-function>
 ```
+The ```<management-function>``` tag may be followed immediately by one or more ```<depends>``` tags to indicate conditions under which the management function should be claimed. For example, a management function could be dependent on an SFR being claimed, or a selection elsewhere in the document. If there is no ```<depends>``` tag for a management function, it is assumed to be mandatory. If claiming of the function is at the discretion of the ST Author, then the ```<depends><optional/></depends>``` construct should be used.
+
+These dependencies should be manually documented in the app-notes for the affected management functions. 
+
 The ```<text>``` element is straightforward. 
 
 The column assignments are little more complicated. 
@@ -80,12 +86,16 @@ The column assignments are little more complicated.
 ```
 The above means that the column with _cid_="I" gets the value "M." The column with _cid_="U" gets the value "NA." And so on.
 
-The contents of the ```<app-note>``` elements for each management function are displayed after the Management Function Table. It is important to reference the Function Number of the Management Function in the AppNote so that readers know to which Function the AppNote refers. 
+The ```<O>``` tag may have one or more associated dependencies. These are required, for example, when an Admin must exercise the management function based on a selection.
+```xml
+         <O ref="A">
+            <depends on-sel="sel-admin-rules"/>
+         </O>
+```
+These dependencies should be manually documented in the app-notes for the affected management functions. 
 
-For more on Evaluation Activities, see Evaluation Activities.
+The contents of the ```<app-note>``` elements for each management function are displayed after the Management Function Table unless otherwise indicted by the _notes-in-table_ attribute of the ```<management-function-set>``` tag. It is important to reference the Function Number of the Management Function in each AppNote so that readers know to which Function the AppNote refers. 
 
-### The Future of Management Functions
-In the future, Management Functions will be defined within their associated SFRs and the Management Function Table will be auto-generated from this information. 
 
-In the even nearer future, Management Functions will have dependencies to enforce their inclusion in the ST based on selections or inclusion of SFRs.
+
 
