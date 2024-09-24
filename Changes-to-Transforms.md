@@ -16,6 +16,8 @@ Currently, these dependencies must be manually documented in the app-notes.
 ```
 Likewise, these dependencies should be documented in the app-notes.
 
+For more on these changes, see [Management Functions](https://github.com/commoncriteria/pp-template/wiki/Management-Functions).
+
 
 ## 16 September 2024
 * Deprecated and removed the ```<using-cc2022>``` preference from the schema and transforms. Instead, requirements documents must specify CC:2022 from within the ```<CClaimsInfo>```. See [Conformance Claims](https://github.com/commoncriteria/pp-template/wiki/Conformance-Claims-2024).
