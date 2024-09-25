@@ -23,7 +23,7 @@ If there is no dependency, the role-to-function mapping is assumed to be optiona
 
 All dependencies should be documented in the app-notes.
 
-For more on these changes, see [Management Functions](https://github.com/commoncriteria/pp-template/wiki/Management-Functions).
+For more on these changes, see [Management Functions](https://github.com/commoncriteria/pp-template/wiki/Management-Functions) and [Management Function Reform](https://github.com/commoncriteria/pp-template/wiki/Management-Function-Reform).
 
 
 ## 16 September 2024
