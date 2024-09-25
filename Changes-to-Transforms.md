@@ -1,5 +1,4 @@
-## 24 September 2024
-* Updated the schema to allow HTML elements to appear in ```<comment>``` tags. This eliminates annoying validation errors in these debugging elements.
+## 25 September 2024
 ### Changes to Management Function Tables
 #### New Attribute to ```<management-function-set>```
 Added a new attribute ```notes-in-table``` to the ```<management-function-set>``` tag. Setting this attribute to ```"yes"``` indicates that the contents of all the ```<app-note>``` tags for each ```<management-function>``` should appear in a column in the table versus at the end of the management functions. By default, management function app-notes appear after all the management functions.
@@ -29,6 +28,8 @@ All dependencies should be documented in the app-notes.
 
 For more on these changes, see [Management Functions](https://github.com/commoncriteria/pp-template/wiki/Management-Functions) and [Management Function Reform](https://github.com/commoncriteria/pp-template/wiki/Management-Function-Reform).
 
+## 24 September 2024
+* Updated the schema to allow HTML elements to appear in ```<comment>``` tags. This eliminates annoying validation errors in these debugging elements.
 
 ## 16 September 2024
 * Deprecated and removed the ```<using-cc2022>``` preference from the schema and transforms. Instead, requirements documents must specify CC:2022 from within the ```<CClaimsInfo>```. See [Conformance Claims](https://github.com/commoncriteria/pp-template/wiki/Conformance-Claims-2024).
