@@ -5,7 +5,7 @@ There will be a new tag ```<eactivity>``` to replace the current ```<aactivity>`
 Also, EAs will located at the component level, rather than the current element level. They will be mandatory at the component level and optional at the element level. And also optional for management functions.
 
 ```xml
-     <eactivity>
+     <eactivity id="ea-sfr-fcs-cop-1-aescbc">
         (optional)<words>Introductory words.</words>
         <choice>
              <no-EAs>Statement that there are no EAs for this component/element/management function.</no-EAs>
