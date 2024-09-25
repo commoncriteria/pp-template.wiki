@@ -1,4 +1,4 @@
-Updated 24 September 2024
+Updated 25 September 2024
 
 Management functions, like Audit Events, are associated with SFRs. But NIAP PPs do not enforce this association. Management Functions may be expressed as plain text or a list of selections. The most complicated PPs generally express management functions in a Management Function Table.
 
@@ -76,7 +76,36 @@ Each management function is represented in XML by a ```<management-function>``` 
 ```
 The ```<management-function>``` tag may be followed immediately by one or more ```<depends>``` tags to indicate conditions under which the management function should be claimed. For example, a management function could be dependent on an SFR being claimed, or a selection elsewhere in the document. If there is no ```<depends>``` tag for a management function, it is assumed to be mandatory. If claiming of the function is at the discretion of the ST Author, then the ```<depends><optional/></depends>``` construct should be used.
 
-These dependencies should be manually documented in the app-notes for the affected management functions. 
+All dependencies should be documented in the app-notes for the affected management functions. There is no automated documentation yet for these dependencies.
+
+```xml
+	<management-function id="mf-determine-update-failure-action">	
+		<depends on-sfr="sel-tud2-admin-det"/>
+		<depends on-sfr="sfr-fpt-tud-ext-3"/>							
+		<text>
+			Ability to determine the action to take on update failure.
+		</text>
+		<O ref="A">
+			<depends on-sel="sel-tud2-admin-det"/>
+			<depends on-sel="sel-tud3-admin-det"/> 
+		</O>
+		<O ref="U">
+			<depends on-sel="sel-tud2-user-det"/>
+			<depends on-sel="sel-tud3-user-det"/>
+		</O>
+                <app-note>
+			This Function must be claimed if FPT_TUD_EXT.2 or FPT_TUD_EXT.3 are claimed in 
+			the ST.<h:p/>
+			The Administrator Option must be selected if "<h:i>by express determination of an [Administrator]</h:i>" 
+			is selected in FPT_TUD_EXT.2.5 or FPT_TUD_EXT.3.4. <h:p/>
+			The User Option must be selected if "<h:i>by express determination of an [User]</h:i>" 
+			is selected in FPT_TUD_EXT.2.5 or FPT_TUD_EXT.3.4.
+		</app-note>
+                <aactivity>
+                        blah blah blah 
+                </aactivity>
+	</management-function>
+```
 
 The ```<text>``` element is straightforward. 
 
@@ -94,16 +123,15 @@ The following status marker tags are defined:
      X - Not permitted
 ```
 
-The ```<O>``` tag may have one or more associated dependencies. These are required, for example, when an Admin must exercise the management function based on a selection.
+The ```<O>``` tag may have one or more associated dependencies (see the above example). These are required, for example, when an Admin must exercise the management function based on a selection.
 ```xml
          <O ref="A">
             <depends on-sel="sel-admin-rules"/>
          </O>
 ```
-These dependencies should be manually documented in the app-notes for the affected management functions. 
+There is no need to specify ```<depends><optional/></depends>``` to indicate that the role-to-function mapping is at the discretion of the ST Author. The ```<O>``` tag already indicates that the mapping is optional by default. 
+
+All dependencies should be documented in the app-notes for the affected management functions. 
 
 The contents of the ```<app-note>``` elements for each management function are displayed after the Management Function Table unless otherwise indicted by the _notes-in-table_ attribute of the ```<management-function-set>``` tag. It is important to reference the Function Number of the Management Function in each AppNote so that readers know to which Function the AppNote refers. 
-
-
-
 
