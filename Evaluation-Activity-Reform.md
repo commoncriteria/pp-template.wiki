@@ -1,12 +1,34 @@
-# TSS
+I propose a new structure for Evaluation Activities. The purpose of the change is to impose more rigor and structure on testing through enforcement of a tighter schema.
+
+There will be a new tag ```<eactivity>``` to replace the current ```<aactivity>``` tag. This way both tags could co-exist. 
+
+```xml
+     <eactivity>
+        (optional)<words>Introductory words.</words>
+        <choice>
+             <no-EAs>Statement that there are no EAs for this component/element/management function.</no-EAs>
+             <group>
+                 <TSS/>
+                 (optional)<KMD/>
+                 <Guidance/>
+                 <Tests/>    
+             </group>
+        </choice>
+      </eactivity>
+```
 
 
-# KMD
-
-# Guidance (AGD)
 
 
-# Tests
+## TSS
+
+
+## KMD
+
+## Guidance (AGD)
+
+
+## Tests
 
 
 
