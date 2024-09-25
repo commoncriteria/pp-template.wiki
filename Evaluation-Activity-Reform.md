@@ -1,6 +1,8 @@
 I propose a new structure for Evaluation Activities. The purpose of the change is to impose more rigor and structure on testing through enforcement of a tighter schema.
 
-There will be a new tag ```<eactivity>``` to replace the current ```<aactivity>``` tag. This way both tags could co-exist. 
+There will be a new tag ```<eactivity>``` to replace the current ```<aactivity>``` tag. This way both tags could co-exist if necessary.
+
+Also, EAs will located at the component level, rather than the current element level. They will be mandatory at the component level and optional at the element level. And also optional for management functions.
 
 ```xml
      <eactivity>
