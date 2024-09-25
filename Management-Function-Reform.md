@@ -5,9 +5,9 @@ After considerable study, given the wide variety of ways for presenting manageme
 * Do whatever you want, but don't use a table.
 
 ### Updates to the Management Function Table
-There are some shortcomings to the management function table. Namely, there is no way to express that management functions are conditional, and there is no way to express that the application of roles to management function is conditional.
+There are some shortcomings to the original management function table. Namely, there is no way to express that management functions are conditional, and there is no way to express that the application of roles to management function is conditional.
 
-This is currently under consideration.
+The following 
 
 ```xml
 	<management-function id="mf-determine-update-failure-action">	
