@@ -7,7 +7,11 @@ After considerable study, given the wide variety of ways for presenting manageme
 ### Updates to the Management Function Table
 There are some shortcomings to the original management function table. Namely, there is no way to express that management functions are conditional, and there is no way to express that the application of roles to management function is conditional.
 
-The following 
+The management function table construct now supports use of the ```<depends>``` tag to indicate the conditions under which a management function is claimed, and the conditions under which a role is required to support a management function.
+
+If no dependency is specified on a management function, the function will be treated as Mandatory by automation tools. If the Function should be treated as optional, then the dependency should be specified as ```<depends><optional/></depends>```.
+
+The ```<O>``` tags may also include dependencies if the requirement that a particular role perform a particular function depends on some condition. If the role to function mapping depends on the discretion of the ST Author, then either the ```<depends><optional/></depends>``` may be specified, or no dependency may be specified. In this case, the default behavior is that the behavior is optional.
 
 ```xml
 	<management-function id="mf-determine-update-failure-action">	
