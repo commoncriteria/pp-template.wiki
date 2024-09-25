@@ -7,14 +7,21 @@
          <management-function id="mf-sample">
              <depends on-sfr="sfr-sample"/>
 ```
-Currently, these dependencies must be manually documented in the app-notes. 
+Management functions that are implemented at the discretion of the ST Author must use this construct. The Function is assumed to be Mandatory if there is no dependency. 
+```xml
+         <management-function id="mf-sample">
+             <depends><optional/></depends>
+```
+
 * Role assignments for the ```<O>``` tag may now have dependencies. E.g.
 ```xml
          <O ref="A">
              <depends on-sel="sel-admin-priv-exists"/>
          </O>
 ```
-Likewise, these dependencies should be documented in the app-notes.
+If there is no dependency, the role-to-function mapping is assumed to be optional at the discretion of the ST Author.
+
+All dependencies should be documented in the app-notes.
 
 For more on these changes, see [Management Functions](https://github.com/commoncriteria/pp-template/wiki/Management-Functions).
 
