@@ -2,10 +2,10 @@
 * Updated the schema to allow HTML elements to appear in ```<comment>``` tags. This eliminates annoying validation errors in these debugging elements.
 ### Changes to Management Function Tables
 #### New Attribute to ```<management-function-set>```
-* Added a new attribute ```notes-in-table``` to the ```<management-function-set>``` tag. Setting this attribute to ```"yes"``` indicates that the contents of all the ```<app-note>``` tags for each ```<management-function>``` should appear in a column in the table versus at the end of the management functions. By default, management function app-notes appear after all the management functions.
+Added a new attribute ```notes-in-table``` to the ```<management-function-set>``` tag. Setting this attribute to ```"yes"``` indicates that the contents of all the ```<app-note>``` tags for each ```<management-function>``` should appear in a column in the table versus at the end of the management functions. By default, management function app-notes appear after all the management functions.
 
 #### Management functions may now have dependencies. 
-* E.g.
+E.g.
 ```xml
          <management-function id="mf-sample">
              <depends on-sfr="sfr-sample"/>
@@ -17,7 +17,7 @@ Management functions that are implemented at the discretion of the ST Author mus
 ```
 
 #### Role assignments for the ```<O>``` tag may now have dependencies. 
-* E.g.
+E.g.
 ```xml
          <O ref="A">
              <depends on-sel="sel-admin-priv-exists"/>
