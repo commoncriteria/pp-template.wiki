@@ -11,13 +11,27 @@ Also, EAs will located at the component level, rather than the current element l
                     </ea-applies-to-ext></zerOrMore>
         <zerOrMore><ea-depends on-ea="id-ofEA"/></zeroOrMore>
         <choice>
-             <no-EAs>Statement that there are no EAs for this component/element/management function.</no-EAs>
+             <ea-None>Statement that there are no EAs for this component/element/management function.</ea-None>
              <group>
-                 <TSS/>
-                 (optional)<KMD/>
-                 <Guidance/>
-                 <Tests/>    
+                 <ea-TSS/>
+                 <ea-KMD/>(optional)
+                 <ea-Guidance/>(should this cover test setup?)
+                 <ea-Tests>
+                     <ea-Tests-objective>(optional)
+                     <ea-test>
+                        <test-objective>(optional--but should be here or above)
+                        <ea-input>(format and content of inputs)
+                        <ea-tools>(tools needed)(optional)
+                        <ea-competencies>(optional)
+                        <ea-test-setup>(i necessary)
+                        <ea-steps>
+                        <ea-criteria>(for pass-fail)
+                        <ea-reporting>Content and Format of test evidence</ea-reporting>
+                     </ea-test>
+                     <ea-criteria>(for pass-fail)(optional at this level)
+                 </ea-Tests>
              </group>
+             <rationale>Gonna leave this out</ea-rationale>
         </choice>
       </eactivity>
 ```
