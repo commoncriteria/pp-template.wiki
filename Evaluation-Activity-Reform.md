@@ -13,9 +13,9 @@ Also, EAs will located at the component level, rather than the current element l
         <choice>
              <ea-None>Statement that there are no EAs for this component/element/management function.</ea-None>
              <group>
-                 <ea-TSS/>
-                 <ea-KMD/>(optional)
-                 <ea-Guidance/>(should this cover test setup?)
+                 <ea-TSS>Information about this SFR that isn't already required by a SAR or something</ea-TSS>
+                 <ea-KMD>(optional)Information abut key management. This part of the TSS, but is usually not public</ea-KMD>
+                 <ea-Guidance>aka AGD. Guidance about this SFR that is already not required by a SAR or something.</ea-Guidance> 
                  <ea-Tests>
                      <ea-Tests-objective>(optional)
                      <ea-test>
@@ -59,15 +59,16 @@ If the success of the EA depends on another EA, then reference the other EA here
 
 
 ## TSS
-
+This section is mandatory. If it is empty, the framework outputs something like "There are no additional TSS evaluation activities for this component/element/management function."
 
 ## KMD
+This section is optional. If it is present, but empty, the framework outputs "There are no additional KMD evaluation activities for this component/element/management function."
 
 ## Guidance (AGD)
-
+This section is mandatory. If it is empty, the framework outputs "There are no additional Guidance evaluation activities for this component/element/management function."
 
 ## Tests
-
+This section is mandatory. If it is empty the framework outputs "There are no test activities for this component/element/management function."
 
 
 
