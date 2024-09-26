@@ -5,8 +5,11 @@ There will be a new tag ```<eactivity>``` to replace the current ```<aactivity>`
 Also, EAs will located at the component level, rather than the current element level. They will be mandatory at the component level and optional at the element level. And also optional for management functions.
 
 ```xml
-     <eactivity id="ea-sfr-fcs-cop-1-aescbc">
-        (optional)<words>Introductory words.</words>
+     <eactivity id="ea-cp-fcs-cop-1-aescbc">
+        <ea-objective><words></words></ea-objective>
+        <zeroOrMore><ea-applies-to-ext ref="id-oftarget"><ref to document contianing the target component, element, or management function.
+                    </ea-applies-to-ext></zerOrMore>
+        <zerOrMore><ea-depends on-ea="id-ofEA"/></zeroOrMore>
         <choice>
              <no-EAs>Statement that there are no EAs for this component/element/management function.</no-EAs>
              <group>
@@ -19,7 +22,26 @@ Also, EAs will located at the component level, rather than the current element l
       </eactivity>
 ```
 
+## Identifier
+CC:2022 says, "Evaluation activities shall be uniquely identified within their source document."
 
+It's not clear whether they need a name, but if we give them an id, then at least they can be referenced. I recommend the convention:
+```xml
+      <eactivity id="ea-cp-componentId"> for EAs attached to components (e.g. <eactivity id="ea-cp-fcs-ckm-1-ak">)
+      <eactivity id="ea-el-elementId"> for EAs attached to elements (e.g. <eactivity id="ea-el-fcs-ckm-1-ak-1">)
+      <eactivity id="ea-el-mfId"> for EAs attached to management functions (e.g. <eactivity id="ea-mf-radio-toggle">)
+```
+
+## Objective
+CC:2022 says, "The objective of performing the evaluation activity shall be stated."
+
+It seems like this should be mandatory, but perhaps if it is omitted the framework can generate some boilerplate text such as, this EA (somehow using the Id) is intended to test the TOE's conformance to <Component/Element/Management function>. Although this is pretty lame.
+
+## Links to other entities
+If the EA applies to SFRs or SARs in another document, the relationship should be specified here. For the normal NIAP case in which the EA appears with the SFR, there is no need to do anything. Even if the EAs appear in a separate document, the framework should be able to handle the linkage. So, this would be most useful for Evaluation Methods documents or maybe catalogs.
+
+## Dependencies on other EAs
+If the success of the EA depends on another EA, then reference the other EA here. Not sure what to do with this other than to explicitly note it. I suppose this could be in another document.
 
 
 ## TSS
