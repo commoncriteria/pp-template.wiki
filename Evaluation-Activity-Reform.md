@@ -2,7 +2,7 @@ I propose a new structure for Evaluation Activities. The purpose of the change i
 
 There will be a new tag ```<eactivity>``` to replace the current ```<aactivity>``` tag. This way both tags could co-exist if necessary.
 
-Also, EAs will located at the component level, rather than the current element level. They will be mandatory at the component level and optional at the element level. And also optional for management functions.
+Also, EAs will located at the component level, rather than the current element level. They will be mandatory at the component level and optional at the element level. And also optional for management functions. They probably should be required for rows of "tabularized" SFRs.
 
 ```xml
      <eactivity id="ea-cp-fcs-cop-1-aescbc">
