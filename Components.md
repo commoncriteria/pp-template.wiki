@@ -34,7 +34,9 @@ The _status_ Attribute is poorly named. It's more a type than a status. In PPs, 
 
 If the _status_ attribute is not included, then the SFR status defaults to "mandatory."
 
-The "invisible" status is poorly documented. If all goes well, no one should have to use it. It's purpose it to allow the declaration of f-components that should not appear in the document. For example, if the PP does something that it should not, such as impose audit events on an SFR that is not in the document (from a Package, for example), then the document must include a sham SFR on which to hang the audit-events. The sham SFR must have the _status_ of "invisible" so it does not get copied into the SD or whatever. If everybody plays by the rules, then this should never happen.
+The "invisible" status indicates a sham f-component that should not appear in the PP or SD. There are two primary use cases for "invisible:" 
+* When a PP imposes audit events on an external document, such as a Functional Package. This should not happen, but some PPs do it anyway (the correct way is to define the audit events in the Functional Package). In this case, there needs to be a sham ```<f-component>``` in the PP to attach the audit events to.
+* When a PP includes iterations of Extended Components (e.g. FCS_COP_EXT.1/SKG, FCS_COP_EXT.1/Hash). In this case, the ECD section should not include copies of each iteration, but rather a single entry (e.g. for FCS_COP_EXT.1). One technique for doing this is to create an invisible version of the non-iterated component and include all the ECD information in there. And then exclude all ECD information from the iterated versions. 
 
 In Modules, most Components do not need the _status_ attribute. Their status is determined by the section they are in: ```<man-sfrs>```, ```<opt-sfrs>```, ```<obj-sfrs>```, ```<impl-dep-sfrs>```, or ```<sel-sfrs>```. 
 
