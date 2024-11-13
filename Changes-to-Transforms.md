@@ -49,7 +49,7 @@ For more on these changes, see [Management Functions](https://github.com/commonc
 ### Additional attribute for ```<selectables>```
 * Allow _choose-one-of_ attribute on ```<selectables>``` to mean the same thing as _onlyone_, that is, **[selection, choose one of...]**.
 
-## 28 March 2024
+## 28 March 2024 (updated 13 Nov 2024)
 ### Minor schema updates for validation
 * Allow ```<implements>``` tag almost anywhere that stray text is allowed. In the past, the ```<implements>``` tag could appear only between Appendixes at the end of the document. Now, you can't use it there, but you can use it almost anywhere else. 
 
