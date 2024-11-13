@@ -51,7 +51,9 @@ For more on these changes, see [Management Functions](https://github.com/commonc
 
 ## 28 March 2024
 ### Minor schema updates for validation
-* Allow ```<implements>``` tag almost anywhere 
+* Allow ```<implements>``` tag almost anywhere that stray text is allowed. In the past, the ```<implements>``` tag could appear only between Appendixes at the end of the document. Now, you can't use it there, but you can use it almost anywhere else. 
+
+The ```<implements>``` tag is used to define features that are used as dependencies for implementation-dependent SFRs. The preferred way to define these features is in a section in the Introduction. The old way was to define them in an Appendix. 
 
 ## 15 March 2024
 ### Support for Direct Rationale Documents
