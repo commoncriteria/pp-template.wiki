@@ -37,3 +37,4 @@ Welcome to the PP Developers Wiki.
 # Looking Forward
 * [Management Function Reform](https://github.com/commoncriteria/pp-template/wiki/Management-Function-Reform)
 * [Evaluation Activity Reform](https://github.com/commoncriteria/pp-template/wiki/Evaluation-Activity-Reform)
+* [Modified SFRs Reform](https://github.com/commoncriteria/pp-template/wiki/Modified-SFR-Reform)
