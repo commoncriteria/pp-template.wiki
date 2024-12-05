@@ -9,16 +9,18 @@ The solution is to separate the display of the description of the modification i
 ### The Schema
 
 ```
-  <zeroOrMore>
+<modified-sfrs>
+  <zeroOrMore classes that have modified SFRs>
     <section header for the class including title and id> 
-    <oneOrMore>
+    <oneOrMore SFRs in the above class that are modified>
         <base-sfr-spec cc-id="cc-id for the target SFR" [iteration="if any"] title="Title of the target SFR" id="id for this modification">
 		<description>
                    Text and html description of the modification.
                 </description>
-		<oneOrMore>
-	           <choice>
-		       <replace>
+
+		<oneOrMore of the following <replace>, <delete>, <insert-before>, or <insert-after> elements>
+
+	               <replace>
 			  <xpath-specified xpath="path to the target XML">
 				The XML content that replaces the XML element referenced by the xpath.
                           </xpath-specified>
@@ -40,12 +42,14 @@ The solution is to separate the display of the description of the modification i
 				The XML content that is inserted after the element referenced by the xpath.
                           </xpath-specified>
 		       </insert-after>
-		    </choice>
+	
 		</oneOrMore>
+
 	</base-sfr-spec>
       </oneOrMore>
     </section>		
   </zeroOrMore>
+</modified-sfrs>
 ```
 
 ### An example
