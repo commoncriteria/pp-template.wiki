@@ -1,8 +1,149 @@
-** Proposed changes to the XML schema for Modified SFRs in PP-Modules
+## Proposed changes to the XML schema for Modified SFRs in PP-Modules
 
-*** Purpose
+### Purpose
 To support automation. Currently modified SFRs are expressed as text. Unless the entire modified SFR is specified, there is no way to automate the modifications in an ST-Generation tool.
 
-*** Solution
+### Solution
 The solution is to separate the display of the description of the modification in the PP-Module from the specification of the modification. Modifications will be specified using XPath expressions.
 
+### The Schema
+
+```
+  <zeroOrMore>
+    <section header for the class including title and id> 
+    <oneOrMore>
+        <base-sfr-spec cc-id="cc-id for the target SFR" [iteration="if any"] title="Title of the target SFR" id="id for this modification">
+		<description>
+                   Text and html description of the modification.
+                </description>
+		<oneOrMore>
+	           <choice>
+		       <replace>
+			  <xpath-specified xpath="path to the target XML">
+				The XML content that replaces the XML element referenced by the xpath.
+                          </xpath-specified>
+                       </replace>
+
+		       <delete>
+			  <xpath-specified xpath="path to the target XML"/>
+                          Note: This could also be accomplished using <replace>.
+		       </delete>
+
+		       <insert-before>
+			  <xpath-specified xpath="path to the target XML">
+				The XML content that is inserted before the element referenced by the xpath.
+                          </xpath-specified>
+		       </insert-before>
+
+		       <insert-after>
+			  <xpath-specified xpath="path to the target XML">
+				The XML content that is inserted after the element referenced by the xpath.
+                          </xpath-specified>
+		       </insert-after>
+		    </choice>
+		</oneOrMore>
+	</base-sfr-spec>
+      </oneOrMore>
+    </section>		
+  </zeroOrMore>
+```
+
+### An example
+```
+  <section title="Cryptographic Support (FCS)" id="modsfr-sec-gpos-fcs">
+    <base-sfr-spec cc-id="fcs_ckm.1" title="Cryptographic Key Generation" id="modsfr-os-fcs-ckm-1">
+      <description>
+        This SFR is functionally identical to what is defined in the GPOS PP except that
+        ECC key generation with support for P-256 and P-384 has been made mandatory
+        in support of IPsec due to the mandated support for Diffie-Hellman (DH) groups 19 and 20 in
+        FCS_IPSEC_EXT.1.8.<h:p/>
+			
+	In other words:<h:br/><h:br/>
+
+        The <h:b>OS</h:b> shall generate <h:b>asymmetric</h:b> cryptographic keys in accordance with a
+	specified cryptographic key generation algorithm 
+	<h:b>[selection:</h:b><h:br/><h:i><h:ul>
+		<h:li>RSA schemes using cryptographic key sizes of 3072-bit or greater that
+			meet the following: FIPS PUB 186-4, "Digital Signature Standard (DSS)", Appendix B.3
+		</h:li>
+		<h:li>ECC schemes using "NIST curves" P-384 and
+			<h:b>[selection:</h:b>P-521, no other curves<h:b>]</h:b>
+			that meet the following: FIPS PUB 186-4, "Digital Signature Standard (DSS)",
+			Appendix B.4
+                </h:li>
+		<h:li>FFC schemes using <h:br/>
+			<h:b>[selection:</h:b><h:ul>
+			<h:li>cryptographic key sizes of 3072-bit
+				or greater that meet the following: FIPS PUB 186-4, "Digital Signature
+				Standard (DSS)", Appendix B.1
+                        </h:li>
+			<h:li>safe primes that meet the following: 
+				NIST Special Publication 800-56A Revision 3, “Recommendation for Pair-Wise Key Establishment Schemes"
+			</h:li>
+		</h:ul><h:b>]</h:b>
+		</h:li>
+	</h:ul></h:i><h:b>]</h:b>.<h:p/>
+				
+	Is replaced by:<h:br/><h:br/>
+				
+        The <h:b>OS</h:b> shall generate <h:b>asymmetric</h:b> cryptographic keys in accordance with a
+	specified cryptographic key generation algorithm 
+	<h:b><h:ul><h:i>
+		<h:li>ECC schemes using “NIST curves” P-256, P-384, and 
+			<h:b>selection:</h:b>P-521, no other curves<h:b>]</h:b>
+			that meet the following: FIPS PUB 186-4, “Digital Signature
+			Standard (DSS),” Appendix B.4, and,
+		</h:li></h:i>
+        </h:ul></h:b>
+	<h:b>[selection: </h:b><h:i><h:ul>
+		<h:li>RSA schemes using cryptographic key sizes of 3072-bit or greater that
+			meet the following: FIPS PUB 186-4, "Digital Signature Standard (DSS)", Appendix B.3
+		</h:li>
+		<h:li>FFC schemes using <h:br/>
+			<h:b>[selection:</h:b><h:ul>
+				<h:li>cryptographic key sizes of 3072-bit
+					or greater that meet the following: FIPS PUB 186-4, "Digital Signature
+					Standard (DSS)", Appendix B.1</h:li>
+				<h:li>safe primes that meet the following: 
+					NIST Special Publication 800-56A Revision 3, “Recommendation for Pair-Wise Key Establishment Schemes"
+				</h:li>
+			</h:ul><h:b>]</h:b>
+		</h:li>
+		<h:li><h:b>No other key generation methods</h:b></h:li>
+        </h:ul></h:i><h:b>]</h:b>.
+      </description>
+			
+      <replace>
+	<xpath-specified xpath="*//cc:f-element[@id='fel-asym-gen']//cc:title">
+		<title> The <h:b>OS</h:b> shall generate <h:b>asymmetric</h:b> cryptographic keys in accordance with a
+			specified cryptographic key generation algorithm 
+			<h:b><h:ul><h:i>
+			      <h:li>ECC schemes using “NIST curves” P-256, P-384, and 
+				<selectables>
+				  <selectable>P-521</selectable>
+				  <selectable exclusive="yes">no other curves</selectable>
+				</selectables>
+				that meet the following: FIPS PUB 186-4, “Digital Signature
+				Standard (DSS),” Appendix B.4, and,
+			      </h:li></h:i>
+			</h:ul></h:b>
+			<selectables linebreak="yes">
+				<selectable>RSA schemes using cryptographic key sizes of 3072-bit or greater that meet
+					the following: FIPS PUB 186-4, “Digital Signature Standard (DSS),”
+					Appendix B.3</selectable>
+				<selectable>FFC schemes using <selectables>
+				<selectable>cryptographic key sizes of 3072-bit or
+					greater that meet the following: FIPS PUB 186-4, "Digital Signature
+					Standard (DSS), Appendix B.1"</selectable>
+				<selectable>safe primes that meet the following: NIST
+					Special Publication 800-56A Revision 3, “Recommendation for Pair-Wise
+					Key Establishment Schemes</selectable></selectables></selectable> 
+				<selectable exclusive="yes"><h:b>No other key generation methods</h:b></selectable>
+			</selectables>.
+		</title>
+	</xpath-specified>			
+	</replace>
+     </base-sfr-spec>
+</section>
+
+```
