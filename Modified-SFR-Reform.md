@@ -54,6 +54,7 @@ The solution is to separate the display of the description of the modification i
 
 ### An example
 ```
+<modified-sfrs>
   <section title="Cryptographic Support (FCS)" id="modsfr-sec-gpos-fcs">
     <base-sfr-spec cc-id="fcs_ckm.1" title="Cryptographic Key Generation" id="modsfr-os-fcs-ckm-1">
       <description>
@@ -150,6 +151,9 @@ The solution is to separate the display of the description of the modification i
      </base-sfr-spec>
 </section>
 
+etc. etc. etc.
+
+</modified-sfrs>
 ```
 
 ### Other Issues
