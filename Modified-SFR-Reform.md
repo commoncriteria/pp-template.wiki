@@ -49,7 +49,7 @@ An Xpath expression should look something like this:
 ```
     <xpath-specified xpath="*//cc:f-element[@id='fel-asym-gen']//cc:title">
 ```
-The above Xpath expression refers to the ```<title>``` tag of the ```f-element``` with the _id_ attribute "_fel-asym-gen_".
+The above Xpath expression refers to the ```<title>``` tag of the ```f-element``` with the _id_ attribute "_fel-asym-gen_". It is implicit that this path refers to an element in the base PP.
 
 The XML that follows should include the ```<title>``` tag if that is the tag whose contents is to be replaced.
 
