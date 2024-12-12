@@ -11,17 +11,47 @@ The ```<modified-sfrs>``` tag contains zero or ```<section>``` tags. Each sectio
 There is a ```<base-sfr-spec>``` tag for each base PP SFR within the class that is modified by the PP Module. 
 
 The ```<base-sfr-spec>``` tag itself must uniquely identify the SFR within the base PP. It has the following attributes:
--- cc-id: The cc-id of the target SFR within the base PP
--- iteration (optional): The iteration of the target SFR, if any.
--- title: Title of the target SFR. This is what appears in the modified SFRs section of the PP Module.
--- id: An id for this ```<base-sfr-spec>``` tag.
+* cc-id: The cc-id of the target SFR within the base PP
+* iteration (optional): The iteration of the target SFR, if any.
+* title: Title of the target SFR. This is what appears in the modified SFRs section of the PP Module.
+* id: An id for this ```<base-sfr-spec>``` tag.
 
 Each ```<base-sfr-spec>``` tag includes a description of the way the PP Module changes the SFR, and a set of instructions that precisely codify the changes.
 
 The ```<description>``` element can contain anything, but it must be HTML or text, not XML. The contents of the ```<description>``` is what will appear in the text of the PP Module under the header for the modified SFR.
 
-The second part of the ```<base-sfr-spec>``` represents instructions specifying how the PP Module modifies the base PP SFR. There are five operations that may be specified:
--- 
+The second part of the ```<base-sfr-spec>``` represents instructions specifying how the PP Module modifies the base PP SFR. The contents of this part does not appear in the text of the PP Module and is used only by downstream tools, such as Security Target generators. 
+
+There are five operations that may be specified as tags. There may be as many of these as are necessary. Three of the operations identify all or part of the base SFR using XPath expressions and supply new XML code that represents the modification.
+* ```<replace>```: Replace the specified XML with new XML.
+* ```<insert-before>```: Insert new XML before the specified XML.
+* ```<insert-after>```: Insert new XML after the specified XML.
+
+One operation does not require new XML.
+* ```<delete>```: Delete the XML at the specified location.
+
+One operation does not require an XPath expression. This changes the _status_ attribute of the target SFR. 
+* ```<set-status status="new value"/>```
+
+### XPath Expressions
+Each of the above operations except set-status contains a single child tag that specifies the XPath and the replacement XML.
+
+```
+  <replace>
+     <xpath-specified xpath="path to the target XML">
+	 The XML content that replaces the XML element referenced by the xpath.
+     </xpath-specified>
+  </replace>
+```
+
+An Xpath expression should look something like this:
+
+```
+    <xpath-specified xpath="*//cc:f-element[@id='fel-asym-gen']//cc:title">
+```
+The above Xpath expression refers to the ```<title>``` tag of the ```f-element``` with the _id_ attribute "_fel-asym-gen_".
+
+The XML that follows should include the ```<title>``` tag if that is the tag whose contents is to be replaced.
 
 ### The Schema
 
