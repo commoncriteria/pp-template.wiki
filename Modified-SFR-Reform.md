@@ -18,7 +18,9 @@ The ```<base-sfr-spec>``` tag itself must uniquely identify the SFR within the b
 * title: Title of the target SFR. This is what appears in the modified SFRs section of the PP Module.
 * id: An id for this ```<base-sfr-spec>``` tag.
 
-Each ```<base-sfr-spec>``` tag includes a description of the way the PP Module changes the SFR, and a set of instructions that precisely codify the changes.
+Each ```<base-sfr-spec>``` tag includes a consistency rationale, a description of the way the PP Module changes the SFR, and a set of instructions that precisely codify the changes.
+
+A consistency rationale is required for all modified SFRs. Even if the change is only to status of the SFR.
 
 The ```<description>``` element can contain anything, but it must be HTML or text, not XML. The contents of the ```<description>``` is what will appear in the text of the PP Module under the header for the modified SFR.
 
@@ -63,6 +65,7 @@ The XML that follows should include the ```<title>``` tag if that is the tag who
     <section header for the class including title and id> 
     <oneOrMore SFRs in the above class that are modified>
         <base-sfr-spec cc-id="cc-id for the target SFR" [iteration="if any"] title="Title of the target SFR" id="id for this modification">
+                <consistency-rationale>Words....</consistency-rationale>
 		<description>
                    Text and html description of the modification.
                 </description>
