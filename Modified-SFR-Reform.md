@@ -1,5 +1,7 @@
 ## Proposed changes to the XML schema for Modified SFRs in PP-Modules
 
+Starting in about mid-2025, this will become the only way to specify modified SFRs in a PP Module. Until then, both the old-style and new-style schemas will be supported.
+
 ### Purpose
 To support automation. Currently modified SFRs are expressed as text. Unless the entire modified SFR is specified, there is no way to automate the modifications in an ST-Generation tool.
 
