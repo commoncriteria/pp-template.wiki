@@ -42,6 +42,8 @@ The solution is to separate the display of the description of the modification i
 				The XML content that is inserted after the element referenced by the xpath.
                           </xpath-specified>
 		       </insert-after>
+
+                       <set-status status="new status"/>
 	
 		</oneOrMore>
 
@@ -116,6 +118,9 @@ The solution is to separate the display of the description of the modification i
 		</h:li>
 		<h:li><h:b>No other key generation methods</h:b></h:li>
         </h:ul></h:i><h:b>]</h:b>.
+
+        This SFR is also changed from mandatory to optional.
+
       </description>
 			
       <replace>
@@ -148,6 +153,9 @@ The solution is to separate the display of the description of the modification i
 		</title>
 	</xpath-specified>			
 	</replace>
+
+        <set-status status="optional"/>
+
      </base-sfr-spec>
 </section>
 
