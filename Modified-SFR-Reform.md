@@ -6,6 +6,23 @@ To support automation. Currently modified SFRs are expressed as text. Unless the
 ### Solution
 The solution is to separate the display of the description of the modification in the PP-Module from the specification of the modification. Modifications will be specified using XPath expressions.
 
+The ```<modified-sfrs>``` tag contains zero or ```<section>``` tags. Each section tag is the header for the CC class of the modified SFRs that follow inside ```<base-sfr-spec>``` tags.
+
+There is a ```<base-sfr-spec>``` tag for each base PP SFR within the class that is modified by the PP Module. 
+
+The ```<base-sfr-spec>``` tag itself must uniquely identify the SFR within the base PP. It has the following attributes:
+-- cc-id: The cc-id of the target SFR within the base PP
+-- iteration (optional): The iteration of the target SFR, if any.
+-- title: Title of the target SFR. This is what appears in the modified SFRs section of the PP Module.
+-- id: An id for this ```<base-sfr-spec>``` tag.
+
+Each ```<base-sfr-spec>``` tag includes a description of the way the PP Module changes the SFR, and a set of instructions that precisely codify the changes.
+
+The ```<description>``` element can contain anything, but it must be HTML or text, not XML. The contents of the ```<description>``` is what will appear in the text of the PP Module under the header for the modified SFR.
+
+The second part of the ```<base-sfr-spec>``` represents instructions specifying how the PP Module modifies the base PP SFR. There are five operations that may be specified:
+-- 
+
 ### The Schema
 
 ```
