@@ -51,6 +51,8 @@ As of December 2024, there are two ways of specifying modified SFRs. Eventually,
 
 #### The New Way
 
+For a detailed description of the New Way, see [Modified SFR Reform](https://github.com/commoncriteria/pp-template/wiki/Modified-SFR-Reform).
+
 #### The Old Way
 In the Old Way, the Modified SFR section simply contains the Class section headers and the SFRs that are modified, along with some descriptive text. Each SFR should also include a conformance claim.
 
