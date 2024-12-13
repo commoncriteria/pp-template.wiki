@@ -45,7 +45,16 @@ The contents of the ```<sec-func-req-dir>``` tag appears under the "Direction" h
 ```
 
 ### Modified SFRs
-The Modified SFRs section contains SFRs that appear in the Base PP, but are modified when the Base PP is in a configuration with the PP-Module. Ideally, each SFR should be fully reproduced in this section. It is, however, possible to write abbreviated SFRs that discuss only the differences. 
+The Modified SFRs section contains SFRs that appear in the Base PP, but are modified when the Base PP is in a configuration with the PP-Module. 
+
+As of December 2024, there are two ways of specifying modified SFRs. Eventually, there will be only one way--the new way.
+
+#### The New Way
+
+#### The Old Way
+In the Old Way, the Modified SFR section simply contains the Class section headers and the SFRs that are modified, along with some descriptive text. Each SFR should also include a conformance claim.
+
+Ideally, each SFR should be fully reproduced in this section. It is, however, possible to write abbreviated SFRs that discuss only the differences. 
 
 Unlike in PPs, Sections are not automatically generated for Families for Modified SFRs. So these must be manually generated:
 ```xml
@@ -61,6 +70,8 @@ Unlike in PPs, Sections are not automatically generated for Families for Modifie
     </modified-sfrs>
 ```
 It's particularly important to make sure the _id_ attributes for these sections and SFRs are unique in the document, since there is likely to be more than one instance of each Family in the document.
+
+#### General Points
 
 Since these SFRs already appear in the Base PP, there is no need to provide ECD information for extended components.
 
