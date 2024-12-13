@@ -1,4 +1,6 @@
-## Proposed changes to the XML schema for Modified SFRs in PP-Modules
+Edited 13 Dec 2024
+
+## Changes to the XML schema for Modified SFRs in PP-Modules (December 2024)
 
 Starting in about mid-2025, this will become the only way to specify modified SFRs in a PP Module. Until then, both the old-style and new-style schemas will be supported.
 
@@ -111,6 +113,10 @@ The XML that follows should include the ```<title>``` tag if that is the tag who
 <modified-sfrs>
   <section title="Cryptographic Support (FCS)" id="modsfr-sec-gpos-fcs">
     <base-sfr-spec cc-id="fcs_ckm.1" title="Cryptographic Key Generation" id="modsfr-os-fcs-ckm-1">
+      <consistency-rationale>
+         The ST author is instructed to make specific selections at minimum to address VPN client requirements; the 
+         SFR behavior itself is unmodified.
+      </consistency-rationale>
       <description>
         This SFR is functionally identical to what is defined in the GPOS PP except that
         ECC key generation with support for P-256 and P-384 has been made mandatory
@@ -216,7 +222,4 @@ etc. etc. etc.
 </modified-sfrs>
 ```
 
-### Other Issues
-* Are these represented in the Supporting Documents?
-* Are these represented in the ECD Section?
 
