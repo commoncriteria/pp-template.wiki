@@ -4,7 +4,7 @@ There are now two ways to specify Modified SFRs in PP-Modules:
 * The Old Way is the way it's been done up till now.
 * The New Way better supports automation. Eventually the New Way will be the only way.
 
-The new way is documented in Modified SFRs Reform.
+The new way is documented in [Modified SFRs Reform](https://github.com/commoncriteria/pp-template/wiki/Modified-SFR-Reform).
 
 ## 25 September 2024
 ### Changes to Management Function Tables
