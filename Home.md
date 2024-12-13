@@ -29,6 +29,7 @@ Welcome to the PP Developers Wiki.
 * [Specifying HTML in XML](https://github.com/commoncriteria/pp-template/wiki/Specifying-HTML-in-XML)
 * [Testing](https://github.com/commoncriteria/pp-template/wiki/Tests)
 * [Validation Rules](https://github.com/commoncriteria/pp-template/wiki/Validation-Rules)
+* [Modified SFRs Reform](https://github.com/commoncriteria/pp-template/wiki/Modified-SFR-Reform)
 
 # Creating a new Repo
 * [Creating a New Project (new version)](https://github.com/commoncriteria/pp-template/wiki/Creating-a-New-Project)
@@ -37,4 +38,3 @@ Welcome to the PP Developers Wiki.
 # Looking Forward
 * [Management Function Reform](https://github.com/commoncriteria/pp-template/wiki/Management-Function-Reform)
 * [Evaluation Activity Reform](https://github.com/commoncriteria/pp-template/wiki/Evaluation-Activity-Reform)
-* [Modified SFRs Reform](https://github.com/commoncriteria/pp-template/wiki/Modified-SFR-Reform)
