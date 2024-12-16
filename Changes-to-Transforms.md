@@ -5,6 +5,9 @@ a Functional Package that is imported by a Base PP.
 
 This is documented in [Modified SFRs Reform](https://github.com/commoncriteria/pp-template/wiki/Modified-SFR-Reform).
 
+### Removed support for the ```<subaactivity>``` tag
+This tag was used only in the AppPP to defining platform-specific tests. It was long ago replaced by a set of selections.
+
 ## 13 December 2024
 ### New Way for Specifying Modified SFRs in PP-Modules
 There are now two ways to specify Modified SFRs in PP-Modules:
