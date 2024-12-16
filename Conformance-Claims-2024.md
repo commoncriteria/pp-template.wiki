@@ -51,6 +51,7 @@ These two sub-elements are used to specify the Part 2 and 3 conformance for the 
 ```
    This PP is conformant to Part 2 (extended) and Part 3 (extended) of Common Criteria CC:2022, Revision 1.
 ```
+If the current document is a Functional Package, the Part 3 claim is not displayed, although you probably still have to specify it.
 
 ### PP Claim
 This section lists the PP that the current document is conformant to, and the PPs and PP-Modules and that the document can be in a PP-Configuration with. If there are none, the sub-element must be left empty. Otherwise, each section contains a list of document titles with an element that indicates the type of document listed.
@@ -136,7 +137,7 @@ The final optional section allows for document-specific information to be added 
 
 ```
 
-### The Old Way
+### The Old Way: Left here for historical reasons only
  
 For the old ways, and for more detail on specific aspects of Conformance Claims, see:
 * [Conformance Claims Section for PPs: ](https://github.com/commoncriteria/pp-template/wiki/Conformance-Claims-Section)
