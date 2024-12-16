@@ -8,6 +8,9 @@ This is documented in [Modified SFRs Reform](https://github.com/commoncriteria/p
 ### Removed support for the ```<subaactivity>``` tag
 This tag was used only in the AppPP to defining platform-specific tests. It was long ago replaced by a set of selections.
 
+### Removed support for the ```<cclaims>``` tag
+Conformance claims must now be expressed in terms of the ```<CClaimsInfo>``` tag. All text is boilerplate unless the _display_ attribute is set to "no". The _boilerplate_ attribute of the Conformance Claim section should have no effect. 
+
 ## 13 December 2024
 ### New Way for Specifying Modified SFRs in PP-Modules
 There are now two ways to specify Modified SFRs in PP-Modules:
