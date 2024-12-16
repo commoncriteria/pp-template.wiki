@@ -1,6 +1,6 @@
 Edited 16 Dec 2024
 
-## Changes to the XML schema for Modified SFRs in PP-Modules (December 2024)
+## Changes to the XML schema for Modified SFRs in PP-Modules
 
 Starting in about mid-2025, this will become the only way to specify modified SFRs in a PP Module. Until then, both the old-style and new-style schemas will be supported.
 
