@@ -1,4 +1,4 @@
-Edited 13 Dec 2024
+Edited 16 Dec 2024
 
 ## Changes to the XML schema for Modified SFRs in PP-Modules (December 2024)
 
@@ -20,7 +20,21 @@ The ```<base-sfr-spec>``` tag itself must uniquely identify the SFR within the b
 * title: Title of the target SFR. This is what appears in the modified SFRs section of the PP Module.
 * id: An id for this ```<base-sfr-spec>``` tag.
 
-Each ```<base-sfr-spec>``` tag includes a consistency rationale, a description of the way the PP Module changes the SFR, and a set of instructions that precisely codify the changes.
+Each ```<base-sfr-spec>``` tag includes an optional package specification, a consistency rationale, a description of the way the PP Module changes the SFR, and a set of instructions that precisely codify the changes.
+
+The package specification allows the PP Module to modify Functional Packages that are used by the base PP. The Package is specified using the ```<from-pkg>```. For example:
+```
+   <base-sfr-spec cc-id="fcs_ckm.2" title="Cryptographic Key Establishment" id="modsfr-os-tlspkg-fcs-ckm-2">
+	<from-pkg name="Functional Package for TLS"
+		short="TLS"
+		version="2.0">
+		<git>
+			<url>https://github.com/commoncriteria/tls</url>
+			<branch>release-2.0</branch>
+		</git>
+	</from-pkg>
+```
+specified that the version of FCS_CKM.2 that is being modified is the one imported into the base PP from the TLS Package. The _name+, _short_, and _version_ attributes are all required, as is the  ```<git>``` tag that refers to the github repo for the Package. Modifications to SFRs in Packages that are not in NIAP github cannot be automated.
 
 A consistency rationale is required for all modified SFRs. Even if the change is only to status of the SFR.
 
@@ -67,6 +81,13 @@ The XML that follows should include the ```<title>``` tag if that is the tag who
     <section header for the class including title and id> 
     <oneOrMore SFRs in the above class that are modified>
         <base-sfr-spec cc-id="cc-id for the target SFR" [iteration="if any"] title="Title of the target SFR" id="id for this modification">
+                <optional>   <!-- If SFR is in a package imported by the base PP -->
+                      <from-pkg name="Package long name" short="Package short name" version="Package version">
+                           <git><url>URL of git repo for package</url>
+                                <branch>branch of package</branch>
+                           </git>
+                      </from-pkg>
+                </optional>
                 <consistency-rationale>Words....</consistency-rationale>
 		<description>
                    Text and html description of the modification.
