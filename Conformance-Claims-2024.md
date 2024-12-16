@@ -1,10 +1,9 @@
-Updated 16 September 2024
+Updated 16 December 2024
 
 The Conformance Claims section of most documents should be mostly boilerplate text. There is a new XML construct that automatically generates a Conformance Claims section based on information provided by the PP Author in the ```<CClaimsInfo>``` element. This construct is mandatory for CC:2022 documents.
 
-Currently, the schema and transforms support either the old way or this new way, or both!
+As of 16 December 2024, the ```<CClaimsInfo>``` tag must be used to for specifying Conformance Claims and the ```<cclaims>``` tag is no longer supported.
 
-## The New Way (Mandatory for CC:2022 documents)
 ### Declaring the Conformance Claims section
 The Conformance Claims section should defined using the ```<section>``` element:
 ```xml
@@ -12,7 +11,7 @@ The Conformance Claims section should defined using the ```<section>``` element:
     or
   <sec:Conformance_Claims  boilerplate="no">
 ```
-If you are using the ```<CClaimsInfo>``` element, you should set _boilerplate_ to "no" to avoid boilerplate conflicts.
+The _boilerplate_ attribute should not be necessary. If present, it is ignored.
 
 ### The ```<CClaimsInfo>``` Structure
 All the information needed to generate a Conformance Claims section is provided by the PP-Author in the ```<CClaimsInfo>``` section.
