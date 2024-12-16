@@ -1,3 +1,10 @@
+## 16 December 2024
+### Allowing ```<modified-sfrs>``` to refer to SFRs from a Functional Package
+SFRs that are modified by a PP Module may now be either from a Base PP or from
+a Functional Package that is imported by a Base PP.
+
+This is documented in [Modified SFRs Reform](https://github.com/commoncriteria/pp-template/wiki/Modified-SFR-Reform).
+
 ## 13 December 2024
 ### New Way for Specifying Modified SFRs in PP-Modules
 There are now two ways to specify Modified SFRs in PP-Modules:
