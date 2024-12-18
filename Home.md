@@ -34,6 +34,7 @@ Welcome to the PP Developers Wiki.
 # Creating a new Repo
 * [Creating a New Project (new version)](https://github.com/commoncriteria/pp-template/wiki/Creating-a-New-Project)
 * [Getting Started (old version)](https://github.com/commoncriteria/pp-template/wiki/Getting-Started)
+* [Quick Build](https://github.com/commoncriteria/pp-template/wiki/Quick-Build)
 
 # Looking Forward
 * [Management Function Reform](https://github.com/commoncriteria/pp-template/wiki/Management-Function-Reform)
