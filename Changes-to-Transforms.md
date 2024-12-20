@@ -1,3 +1,7 @@
+## 20 December 2024
+### Change to post-process.py
+An overnight update (18-19 Dec) broke something in the back-end causing QuickBuild to fail for all builds. This is a temporary fix to get us through the day until we can figure out and fix the real problem. 
+
 ## 16 December 2024
 ### Allowing ```<modified-sfrs>``` to refer to SFRs from a Functional Package
 SFRs that are modified by a PP Module may now be either from a Base PP or from
