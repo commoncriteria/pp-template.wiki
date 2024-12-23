@@ -1,3 +1,10 @@
+## 23 December 2024
+### New version of quick_build.yml
+This version works around the problem that broke everything on 19 December.
+The new version is 4.5 20241220.
+
+It will be pushed out to all the master branches.
+
 ## 20 December 2024
 ### Change to post-process.py
 An overnight update (18-19 Dec) broke something in the back-end causing QuickBuild to fail for all builds. This is a temporary fix to get us through the day until we can figure out and fix the real problem. 
