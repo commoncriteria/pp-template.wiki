@@ -1,6 +1,10 @@
-## 20 December 2024
+## 24 December 2024
 ### Change to post-process.py
-An overnight update (18-19 Dec) broke something in the back-end causing QuickBuild to fail for all builds. This is a temporary fix to get us through the day until we can figure out and fix the real problem. 
+An overnight update (18-19 Dec) broke something in the back-end causing QuickBuild to fail for all builds.
+
+The problem was caused by an update somewhere in python or lxml that caused a failure to handle comments in the XML source files. An update to post_process.xml seems to have done the trick.
+
+Updating to the latest transforms should solve the problem. 
 
 ## 16 December 2024
 ### Allowing ```<modified-sfrs>``` to refer to SFRs from a Functional Package
