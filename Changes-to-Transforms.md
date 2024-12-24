@@ -2,7 +2,7 @@
 ### Change to post-process.py
 An overnight update (18-19 Dec) broke something in the back-end causing QuickBuild to fail for all builds.
 
-The problem was caused by an update somewhere in python or lxml that caused a failure to handle comments in the XML source files. An update to post_process.xml seems to have done the trick.
+The problem was caused by an update somewhere in python or lxml that caused a failure to handle comments in the XML source files. An update to post_process.py seems to have done the trick.
 
 Updating to the latest transforms should solve the problem. 
 
