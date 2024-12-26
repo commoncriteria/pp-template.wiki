@@ -1,3 +1,7 @@
+## 26 December 2024
+### Added Support for ```<depends><objective/></depends>``` for selection-based SFRs
+If you use the above construct to apply to a selection-based SFR, it is now displayed in the SFR header that the SFR is optional.
+
 ## 24 December 2024
 ### Change to post-process.py
 An overnight update (18-19 Dec) broke something in the back-end causing QuickBuild to fail for all builds.
