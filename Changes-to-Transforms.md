@@ -1,3 +1,6 @@
+## 7 January 2025
+### Added missing boilerplate text for PP Conformance Claims
+
 ## 26 December 2024
 ### Added Support for ```<depends><objective/></depends>``` for selection-based SFRs
 If you use the above construct to apply to a selection-based SFR, it is now displayed in the SFR header that the SFR is optional.
