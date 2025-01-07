@@ -2,6 +2,9 @@
 ### Bug Fix
 Added missing boilerplate introductory text for PP Conformance Claims.
 
+### Allow additional contents to ```<assignable>``` tags
+In the past, only text was allowed inside the ```<assignable>``` tag. Now HTML is allowed as well. This was a change only to the schema, not to the transforms.
+
 ## 26 December 2024
 ### Added Support for ```<depends><objective/></depends>``` for selection-based SFRs
 If you use the above construct to apply to a selection-based SFR, it is now displayed in the SFR header that the SFR is optional.
