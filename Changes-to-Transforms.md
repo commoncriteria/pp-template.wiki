@@ -1,5 +1,6 @@
 ## 7 January 2025
-### Added missing boilerplate text for PP Conformance Claims
+### Bug Fix
+Added missing boilerplate text for PP Conformance Claims
 
 ## 26 December 2024
 ### Added Support for ```<depends><objective/></depends>``` for selection-based SFRs
