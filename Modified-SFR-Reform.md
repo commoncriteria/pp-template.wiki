@@ -10,7 +10,7 @@ To support automation. Currently modified SFRs are expressed as text. Unless the
 ### Solution
 The solution is to separate the display of the description of the modification in the PP-Module from the specification of the modification. Modifications will be specified using XPath expressions.
 
-The ```<modified-sfrs>``` tag contains zero or ```<section>``` tags. Each section tag is the header for the CC class of the modified SFRs that follow inside ```<base-sfr-spec>``` tags.
+The ```<modified-sfrs>``` tag contains zero or more ```<section>``` tags. Each section tag is the header for the CC class of the modified SFRs that follow inside ```<base-sfr-spec>``` tags.
 
 There is a ```<base-sfr-spec>``` tag for each base PP SFR within the class that is modified by the PP Module. 
 
