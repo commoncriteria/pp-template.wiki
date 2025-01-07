@@ -8,19 +8,19 @@ Starting in about mid-2025, this will become the only way to specify modified SF
 To support automation. Currently modified SFRs are expressed as text. Unless the entire modified SFR is specified, there is no way to automate the modifications in an ST-Generation tool.
 
 ### Solution
-The solution is to separate the display of the description of the modification in the PP-Module from the specification of the modification. Modifications will be specified using XPath expressions.
+The solution is to separate the display of the description of the modification in the PP-Module from the specification of the modification. Modifications are specified using XPath expressions.
 
 The ```<modified-sfrs>``` tag contains zero or more ```<section>``` tags. Each section tag is the header for the CC class of the modified SFRs that follow inside ```<base-sfr-spec>``` tags.
 
 There is a ```<base-sfr-spec>``` tag for each base PP SFR within the class that is modified by the PP Module. 
 
 The ```<base-sfr-spec>``` tag itself must uniquely identify the SFR within the base PP. It has the following attributes:
-* cc-id: The cc-id of the target SFR within the base PP
-* iteration (optional): The iteration of the target SFR, if any.
-* title: Title of the target SFR. This is what appears in the modified SFRs section of the PP Module.
-* id: An id for this ```<base-sfr-spec>``` tag.
+* _cc-id_: The cc-id of the target SFR within the base PP
+* _iteration_ (optional): The iteration of the target SFR, if any.
+* _title_: Title of the target SFR. This is what appears in the modified SFRs section of the PP Module.
+* _id_: An id for this ```<base-sfr-spec>``` tag.
 
-Each ```<base-sfr-spec>``` tag includes an optional package specification, a consistency rationale, a description of the way the PP Module changes the SFR, and a set of instructions that precisely codify the changes.
+Each ```<base-sfr-spec>``` tag includes an optional package specification, a consistency rationale, a description of the way the PP Module changes the SFR, and a set of instructions that precisely codifies the changes.
 
 The package specification allows the PP Module to modify Functional Packages that are used by the base PP. The Package is specified using the ```<from-pkg>```. For example:
 ```
@@ -34,7 +34,7 @@ The package specification allows the PP Module to modify Functional Packages tha
 		</git>
 	</from-pkg>
 ```
-specified that the version of FCS_CKM.2 that is being modified is the one imported into the base PP from the TLS Package. The _name+, _short_, and _version_ attributes are all required, as is the  ```<git>``` tag that refers to the github repo for the Package. Modifications to SFRs in Packages that are not in NIAP github cannot be automated.
+specifies that the version of FCS_CKM.2 that is being modified is the one imported into the base PP from the TLS Package. The _name_, _short_, and _version_ attributes are all required, as is the  ```<git>``` tag that refers to the github repo for the Package. Modifications to SFRs in Packages that are not in NIAP github cannot be automated.
 
 A consistency rationale is required for all modified SFRs. Even if the change is only to status of the SFR.
 
@@ -69,9 +69,9 @@ An Xpath expression should look something like this:
 ```
     <xpath-specified xpath="*//cc:f-element[@id='fel-asym-gen']//cc:title">
 ```
-The above Xpath expression refers to the ```<title>``` tag of the ```f-element``` with the _id_ attribute "_fel-asym-gen_". It is implicit that this path refers to an element in the base PP.
+The above Xpath expression refers to the ```<title>``` tag of the ```<f-element>``` with the _id_ attribute "_fel-asym-gen_". It is implicit that this path refers to an element in the base PP.
 
-The XML that follows should include the ```<title>``` tag if that is the tag whose contents is to be replaced.
+The XML that follows should include the ```<title>``` tag if that is the tag whose contents are to be replaced.
 
 ### The Schema
 
