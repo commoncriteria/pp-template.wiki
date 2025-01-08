@@ -1,3 +1,8 @@
+## 8 January 2025
+### Custom EAs
+To define categories of EA other than _TSS_, _Guidance_, and _Tests_, use the ```<CustomEA>``` tag. The _KMD_ tag will be deprecated in the future.
+See [Evaluation Activities](https://github.com/commoncriteria/pp-template/wiki/Evaluation-Activities).
+
 ## 7 January 2025
 ### Bug Fix
 Added missing boilerplate introductory text for PP Conformance Claims.
