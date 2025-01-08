@@ -1,4 +1,4 @@
-Updated 25 January 2024
+Updated 8 January 2025
 
 All Components (and some Elements and Management Functions) have Evaluation Activities (EAs). In XML, EAs are specified within ```<aactivity>``` elements. A typical EA section is structured like this:
 
@@ -10,15 +10,17 @@ All Components (and some Elements and Management Functions) have Evaluation Acti
 	<Guidance>
 		The evaluator shall examine the Operational Guidance to determine...<h:p/>
 	</Guidance>	
-	<KMD>
+	<CustomEA name="KMD">
 		The evaluator shall examine the KMD to determine...<h:p/>
-	</KMD>
+	</CustomEA>
 	<Tests>
 		The evaluator shall perform the following tests:...
 	</Tests>
     </aactivity>
 ```
 Any of the four activities can be included or omitted. 
+
+The _KMD_ activities can currently be specified either using the ```<CustomEA>``` tag, or using the ```<KMD>``` tag. In the future, the ```<KMD>``` tag will be deprecated. See below for more information about the ```<CustomEA>``` tag and it's purpose.
 
 In the unlikely event that there are no EAs for a requirement, or if the EAs can be found elsewhere, or they are covered by another requirement, then use the ```<no-tests>``` XML element. For example:
 
@@ -68,22 +70,28 @@ If there are no additional Guidance activities, something like the following lan
 The appropriate above text will be produced if you provide an empty ```<Guidance/>``` element.
 
 
-### KMD
-The TSS contains information that goes into the Assurance Activity Report (AAR) and is published with the product certification. Some evaluations include a supplemental document called the Key Management Description (KMD). The KMD can contain proprietary information, so information in the KMD is not included in the AAR when the product is certified.
+### Custom EAs
+Custom EAs are categories of EAs that are not part of the CC, but rather are defined by a Technical Community as specific their technology area. Typically, the purpose of custom EAs is to require specification of potentially proprietary information in a non-public document rather than in the TSS or AAR. 
 
-The KMD is a supplement to the TSS, but it is not a Common Criteria requirement--it is a NIAP thing. Like the TSS, it should include descriptions of how the TOE meets the requirements. Like the TSS activity, the KMD activity should be used to point out specific aspects of the requirement that must be documented.
+The best known custom EA is _KMD_, which is used to specify documentation of potentially proprietary key management requirements. In fact, _KMD_ EAs are so well-known that it has it's own XML tag ```<KMD>```. Other PPs use other custom EAs, but until now there has been no way to specify them. 
 
-There does not appear to be any NIAP documentation regarding what specific information should be included in the KMD.
+The ```<KMD>``` tag should no longer be used as it will be deprecated in the future. From now on, the ```<CustomEA>``` tag should be used to specify EAs that are not _TSS_, _Guidance_, or _Tests_.
 
-The language of this activity should read something like: 
+```
+    <CustomEA name="KMD">
+       The evaluator shall examine the KMD to determine blah blah blah...
+    </CustomEA>
+```
 
-> The evaluator shall examine the KMD to determine...
+If there are no activities, use an empty tag:
 
-If there are no KMD activities, something like the following language should be used:
+```
+    <CustomEA name="Whatever"/>
+```
 
-> There are no additional KMD evaluation activities for this component/element/management function.
+The framework will generate default text such as:
 
-The appropriate above text will be produced if you provide an empty ```<KMD/>``` element.
+> There are no additional Whatever evaluation activities for this component/element/management function.
 
 ### Tests
 The goal of testing is to determine the whether the TOE behaves as described in the ST and as
