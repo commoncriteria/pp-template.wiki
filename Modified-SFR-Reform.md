@@ -53,6 +53,8 @@ One operation does not require new XML.
 One operation does not require an XPath expression. This changes the _status_ attribute of the target SFR. 
 * ```<set-status status="new value"/>```
 
+Of course, if you modify the status of an SFR and the old status included a dependency that no longer applies, you need to remove the dependency using the ```<delete>``` tag. Likewise, if the change in status requires a dependency, the dependency should be added using the ```<insert-before>```. ```<insert-after>```, or ```<replace>``` construct.
+
 ### XPath Expressions
 Each of the above operations except set-status contains a single child tag that specifies the XPath and the replacement XML.
 
