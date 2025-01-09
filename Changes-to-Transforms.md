@@ -1,3 +1,7 @@
+## 9 January 2025
+### Objective Requirements
+Until now, objective requirements have been treated the same as optional requirements in the transforms. This minor change indicates that objective requirements may become mandatory in the future.
+
 ## 8 January 2025
 ### Custom EAs
 To define categories of EA other than _TSS_, _Guidance_, and _Tests_, use the ```<CustomEA>``` tag. The _KMD_ tag will be deprecated in the future.
