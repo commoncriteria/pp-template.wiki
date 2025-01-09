@@ -2,6 +2,9 @@
 ### Objective Requirements
 Until now, objective requirements have been treated the same as optional requirements in the transforms. This minor change indicates that objective requirements may become mandatory in the future.
 
+### Consistency Rationale Boilerplate for Modules
+Fixed a minor bug that caused duplicate boilerplate text in some places in the Consistency Rationale Section of PP-Modules.
+
 ## 8 January 2025
 ### Custom EAs
 To define categories of EA other than _TSS_, _Guidance_, and _Tests_, use the ```<CustomEA>``` tag. The _KMD_ tag will be deprecated in the future.
