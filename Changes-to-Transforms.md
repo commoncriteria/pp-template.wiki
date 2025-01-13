@@ -1,3 +1,7 @@
+## 13 January 2025
+### Support for imposing audit events on Functional Packages has been removed
+In the past, PPs and cPPs could impose audit events on SFRs within Functional Packages using the _invisible_ attribute on a ```<f-component>```. This is no longer supported. Audit events for FPs must be defined in the FPs. If a PP needs to enable or disable then, this can be done in FAU_GEN.1. If the PP needs to modify audit events from a Package, the Package SFR can be iterated and refined. But reaching into a Package and modifying an SFR should never have been allowed. And now you can't do it anymore.
+
 ## 9 January 2025
 ### Objective Requirements
 Until now, objective requirements have been treated the same as optional requirements in the transforms. This minor change indicates that objective requirements may become mandatory in the future.
