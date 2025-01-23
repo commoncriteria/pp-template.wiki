@@ -1,6 +1,10 @@
+## 23 January 2025
+### Allow basic content in ```<reqtext>``` tags
+This allows the mixing of normal selections and assignments with the tabularized selections in a tabularized f-element title. This was needed because of the Crypto Catalog's new SFR FCS_OTV_EXT.1.
+
 ## 17 January 2025
 ### Bug Fix
-Fixed a bug (I hope) that caused _invisible_ SFRs in Modules to not be invisible.
+Fixed a bug that caused _invisible_ SFRs in Modules to not be invisible.
 
 ## 13 January 2025
 ### Support for imposing audit events on Functional Packages has been removed
