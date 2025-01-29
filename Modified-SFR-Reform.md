@@ -1,4 +1,4 @@
-Edited 7 Jan 2025
+Edited 29 Jan 2025
 
 ## Changes to the XML schema for Modified SFRs in PP-Modules
 
@@ -42,7 +42,7 @@ The ```<description>``` element can contain anything, but it must be HTML or tex
 
 The second part of the ```<base-sfr-spec>``` represents instructions specifying how the PP Module modifies the base PP SFR. The contents of this part does not appear in the text of the PP Module and is used only by downstream tools, such as Security Target generators. 
 
-There are five operations that may be specified as tags. There may be as many of these as are necessary. Three of the operations identify all or part of the base SFR using XPath expressions and supply new XML code that represents the modification.
+There are six operations that may be specified as tags. There may be as many of these as are necessary. Three of the operations identify all or part of the base SFR using XPath expressions and supply new XML code that represents the modification.
 * ```<replace>```: Replace the specified XML with new XML.
 * ```<insert-before>```: Insert new XML before the specified XML.
 * ```<insert-after>```: Insert new XML after the specified XML.
@@ -50,10 +50,14 @@ There are five operations that may be specified as tags. There may be as many of
 One operation does not require new XML.
 * ```<delete>```: Delete the XML at the specified location.
 
-One operation does not require an XPath expression. This changes the _status_ attribute of the target SFR. 
+Two operations do not require an XPath expression. This one changes the _status_ attribute of the target SFR. 
 * ```<set-status status="new value"/>```
 
 Of course, if you modify the status of an SFR and the old status included a dependency that no longer applies, you need to remove the dependency using the ```<delete>``` tag. Likewise, if the change in status requires a dependency, the dependency should be added using the ```<insert-before>```. ```<insert-after>```, or ```<replace>``` construct.
+
+The final tag does nothing. Any text in the ```<description>``` tag is displayed, but no modification to the base PP is specified.
+* ```<no-change/>```
+
 
 ### XPath Expressions
 Each of the above operations except set-status contains a single child tag that specifies the XPath and the replacement XML.
@@ -121,6 +125,8 @@ The XML that follows should include the ```<title>``` tag if that is the tag who
 		       </insert-after>
 
                        <set-status status="new status"/>
+
+                       <no-change/>
 	
 		</oneOrMore>
 
