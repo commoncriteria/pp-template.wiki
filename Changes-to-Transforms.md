@@ -1,3 +1,9 @@
+## 29 January 2025
+### Added ```<no-change>``` operation to Modified SFR construct
+This allows specification of text to appear in the Modified SFRs section of a PP Module that is not associated with any actual modification of the SFR.
+
+See [Modified SFR Reform](https://github.com/commoncriteria/pp-template/wiki/Modified-SFR-Reform)
+
 ## 23 January 2025
 ### Allow basic content in ```<reqtext>``` tags
 This allows the mixing of normal selections and assignments with the tabularized selections in a tabularized f-element title. This was needed because of the Crypto Catalog's new SFR FCS_OTV_EXT.1.
