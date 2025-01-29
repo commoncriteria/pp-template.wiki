@@ -2,6 +2,8 @@
 ### Made optional the Security Objectives Rationale Section
 This way it can be left out if there are no Objectives of any kind in the document.
 
+See [Security Objectives Rationale](https://github.com/commoncriteria/pp-template/wiki/Security-Objectives-Rationale).
+
 ### Added ```<no-change>``` operation to Modified SFR construct
 This allows specification of text to appear in the Modified SFRs section of a PP Module that is not associated with any actual modification of the SFR.
 
