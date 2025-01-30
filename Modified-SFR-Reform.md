@@ -99,7 +99,7 @@ The XML that follows should include the ```<title>``` tag if that is the tag who
                    Text and html description of the modification.
                 </description>
 
-		<oneOrMore of the following <replace>, <delete>, <insert-before>, or <insert-after> elements>
+		<oneOrMore of the following <replace>, <delete>, <insert-before>, <insert-after>, <set-status>, or <no-change> elements>
 
 	               <replace>
 			  <xpath-specified xpath="path to the target XML">
