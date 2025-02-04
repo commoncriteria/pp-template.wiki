@@ -10,6 +10,7 @@ This allows specification of text to appear in the Modified SFRs section of a PP
 See [Modified SFR Reform](https://github.com/commoncriteria/pp-template/wiki/Modified-SFR-Reform)
 
 ### Added _mandatory_ as a possible status for the ```<set-status>``` operation in the Modified SFR construct.
+I seem to have forgotten to allow this--the most common status change.
 
 ## 23 January 2025
 ### Allow basic content in ```<reqtext>``` tags
