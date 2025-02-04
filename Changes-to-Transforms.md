@@ -9,6 +9,8 @@ This allows specification of text to appear in the Modified SFRs section of a PP
 
 See [Modified SFR Reform](https://github.com/commoncriteria/pp-template/wiki/Modified-SFR-Reform)
 
+### Added _mandatory_ as a possible status for the ```<set-status>``` operation in the Modified SFR construct.
+
 ## 23 January 2025
 ### Allow basic content in ```<reqtext>``` tags
 This allows the mixing of normal selections and assignments with the tabularized selections in a tabularized f-element title. This was needed because of the Crypto Catalog's new SFR FCS_OTV_EXT.1.
