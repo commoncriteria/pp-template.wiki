@@ -1,3 +1,11 @@
+## 19 February 2025
+### Added support for dependencies on selections within the reformed ```<modified-sfrs>``` tag
+If you add an _id_ to a selection under a ```<base-sfr-spec>``` tag in the new, reformed ```<modified-sfrs>``` construct,
+you can now reference the selection in a ```<depends>``` tag.
+
+If it works properly, the dependency will be displayed in the dependent SFR's header as a dependency on the Modified SFR. The downside is that 
+it will refer to the component rather than the element. But that's the best we can do on short notice.
+
 ## 29 January 2025
 ### Made optional the Security Objectives Rationale Section
 This way it can be left out if there are no Objectives of any kind in the document.
