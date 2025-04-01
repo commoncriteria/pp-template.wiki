@@ -4,7 +4,7 @@ The ```<CClaimsInfo>``` tag now includes an optional _cc-errata_ attribute that 
 
 If specified, the errata documents are automatically referenced in the Conformance Claims section and in the Bibliography.
 
-See  
+See [Conformance Claims](https://github.com/commoncriteria/pp-template/wiki/Conformance-Claims-2024).
 
 ## 19 February 2025
 ### Added support for dependencies on selections within the reformed ```<modified-sfrs>``` tag
