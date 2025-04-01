@@ -1,3 +1,11 @@
+## 1 April 2025
+### Added support for specifying the CC:2022 Errata version
+The ```<CClaimsInfo>``` tag now includes an optional _cc-errata_ attribute that allows a PP Author to specify the CC:2022 errata version that the document conforms to. Current legal values are "v1.0" and "v1,1".
+
+If specified, the errata documents are automatically referenced in the Conformance Claims section and in the Bibliography.
+
+See  
+
 ## 19 February 2025
 ### Added support for dependencies on selections within the reformed ```<modified-sfrs>``` tag
 If you add an _id_ to a selection under a ```<base-sfr-spec>``` tag in the new, reformed ```<modified-sfrs>``` construct,
