@@ -1,4 +1,4 @@
-Updated 16 December 2024
+Updated 1 April 2025
 
 The Conformance Claims section of most documents should be mostly boilerplate text. There is a new XML construct that automatically generates a Conformance Claims section based on information provided by the PP Author in the ```<CClaimsInfo>``` element. This construct is mandatory for CC:2022 documents.
 
@@ -19,10 +19,13 @@ All the information needed to generate a Conformance Claims section is provided 
 ```xml
 <CClaimsInfo 
     cc-version="cc-2022r1"                            <!-- CC Version: cc-2022r1 or cc-31r5   -->
+    cc-errata="v1.1"                                  <!-- CC:2022 errata version: v1.0 or v1.1 (optional) -->
     cc-approach="standard"                            <!-- Approach: standard or direct-rationale  -->
     display="no">                                     <!-- Should this info be displayed in the Conformance Claims section? -->
 ```
 The _cc-version_ attribute replaces the ```uses-cc2022``` preference for indicating that the document is using CC:2022 rather than the old CC 3.1. New legal values will be added as revisions to CC:2022 are released.
+
+The _cc-errata_ attribute allows the PP Author to specify the version of the CC:2022 errata that the document conforms to. If specified, the published errata document is automatically referenced in the Conformance Claims section and is added to the Bibliography.
 
 The _cc-approach_ attribute indicates whether the document is using the standard approach or the Direct Rationale approach. Direct Rationale is now fully supported by transforms.
 
