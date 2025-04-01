@@ -6,6 +6,9 @@ If specified, the errata documents are automatically referenced in the Conforman
 
 See [Conformance Claims](https://github.com/commoncriteria/pp-template/wiki/Conformance-Claims-2024).
 
+### Added support for base PP names to appear with threats in SFR Rationale table for Modules
+Actually, any threat that includes a ```<from>``` tag will now include the source of the threat in the tables. There is no change to the schema.
+
 ## 19 February 2025
 ### Added support for dependencies on selections within the reformed ```<modified-sfrs>``` tag
 If you add an _id_ to a selection under a ```<base-sfr-spec>``` tag in the new, reformed ```<modified-sfrs>``` construct,
