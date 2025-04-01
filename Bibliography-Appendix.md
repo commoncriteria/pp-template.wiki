@@ -1,10 +1,12 @@
-18 January 2024
+1 April 2024
 
 The Bibliography Appendix appears as the last Appendix in a PP. 
 
-If ```<using-cc2022>``` is specified in the [PP Preferences](https://github.com/commoncriteria/pp-template/wiki/PP-Preferences) section, then the Bibliography is automatically populated with the CC:2022 Parts and the CEM. 
+If the _cc-version_ attribute is set to _cc-2022r1_ in the Conformance Claims section, then the Bibliography is automatically populated with the CC:2022 Parts and the CEM. 
 
-If ```<using-cc2022>``` is not specified, then the Appendix is auto-populated with the CC 3.1r5 Parts, but not the CEM. So the CEM must be added manually.
+If _cc-2022r1_ is not specified, then the Appendix is auto-populated with the CC 3.1r5 Parts, but not the CEM. So the CEM must be added manually.
+
+If the _cc-errata_ attribute is specified in the Conformance Claims section, then the appropriate version of the CC:2022 errata documents is added.
 
 To manually add documents to the Bibliography, you must declare a Bibliography and fill in the ```<entry>```, ```<tag>```, and ```<description>``` elements. For example,
 
