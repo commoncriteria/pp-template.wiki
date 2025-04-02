@@ -1,4 +1,4 @@
-Updated 11 March 2024
+Updated 2 April 2025
 
 CC:2022: "The SPD describes the threats that are to be countered by the TOE, its operational environment, or a combination of the two. A threat consists of an adverse action performed by a threat agent on an asset. Adverse actions influence one or more properties of an asset from which that asset derives its value."
 
@@ -64,5 +64,29 @@ In Direct Rationale approach documents, each threat includes a description of th
           <addressed-by>FDP_RIP.2</addressed-by>
 			<rationale>This SFR addresses the threat by requiring the TOE or its platform to ensure that
 				residual data is purged from the system.</rationale>
+</threat>
+```
+
+### Inherited Threats in PP-Modules
+The ```<from>``` tag is used to indicate that a PP-Module inherits a threat from a Base PP. Starting now, inherited threats are documented in the Threats section along with the threats that are specific to the PP-Module (in the past inherited threats were not displayed). If an inherited threat does not include a ```<description>``` tag, a boilerplate description is output. Naturally, the remainder of the information appears in the TOE Security Functional Requirements Rationale table.
+
+```xml
+<threat name="T.UNAUTHORIZED_ADMINISTRATOR_ACCESS">
+    <from base="ND"/>
+    <description>This threat from the Network Device cPP also applies to the functionality defined in this PP-Module.</description>
+    <addressed-by>FAU_GEN.1/AuthSvr</addressed-by>
+       <rationale>
+            Mitigates the threat by implementing an audit mechanism to detect potential misuse of the TOE.
+       </rationale>
+    <addressed-by>FCS_CKM.3</addressed-by>
+       <rationale>
+            Mitigates the threat by implementing a cryptographic key access control mechanism to prevent compromise
+            of the data in transit confidentiality mechanisms.
+       </rationale>
+    <addressed-by>FCS_STG_EXT.1</addressed-by>
+       <rationale>
+            Mitigates the threat by implementing a secure cryptographic key storage mechanism to prevent compromise
+            of the data in transit confidentiality mechanisms.
+       </rationale>
 </threat>
 ```
