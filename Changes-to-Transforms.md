@@ -1,3 +1,9 @@
+## 2 April 2025
+### Added support for inheriting threats from Base PPs in PP-Modules
+The ```<CClaimsInfo>``` tag now includes an optional _cc-errata_ attribute that allows a PP Author to specify the CC:2022 errata version that the document conforms to. Current legal values are "v1.0" and "v1,1".
+
+See [Threats]().
+
 ## 1 April 2025
 ### Added support for specifying the CC:2022 Errata version
 The ```<CClaimsInfo>``` tag now includes an optional _cc-errata_ attribute that allows a PP Author to specify the CC:2022 errata version that the document conforms to. Current legal values are "v1.0" and "v1,1".
