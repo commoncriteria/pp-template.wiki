@@ -1,8 +1,10 @@
 ## 2 April 2025
 ### Added support for inheriting threats from Base PPs in PP-Modules
-The ```<CClaimsInfo>``` tag now includes an optional _cc-errata_ attribute that allows a PP Author to specify the CC:2022 errata version that the document conforms to. Current legal values are "v1.0" and "v1,1".
+The ```<from>``` tag is used within the ```<threat>``` tag to indicate that a threat in a PP-Module is inherited from a Base PP. This tag actually has existed for some time, but was not documented in this wiki.
 
-See [Threats]().
+The output of transforms has been modified to output the descriptions of the inherited threats (previously these were suppressed). And the SFR Requirements Rationale table has been modified to indicate that the threats are inherited.
+
+See [Threats](https://github.com/commoncriteria/pp-template/wiki/Threats-Section).
 
 ## 1 April 2025
 ### Added support for specifying the CC:2022 Errata version
