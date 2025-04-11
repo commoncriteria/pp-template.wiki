@@ -105,6 +105,9 @@ Alternative Method (Using git submodule update):
 ```
 
 ### Missing gh-pages branch
+Quickbuild fails if there is no gh-pages branch. The trick is to create an empty branch. This is how.
+
+If there are error messages, you can ignore them. It should work anyway.
 ```
     git switch --orphan gh-pages
     git commit --allow-empty -m "Initial commit on gh-pages branch"
