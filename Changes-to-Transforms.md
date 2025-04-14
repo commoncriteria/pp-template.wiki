@@ -1,3 +1,7 @@
+## 14 April 2025
+### Fixed iteration names from ```<base-sfr-spec>``` in Modules
+Iteration names were being converted to upper case when displayed as part of a modified SFR in a Module. The case of the iteration name is now preserved from the ```<base-sfr-spec>``` tag.
+
 ## 2 April 2025
 ### Added support for inheriting threats from Base PPs in PP-Modules
 The ```<from>``` tag is used within the ```<threat>``` tag to indicate that a threat in a PP-Module is inherited from a Base PP. This tag actually has existed for some time, but was not documented in this wiki.
