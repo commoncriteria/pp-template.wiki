@@ -78,10 +78,9 @@ Below is an example of a complete section. This one is pulled from the TLS FP.
           </notes>
       </componentneeded>
     </componentsneeded>
-    </h:p><h:p>
+    <h:p/>
       An ST must identify the applicable version of the PP or
       PP-Module and this Package in its conformance claims.
-      </h:p>
     </sec:Compliant_Targets_of_Evaluation>
 ```
 
