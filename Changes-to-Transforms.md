@@ -1,3 +1,9 @@
+## 30 April 2025
+### Added optional _extended_ attribute to ```<f-component>``` tag
+This attribute is optional, but eventually it will become mandatory for extended components if they are to be included in the ECD Appendix. We hope this will eliminate a kludge related to iterated extended components. And maybe we'll be able to finally get rid of the _invisible_ attribute. But for now, the attribute does nothing.
+
+By the way, there is no requirement in the CC that extended components have the "_EXT" extension.
+
 ## 14 April 2025
 ### Fixed iteration names from ```<base-sfr-spec>``` in Modules
 Iteration names were being converted to upper case when displayed as part of a modified SFR in a Module. The case of the iteration name is now preserved from the ```<base-sfr-spec>``` tag.
