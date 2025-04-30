@@ -1,4 +1,4 @@
-Updated 13 January 2025
+Updated 30 April 2025
 
 Each SFR is defined within an ```<f-component>``` element. Each f-component should have the following structure:
 
@@ -27,6 +27,7 @@ Each of these constructs is discussed below.
                id="sfr-fcs-cop-ext-1-skc"       <!-- Should look something like this, but it just needs to be unique in the document -->
                cc-id="fcs_cop_ext.1"            <!-- This is a lower-case version of the SFR name as it would appear in a document -->
                iteration="SKC"                  <!-- This attribute is required only if the SFR is an iteration --> 
+               extended="yes"                   <!-- Optional attribute denoting an extended component. Will eventually become mandatory. -->
                status="sel-based">              <!-- See below -->
 ```
 
@@ -37,6 +38,8 @@ If the _status_ attribute is not included, then the SFR status defaults to "mand
 The "invisible" status indicates a sham f-component that should not appear in the PP or SD. There used to be two primary use cases for "invisible:" 
 * In the past, a PP could impose audit events on an external document such as a Functional Package. This should never have been allowed, and it no longer supported. To support this abomination there needed to be a sham ```<f-component>``` in the PP to attach the audit events to. The correct way is to define the audit events in the Functional Package, or to iterate the SFR from the FP in the PP.
 * The use case that is still supported is when a PP includes iterations of Extended Components (e.g. FCS_COP_EXT.1/SKG, FCS_COP_EXT.1/Hash). In this case, the ECD section should not include copies of each iteration, but rather a single entry (e.g. for FCS_COP_EXT.1). One technique for doing this is to create an invisible version of the non-iterated component and include all the ECD information in there. And then exclude all ECD information from the iterated versions. 
+
+The addition of the _extended_ attribute is intended to eliminate the need for the _invisible_ status, but it is not yet implemented. 
 
 In Modules, most Components do not need the _status_ attribute. Their status is determined by the section they are in: ```<man-sfrs>```, ```<opt-sfrs>```, ```<obj-sfrs>```, ```<impl-dep-sfrs>```, or ```<sel-sfrs>```. 
 
