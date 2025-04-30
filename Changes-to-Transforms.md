@@ -1,6 +1,6 @@
 ## 30 April 2025
 ### Added optional _extended_ attribute to ```<f-component>``` tag
-This attribute is optional, but eventually it will become mandatory for extended components if they are to be included in the ECD Appendix. We hope this will eliminate a kludge related to iterated extended components. And maybe we'll be able to finally get rid of the _invisible_ attribute. But for now, the attribute does nothing.
+This attribute is optional, but eventually it will become mandatory for extended components if they are to be included in the ECD Appendix. We hope this will eliminate a kludge related to iterated extended components. And maybe we'll be able to finally get rid of the _invisible_ attribute. But for now, the attribute does nothing. The legal values are "yes" and "no," but only "yes" will likely be tested for.
 
 By the way, there is no requirement in the CC that extended components have the "_EXT" extension.
 
