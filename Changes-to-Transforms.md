@@ -1,4 +1,7 @@
 ## 30 April 2025
+### Turned off Automatic Expansion of First Occurrence of Abbreviations
+I didn't even know this was a thing, but it is now causing problems so from now on you will have to manually do this until somebody figures out a way to selectively turn off this feature.
+
 ### Added optional _extended_ attribute to ```<f-component>``` tag
 This attribute is optional, but eventually it will become mandatory for extended components if they are to be included in the ECD Appendix. We hope this will eliminate a kludge related to iterated extended components. And maybe we'll be able to finally get rid of the _invisible_ attribute. But for now, the attribute does nothing. The legal values are "yes" and "no," but only "yes" will likely be tested for.
 
