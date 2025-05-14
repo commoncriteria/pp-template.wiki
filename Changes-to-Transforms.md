@@ -1,3 +1,9 @@
+## 14 May 2025
+### Expanded Schema for Functional Packages
+* Allow the Introduction to include a Use Cases section
+* Allow the _invisible_ attribute on SFRs (for some reason this was not allowed in FPs)
+There were no changes to the handling of anything, so this should affect only the Validation of FPs and not the processing.
+
 ## 30 April 2025
 ### Turned off Automatic Expansion of First Occurrence of Abbreviations
 I didn't even know this was a thing, but it is now causing problems so from now on you will have to manually do this until somebody figures out a way to selectively turn off this feature.
