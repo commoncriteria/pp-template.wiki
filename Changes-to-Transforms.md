@@ -1,6 +1,7 @@
 ## 22 May 2025
-### Modified cPP.make
-* Needed changes to support generation of separate Supporting Documents for cPPs.
+### Modifications in Support of cPPs
+* Modified cPP.make to support generation of separate Supporting Documents for cPPs.
+* Fixed bug that Caused EAs for SARs to be displayed inline for cPPs and Modules.
 
 ## 14 May 2025
 ### Expanded Schema for Functional Packages
