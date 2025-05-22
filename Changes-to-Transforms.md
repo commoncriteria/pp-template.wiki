@@ -1,3 +1,7 @@
+## 22 May 2025
+### Modified cPP.make
+* Needed changes to support generation of separate Supporting Documents for cPPs.
+
 ## 14 May 2025
 ### Expanded Schema for Functional Packages
 * Allow the Introduction to include a Use Cases section
