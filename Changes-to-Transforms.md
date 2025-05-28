@@ -1,3 +1,11 @@
+## 28 May 2025
+### More cPP Support
+* Created a separate build target for cPPs in cPP.make and Helper.make so that 'release' and non-release builds are properly built.
+* That is:
+** Release builds have separate SDs for the EAs and optional, selection-based, etc. SFRs appear in Appendixes, and
+** Non-release builds have in-line EAs and optional, selection-based, etc. SFRs appear in Appendixes (just like a PP).
+* For this to work, cPPs must use the Makefile from FDEAA or FDEEE.
+
 ## 22 May 2025
 ### Modifications in Support of cPPs
 * Modified cPP.make to support generation of separate Supporting Documents for cPPs.
