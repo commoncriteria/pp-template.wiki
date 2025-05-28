@@ -34,6 +34,9 @@ the pp-template repo and selecting the ```--bare``` checkbox
 #### If creating a PP-Module, edit the Makefile in the main directory
 -  Replace ```include $(TRANS)/Helper.make``` with ```include $(TRANS)/module/Module.make```
 
+#### If creating a cPP, edit the Makefile in the main directory
+-  Replace ```include $(TRANS)/Helper.make``` with ```include $(TRANS)/module/cPP.make```
+
 #### Commit and push the project back to github
 ```
 git commit
