@@ -11,6 +11,8 @@ To declare a PP in XML, the first code in the document must be:
 The rest of the file consists of a single ```<PP>``` element that contains all the XML to generate the Protection Profile.
 If this is a cPP, the first element inside the ```<PP>``` element must be an empty ```<cPP/>``` element.
 
+Note that for a cPP to build correctly, it must include cPP.make in it's make file.
+
 ```xml
 <PP xmlns="https://niap-ccevs.org/cc/v1"
     xmlns:h="http://www.w3.org/1999/xhtml"
