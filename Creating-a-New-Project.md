@@ -37,7 +37,7 @@ the pp-template repo and selecting the ```--bare``` checkbox
 #### If creating a cPP, edit the Makefile in the main directory
 -  Replace ```include $(TRANS)/Helper.make``` with ```include $(TRANS)/module/cPP.make```
 
-#### Create an empty gh-pages branch
+#### If necessary, create an empty gh-pages branch
 
 ```
     git switch --orphan gh-pages
