@@ -1,6 +1,8 @@
 ## 9 June 2025
 ### Support for Suppressing NIAP Logo
-* Added a preference to the ```<pp-preference>``` tag to suppress display of the NIAP logo on the title page. You might want to do this for a cPP, since cPPs are not strictly NIAP documents. See PP Preferences.
+* Added a ```<suppress-niap-logo>``` preference to the ```<pp-preference>``` tag to suppress display of the NIAP logo on the title page. You might want to do this for a cPP, since cPPs are not strictly NIAP documents. 
+
+For details, see [PP Preferences](https://github.com/commoncriteria/pp-template/wiki/PP-Preferences).
 
 ## 28 May 2025
 ### More cPP Support
