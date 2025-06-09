@@ -1,3 +1,7 @@
+## 9 June 2025
+### Support for Suppressing NIAP Logo
+* Added a preference to the ```<pp-preference>``` tag to suppress display of the NIAP logo on the title page. You might want to do this for a cPP, since cPPs are not strictly NIAP documents. See PP Preferences.
+
 ## 28 May 2025
 ### More cPP Support
 * Created a separate build target for cPPs in cPP.make and Helper.make so that 'release' and non-release builds are properly built.
