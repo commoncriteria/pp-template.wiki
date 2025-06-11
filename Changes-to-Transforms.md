@@ -1,3 +1,10 @@
+## 11 June 2025
+### Support for Modules Inheriting Threats from Multiple Base PPs
+You can now have more than one ```<from>``` tag attached to a ```<threat>``` tag in a Module to indicate that a threat is inherited from more than one base PP. This results in the short names of the base PPs being displayed after the threat name in the Threats section and in the TOE Requirements Rationale table.
+
+See 
+
+
 ## 9 June 2025
 ### Support for Suppressing NIAP Logo
 * Added a ```<suppress-niap-logo>``` preference to the ```<pp-preference>``` tag to suppress display of the NIAP logo on the title page. You might want to do this for a cPP, since cPPs are not strictly NIAP documents. 
