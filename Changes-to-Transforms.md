@@ -2,7 +2,7 @@
 ### Support for Modules Inheriting Threats from Multiple Base PPs
 You can now have more than one ```<from>``` tag attached to a ```<threat>``` tag in a Module to indicate that a threat is inherited from more than one base PP. This results in the short names of the base PPs being displayed after the threat name in the Threats section and in the TOE Requirements Rationale table.
 
-See 
+See [Threats](https://github.com/commoncriteria/pp-template/wiki/Threats-Section).
 
 
 ## 9 June 2025
