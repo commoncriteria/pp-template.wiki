@@ -1,4 +1,4 @@
-Updated 2 April 2025
+Updated 11 June 2025
 
 CC:2022: "The SPD describes the threats that are to be countered by the TOE, its operational environment, or a combination of the two. A threat consists of an adverse action performed by a threat agent on an asset. Adverse actions influence one or more properties of an asset from which that asset derives its value."
 
@@ -90,3 +90,16 @@ The ```<from>``` tag is used to indicate that a PP-Module inherits a threat from
        </rationale>
 </threat>
 ```
+
+It is possible to inherit a single threat from more than one Base PP. To indicate this you simply add more than one ```<from>``` tag. And you can add a separate description for each ```<from>``` tag, or you can use a single description to cover all the Base PPs. Or you can probably do both (yes, you can have three descriptions if you really enjoy describing things). But there should be but one set of ```<addressed-by>``` SFRs for each threat.
+
+```xml
+<threat name="T.UNAUTHORIZED_ADMINISTRATOR_ACCESS">
+    <from base="ND"/>
+    <from base="mdf"/>
+    <description>This threat from the Network Device cPP and Mobile Device PP also applies to the functionality defined in this PP-Module. </description>
+    <addressed-by>FAU_GEN.1/AuthSvr</addressed-by>
+     ....
+</threat>
+```
+
