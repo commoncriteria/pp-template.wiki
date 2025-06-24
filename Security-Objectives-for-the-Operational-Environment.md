@@ -1,4 +1,4 @@
-8 December 2023
+24 June 2025
 
 CC:2022: "The operational environment of the TOE implements technical and procedural measures to assist the TOE in correctly providing its security functionality (which is defined by the security objectives for the TOE). This pair-wise solution is called the security objectives for the operational environment and consists of a set of statements describing the goals that the operational environment shall achieve."
 
@@ -16,7 +16,9 @@ Each ```<SOE>``` element has a _name_ attribute and an optional _id._ The _id_ i
 
 The SOE name should be of the form OE.OBJECTIVE_NAME where the name is unique in the document. Ideally, OE Objective names should be common across all PPs so that they can be maintained in a library. So you should try to use Objectives that you've seen before.
 
-Each ```<SOE>``` element includes a only description of the Objective.
+Each ```<SOE>``` element includes a only description of the Objective and an optional ```<consistency-rationale>``` tag, which may be empty.
+
+If the ```<consistency-rationale>``` is populated, the text may appear in the Consistency of OE section of a PP-Module for all base PPs. For modules, it is recommended that you use the ```<con-mod>``` construct to specify consistency rationales specific to a base PP.
 
 ```xml
 	<SOE name="OE.PHYSICAL_PROTECTION">
