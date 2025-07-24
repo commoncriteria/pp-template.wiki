@@ -53,8 +53,8 @@ PP-Modules seldom add SARs, and the SARs of the Base PP are used in an evaluatio
 
 > This PP-Module does not define any Security Assurance requirements. The SARs from the Base-PP must be satisfied.
 
-If the ```<mod-sars>``` tag includes at least one ```<a-component>``` tag, then the section is generated and it is filled with the SARs. See [Security Assurance Requirements](https://github.com/commoncriteria/pp-template/wiki/Security-Assurance-Requirements).
+If the ```<mod-sars>``` tag is non-empty, then the section is generated and it is filled with the SARs or whatever text is specified. See [Security Assurance Requirements](https://github.com/commoncriteria/pp-template/wiki/Security-Assurance-Requirements).
 
-Optional SARs are not specified in this section. They should appear in the ```<opt-sfrs>``` section. Don't ask. 
+Optional SARs are not specified in this section. They should appear in the ```<opt-sfrs>``` section. Why? Just because.
 
 
