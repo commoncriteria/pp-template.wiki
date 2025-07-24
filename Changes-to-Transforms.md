@@ -1,3 +1,8 @@
+## 24 July 2025
+### Fixed handling of SARs in PP-Modules
+In the unlikely event that a PP-Module specifies SARs beyond those specified in a base PP, it should now be handled correctly.
+Changes to both the schema and the transforms were necessary to handle a situation that no PP-Module currently introduces. But now we're ready.
+
 ## 11 June 2025
 ### Support for Modules Inheriting Threats from Multiple Base PPs
 You can now have more than one ```<from>``` tag attached to a ```<threat>``` tag in a Module to indicate that a threat is inherited from more than one base PP. This results in the short names of the base PPs being displayed after the threat name in the Threats section and in the TOE Requirements Rationale table.
