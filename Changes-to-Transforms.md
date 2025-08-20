@@ -1,3 +1,7 @@
+## 20 August 2025
+### Added many words to Auditable Events Section Boilerplate
+This should cause lots of words to be displayed at the top of the auditable events sections in all the documents, but I haven't tested it.
+
 ## 24 July 2025
 ### Fixed handling of SARs in PP-Modules
 In the unlikely event that a PP-Module specifies SARs beyond those specified in a base PP, it should now be handled correctly.
