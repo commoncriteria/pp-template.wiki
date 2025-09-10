@@ -8,7 +8,7 @@ The Assumptions element can be defined in the usual three ways:
 
   <sec:Assumptions>
 
-  <sec:assumptions title="Threats">
+  <sec:Assumptions title="Threats">
 ```
 In XML, the Assumptions section consists of an ```<assumptions>``` element that contains one or more ```<assumption>``` elements.
 
