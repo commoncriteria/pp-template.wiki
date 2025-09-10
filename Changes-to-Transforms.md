@@ -1,6 +1,11 @@
 ## 10 September 2025
+### Standardized Responses for Empty SPD and Objectives Sections
+Formerly, these boilerplate responses to empty Assumptions, SOs, SOEs, and OSPs sections were all over the place and often repeated. They have now been standardized for both PPs and Modules (Packages won't be handled until there is a problem).
+
+The boilerplate responses can be overridden specifying the ```boilerplate="no"``` attribute on the appropriate section.
+
 ### Allow whitespace between empty tags in CClaimsInfo
-If a tag within the ```CClaimsInfo``` tag is ```<whatever/>```, ```<whatever></whatever>```, or ```<whatever>   </whatever>``` it should be treated as an empty tag. I don't know why there could need to be whitespace in there, but now you can have it.
+If a tag within the ```<CClaimsInfo>``` tag is ```<whatever/>```, ```<whatever></whatever>```, or ```<whatever>   </whatever>``` it should be treated as an empty tag. I don't know why there would need to be whitespace in there, but now you can have it.
 
 ## 20 August 2025
 ### Added many words to Auditable Events Section Boilerplate
