@@ -1,3 +1,7 @@
+## 10 September 2025
+### Allow whitespace between empty tags in CClaimsInfo
+If a tag within the ```CClaimsInfo``` tag is ```<whatever/>```, ```<whatever></whatever>```, or ```<whatever>   </whatever>``` it should be treated as an empty tag. I don't know why there could need to be whitespace in there, but now you can have it.
+
 ## 20 August 2025
 ### Added many words to Auditable Events Section Boilerplate
 This should cause lots of words to be displayed at the top of the auditable events sections in all the documents, but I haven't tested it.
