@@ -1,3 +1,7 @@
+## 11 September 2025
+### Fixed Package Claims Section
+Fixed a bug that caused some boilerplate text to be displayed in the Package Claims section even if no packages are claimed. 
+
 ## 10 September 2025
 ### Standardized Responses for Empty SPD and Objectives Sections
 Formerly, these boilerplate responses to empty Assumptions, SOs, SOEs, and OSPs sections were all over the place and often repeated. They have now been standardized for both PPs and Modules (Packages won't be handled until there is a problem).
