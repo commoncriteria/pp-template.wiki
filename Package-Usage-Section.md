@@ -8,9 +8,9 @@ Create an optional section in the Introduction similar to the Use Cases Section 
 
 ```
 <package-usage-list>
-  <package-usage id="id-for-this-usage" ref="pkg-id">       <!-- pkg-id is from the include-pkg tag -->
-    <depends on="id-of-something"/>                <!-- optional dependencies for the usage. Package inclusion is assumed. -->
+  <package-usage ref="pkg-id">               <!-- pkg-id is from the include-pkg tag -->
     <usage id="usage-id" title="Title for Usage">    <!-- One or more usages -->
+      <depends on="id-of-something"/>                <!-- optional dependencies for the usage. Package inclusion is assumed. -->
       <description>
          Words describing the usage.
       </description>
@@ -18,6 +18,8 @@ Create an optional section in the Introduction similar to the Use Cases Section 
          The configuration for the usage. This will use the same nechanism as use cases.
       </config>
     </usage>
+       .
+       .
   </package-usage>
 </package-usage-list>
 ```
@@ -30,9 +32,7 @@ The schema:
   <element name="package-usage-list">
     <oneOrMore>
       <element name="package-usage">
-        <ref name="id-attr"/>
         <ref name="ref-id"/>
-        <optional><ref name="depends-pat"/></optional>
         <oneOrMore>
           <ref name="usage-pat"/>
         </oneOrMore>
@@ -44,6 +44,7 @@ The schema:
   <element name="usage">
     <ref name="id-attr"/>
     <ref name="title-attr"/>
+    <optional><ref name="depends-pat"/></optional>
     <ref name="description"/>
     <ref name="config"/>
   </element>
@@ -56,7 +57,7 @@ FIA_XCU_EXT.1.1 – both “verify” and “assert” must be selected because 
 
 ```
 <package-usage-list>
-  <package-usage id="id-for-this-usage" ref="pkg-x509">       <!-- pkg-id is from the include-pkg tag -->
+  <package-usage ref="pkg-x509">                          <!-- pkg-id is from the include-pkg tag -->
     <usage id="usage-id" title="Peer Certificate Validation Required">    <!-- One or more usages -->
       <description>
          In FIA_XCU_EXT.1.1, both “verify” and “assert” must be selected because the TOE is required to implement cryptographic
