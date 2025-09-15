@@ -158,6 +158,8 @@ or
 
 all the other combinations.
 
+What about allowing several specific assignment values? Or a range of assignment values. What about requiring a selection be available, but others are also allowed (non-exclusive).
+
 ```
   </package-usage>
 </package-usage-list>
