@@ -40,3 +40,4 @@ Welcome to the PP Developers Wiki.
 # Looking Forward
 * [Management Function Reform](https://github.com/commoncriteria/pp-template/wiki/Management-Function-Reform)
 * [Evaluation Activity Reform](https://github.com/commoncriteria/pp-template/wiki/Evaluation-Activity-Reform)
+* [Package Usage Section](https://github.com/commoncriteria/pp-template/wiki/Package-Usage-Section)
