@@ -148,17 +148,21 @@ FIA_XCU_EXT.2.1 – For the first selection, the TSF presumably obtains certific
     </usage>
 ```
  
-Do we need a way to express that the assignment must be filled out as so, and it must be selected, and no other assignments are allowed?
+Assignments:
 
-or
+Specify a value that must be set.
 
-Do we need a way to express that the assignment must be filled out as so, but it need not be selected, but no other assignments are allowed?
+Specify a range of values that is permitted.
 
-or 
+Specify one or more values, but allow others.
 
-all the other combinations.
+Specify a range of values that is permitted, and other values.
 
-What about allowing several specific assignment values? Or a range of assignment values. What about requiring a selection be available, but others are also allowed (non-exclusive).
+Specify a value or range of values that are not allowed to be specified.
+
+Assignments within a selection:
+
+Same as above where the assigned value is required to be selected, or allowed to be selected. 
 
 ```
   </package-usage>
