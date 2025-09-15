@@ -51,14 +51,17 @@ The schema:
 </define>
 ```
 
-Let's work some examples:
-
-FIA_XCU_EXT.1.1 – both “verify” and “assert” must be selected because the TOE is required to implement cryptographic protocols that validate peer certificates, and because it is required to support TLS mutual auth as a client it must also be able to assert its identity to a peer.
+Let's work some examples: (the ids in the below are all made up, the real ones need to be substituted)
 
 ```
 <package-usage-list>
   <package-usage ref="pkg-x509">                          <!-- pkg-id is from the include-pkg tag -->
-    <usage id="usage-id" title="Peer Certificate Validation Required">    <!-- One or more usages -->
+```
+
+FIA_XCU_EXT.1.1 – both “verify” and “assert” must be selected because the TOE is required to implement cryptographic protocols that validate peer certificates, and because it is required to support TLS mutual auth as a client it must also be able to assert its identity to a peer.
+
+```
+    <usage id="usage-x509-peercertval" title="Peer Certificate Validation Required in FIA_XCU.1.1">    <!-- One or more usages -->
       <description>
          In FIA_XCU_EXT.1.1, both “verify” and “assert” must be selected because the TOE is required to implement cryptographic
          protocols that validate peer certificates, and because it is required to support TLS mutual auth as a client it must also
@@ -69,9 +72,95 @@ FIA_XCU_EXT.1.1 – both “verify” and “assert” must be selected because 
           <ref-id>sel-fia-xcu-1-assert</ref-id>   <!-- But no need to use extern-doc as this is already in the include-pkg ref'd above -->
       </config>
     </usage>
+```
+
+FIA_X509_EXT.1.3 – the “invoke platform-provided functionality” selection should not be chosen because the entire mobile device is the TOE and there is no ‘platform’ in the OE. Additionally, there are several revocation methods that are permitted by the FP that we want to prohibit the selection of, and only limit the allowable selections to OCSP and CNSA CRL.
+
+```
+    <usage id="usage-x509-revocation" title="Limitations on Revocation Methods in FIA_X509_EXT.1.3">    <!-- One or more usages -->
+      <description>
+         In, FIA_X509_EXT.1.3, the “invoke platform-provided functionality” selection should not be chosen because the entire mobile
+         device is the TOE and there is no ‘platform’ in the OE. Additionally, there are several revocation methods that are permitted 
+         by the FP that we want to prohibit the selection of, and only limit the allowable selections to OCSP and CNSA CRL.
+      </description>
+      <config>
+          <ref-id>sel-fia-x509-ext-1-3-implfunc</ref-id> 
+          <not><ref-id>sel-fia-x509-ext-1-3-platfunc</ref-id></not> 
+          <not><ref-id>sel-fia-x509-ext-1-3-revocRFC</ref-id></not>
+          <not><ref-id>sel-fia-x509-ext-1-3-valper</ref-id></not>
+          <not><ref-id>sel-fia-x509-ext-1-3-adminnote</ref-id></not>
+          <not><ref-id>sel-fia-x509-ext-1-3-dirassoc</ref-id></not>
+      </config>
+    </usage>
+```
+
+FIA_X509_EXT.1.4 – the “invoke platform-provided functionality” selection should not be chosen for the same reason as above, and the “not obtain revocation status information…” should also not be chosen because the TSF is expected to always support revocation checking. For the second selection, if a network connection is used, we want to prohibit the “assignment: other” selection because only CRL/OCSP should be used (not sure if “CA” should be left in if that is ever considered to have a CRL distribution point or OCSP responder as part of it), and I believe we want to prohibit the use of a local source for revocation checking (unless cached CRLs are to be permitted, but I didn’t see that explicitly called out in the previous MDF PP).
+
+```
+    <usage id="usage-x509-revocationstatus" title="Limitations on Revocation Status in FIA_X509_EXT.1.4">    <!-- One or more usages -->
+      <description>
+        In FIA_X509_EXT.1.4, the “invoke platform-provided functionality” selection should not be chosen for the same reason as above,
+        and the “not obtain revocation status information…” should also not be chosen because the TSF is expected to always support revocation 
+        checking. For the second selection, if a network connection is used, we want to prohibit the “assignment: other” selection because 
+        only CRL/OCSP should be used (not sure if “CA” should be left in if that is ever considered to have a CRL distribution point or OCSP
+        responder as part of it), and I believe we want to prohibit the use of a local source for revocation checking (unless cached CRLs
+        are to be permitted, but I didn’t see that explicitly called out in the previous MDF PP).      
+      </description>
+      <config>
+          <ref-id>sel-fia-x509-ext-1-4-implfunc</ref-id> 
+          <not><ref-id>sel-fia-x509-ext-1-4-platfunc</ref-id></not>
+          <not><ref-id>sel-fia-x509-ext-1-4-notobtain</ref-id></not>
+          <not><ref-id>sel-fia-x509-ext-1-4-altsrcs</ref-id></not>
+          <not><ref-id>sel-fia-x509-ext-1-4-local</ref-id></not>
+      </config>
+    </usage>
+```
+
+FIA_XCU_EXT.2.1 – For the first selection, the TSF presumably obtains certificates for its own use by requesting them from an external CA, as the TOE itself does not have an embedded CA that it would either request or allow itself to obtain. For the selection involving supported protocols, we expect to make TLS mandatory, and we expect to mandate completing the assignment with HTTPS (at minimum); DTLS and IPsec/IKE remain optionally selectable, and SMIME and SSH are not claimed. And then in the second selection, we would eliminate selections for administrator and user authentication but add a selection for “code signing for mobile applications” which we could fill the assignment out with (but at least in the current version of the MDF PP this is still selectable and not mandated, but we need a way to communicate to the reader that filling out the assignment with this is an option, especially because this being chosen is a trigger for a sel-based SFR, which adds a whole other complication).
+
+```
+    <usage id="usage-x509-obtain" title="Limitations on Obtaining Certificates in FIA_XCU_EXT.2.1">    <!-- One or more usages -->
+      <description>
+        In FIA_XCU_EXT.2.1, For the first selection, the TSF presumably obtains certificates for its own use by requesting them from an external
+        CA, as the TOE itself does not have an embedded CA that it would either request or allow itself to obtain. For the selection involving
+        supported protocols, we expect to make TLS mandatory, and we expect to mandate completing the assignment with HTTPS (at minimum); DTLS
+        and IPsec/IKE remain optionally selectable, and SMIME and SSH are not claimed. And then in the second selection, we would eliminate
+        selections for administrator and user authentication but add a selection for “code signing for mobile applications” which we could fill
+        the assignment out with (but at least in the current version of the MDF PP this is still selectable and not mandated, but we need a way
+        to communicate to the reader that filling out the assignment with this is an option, especially because this being chosen is a trigger for
+        a sel-based SFR, which adds a whole other complication).
+      </description>
+      <config>
+          <ref-id>sel-fia-xcu-ext-2-1-reqcerts</ref-id> 
+          <ref-id>sel-fia-xcu-ext-2-1-externalCA</ref-id> 
+          <not><ref-id>sel-fia-xcu-ext-2-1-embedded</ref-id></not>
+          <not><ref-id>sel-fia-xcu-ext-2-1-obtembedded</ref-id></not>
+          <ref-id>sel-fia-xcu-ext-2-1-forTLS</ref-id>
+          <not><ref-id>sel-fia-xcu-ext-2-1-forSMIME</ref-id></not>
+          <not><ref-id>sel-fia-xcu-ext-2-1-forSSII</ref-id></not>
+          <ref-id>sel-fia-xcu-ext-2-1-forAsgnd</ref-id>                                    <!-- req to select below asgn -->
+          <set><ref-id>asn-fia-xcu-ext-2-1-for</ref-id><value>HTTPS</value></set>     <!-- can there be other assignments ?? I think so. -->
+          <not><ref-id>sel-fia-xcu-ext-2-1-admauth</ref-id></not>
+          <not><ref-id>sel-fia-xcu-ext-2-1-usrauth</ref-id></not>
+          <set><ref-id>asn-fia-xcu-ext-2-1-auth</ref-id><value>code signing for mobile applications</value></set>  <!-- not req to select -->
+ 
+      </config>
+    </usage>
+```
+ 
+Do we need a way to express that the assignment must be filled out as so, and it must be selected, and no other assignments are allowed?
+
+or
+
+Do we need a way to express that the assignment must be filled out as so, but it need not be selected, but no other assignments are allowed?
+
+or 
+
+all the other combinations.
+
+```
   </package-usage>
 </package-usage-list>
-
 ```
 
 
