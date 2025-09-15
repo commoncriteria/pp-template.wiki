@@ -22,6 +22,8 @@ Create an optional section in the Introduction similar to the Use Cases Section 
 </package-usage-list>
 ```
 
+We can push out the description for each usage in the Package Usage Section. We could also publish the details of the configuration, either in an appendix as is the case with use cases, or in the Section. I would rather not create another appendix (and am thinking about getting rid of the Use Case appendix). I guess it depends on how complicated the usage configurations can get.
+
 The schema:
 ```
 <define name="package-usage-list-pat">
@@ -48,9 +50,26 @@ The schema:
 </define>
 ```
 
-Let's work an example:
-```
+Let's work some examples:
 
+FIA_XCU_EXT.1.1 – both “verify” and “assert” must be selected because the TOE is required to implement cryptographic protocols that validate peer certificates, and because it is required to support TLS mutual auth as a client it must also be able to assert its identity to a peer.
+
+```
+<package-usage-list>
+  <package-usage id="id-for-this-usage" ref="pkg-x509">       <!-- pkg-id is from the include-pkg tag -->
+    <usage id="usage-id" title="Peer Certificate Validation Required">    <!-- One or more usages -->
+      <description>
+         In FIA_XCU_EXT.1.1, both “verify” and “assert” must be selected because the TOE is required to implement cryptographic
+         protocols that validate peer certificates, and because it is required to support TLS mutual auth as a client it must also
+         be able to assert its identity to a peer.
+      </description>
+      <config>
+          <ref-id>sel-fia-xcu-1-verify</ref-id>   <!-- Note these are external to this document, they are ids in the FP -->
+          <ref-id>sel-fia-xcu-1-assert</ref-id>   <!-- But no need to use extern-doc as this is already in the include-pkg ref'd above -->
+      </config>
+    </usage>
+  </package-usage>
+</package-usage-list>
 
 ```
 
