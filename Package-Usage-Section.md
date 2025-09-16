@@ -148,7 +148,7 @@ FIA_XCU_EXT.2.1 – For the first selection, the TSF presumably obtains certific
     </usage>
 ```
  
-Assignments:
+Assignments within selections might not be possible.
 
 Specify a value that must be set.
 
