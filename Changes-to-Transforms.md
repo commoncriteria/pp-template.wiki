@@ -1,3 +1,11 @@
+## 18 September 2025
+### ```<include-pkg>``` tags must use specific _id_ attributes for Functional Packages
+I believe this was an undocumented assumption made by the early developers judging by the code that processes external documents. You must use _id_s as follows:
+* SSH: "ssh"
+* TLS: "tls"
+* X.509: "X509"
+This is not actually a change to transforms, but simply an important change to the documentation.
+
 ## 11 September 2025
 ### Fixed Package Claims Section
 Fixed a bug that caused some boilerplate text to be displayed in the Package Claims section even if no packages are claimed. 
