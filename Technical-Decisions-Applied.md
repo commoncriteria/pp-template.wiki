@@ -1,6 +1,6 @@
-This is a proposed section at the beginning of a PP, Module, or Package to list the Technical Decisions that have been applied to the current document--an effective PP (or whatever).
+This is an optional section at the beginning of a PP, Module, or Package to list the Technical Decisions that have been applied to the current document--an effective PP (or whatever). It must appear directly after the Revision History. 
 
-Oldest listed first.
+If it is absent, nothing happens. If it is present, information listed in the ```<TD>``` elements is displayed in a table right after the Revision History.
 
 ```
 <TechnicalDecisionHistory>
@@ -20,4 +20,3 @@ Oldest listed first.
 
 ```
 
-If the element exists it would be displayed after the Revision History.
