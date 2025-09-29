@@ -41,3 +41,4 @@ Welcome to the PP Developers Wiki.
 * [Management Function Reform](https://github.com/commoncriteria/pp-template/wiki/Management-Function-Reform)
 * [Evaluation Activity Reform](https://github.com/commoncriteria/pp-template/wiki/Evaluation-Activity-Reform)
 * [Package Usage Section](https://github.com/commoncriteria/pp-template/wiki/Package-Usage-Section)
+* [Technical Decisions Applied](https://github.com/commoncriteria/pp-template/wiki/Technical-Decisions-Applied)
