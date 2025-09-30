@@ -10,6 +10,7 @@ Updated 14 February 2024
 * * [PP Overview](https://github.com/commoncriteria/pp-template/wiki/PP-Overview)
 * * [Terminology Sections](https://github.com/commoncriteria/pp-template/wiki/Terminology-Sections)
 * * [Use Cases Section](https://github.com/commoncriteria/pp-template/wiki/Use-Cases-Section)
+* * [Package Usage Section](https://github.com/commoncriteria/pp-template/wiki/Package-Usage-Section)
 * * [Platforms Declaration](https://github.com/commoncriteria/pp-template/wiki/Platforms-Declaration)
 * * [Features Declaration](https://github.com/commoncriteria/pp-template/wiki/Features-Declaration)
 * * [Other Introductory Sections](https://github.com/commoncriteria/pp-template/wiki/Other-Introductory-Sections)
