@@ -1,4 +1,9 @@
 ## 30 September 2025
+### Package Usage Section (Optional)
+PPs, Modules, and Packages now have an optional section that allows specification of required selections (and forbidden selections) within a Package imported by a base document. Currently, this construct merely output the information provided in the Package Usage Section. Eventually Package Usage will be supported by the automation system.
+
+See [Package Usage Section](https://github.com/commoncriteria/pp-template/wiki/Package-Usage-Section).
+
 ### Optional Table to Display Applied Technical Decisions Added
 In the event that NIAP chooses to implement the notion of "effective PPs," there is now a construct for displaying information about TDs that have been applied to a PP, Module, or Package.
 
