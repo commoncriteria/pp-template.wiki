@@ -1,9 +1,8 @@
 ## 30 September 2025
-### Table to Display Applied Technical Decisions Added
+### Optional Table to Display Applied Technical Decisions Added
 In the event that NIAP chooses to implement the notion of "effective PPs," there is now a construct for displaying information about TDs that have been applied to a PP, Module, or Package.
 
-See, 
-
+See, [Technical Decisions Applied](https://github.com/commoncriteria/pp-template/wiki/Technical-Decisions-Applied)
 
 ## 18 September 2025
 ### ```<include-pkg>``` tags must use specific _id_ attributes for Functional Packages
