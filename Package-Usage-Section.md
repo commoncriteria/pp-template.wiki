@@ -2,20 +2,20 @@
 
 Sometimes there are restrictions imposed on selections within Functional Packages when the FPs are claimed by PPs or PP-Modules. These are generally specified using words within App Notes or introductory text within the PP or PP-Module, but this method does not support automation.
 
-This is my proposal:
+There is now optional section that should be placed in the Introduction after Use Cases (if any). 
 
-Create an optional section in the Introduction similar to the Use Cases Section that contains some introductory text (possibly boilerplate)
+The section should contain introductory text and then the following contruct:
 
 ```
 <package-usage-list>
-  <package-usage ref="pkg-id">               <!-- pkg-id is from the include-pkg tag -->
+  <package-usage ref="X509">               <!-- pkg-id is from the include-pkg tag -->
     <usage id="usage-id" title="Title for Usage">    <!-- One or more usages -->
       <depends on="id-of-something"/>                <!-- optional dependencies for the usage. Package inclusion is assumed. -->
       <description>
          Words describing the usage.
       </description>
       <config>
-         The configuration for the usage. This will use the same nechanism as use cases.
+         The configuration for the usage. This will use the same mechanism as use cases. For now it is ignored.
       </config>
     </usage>
        .
@@ -24,7 +24,9 @@ Create an optional section in the Introduction similar to the Use Cases Section 
 </package-usage-list>
 ```
 
-We can push out the description for each usage in the Package Usage Section. We could also publish the details of the configuration, either in an appendix as is the case with use cases, or in the Section. I would rather not create another appendix (and am thinking about getting rid of the Use Case appendix). I guess it depends on how complicated the usage configurations can get.
+The description is displayed in the Package Usage Section. 
+
+For now, the ```<config>``` is ignored. Eventually it will feed the automation system for ST creation.
 
 The schema:
 ```
@@ -138,11 +140,11 @@ FIA_XCU_EXT.2.1 – For the first selection, the TSF presumably obtains certific
           <ref-id>sel-fia-xcu-ext-2-1-forTLS</ref-id>
           <not><ref-id>sel-fia-xcu-ext-2-1-forSMIME</ref-id></not>
           <not><ref-id>sel-fia-xcu-ext-2-1-forSSII</ref-id></not>
-          <ref-id>sel-fia-xcu-ext-2-1-forAsgnd</ref-id>                                    <!-- req to select below asgn -->
-          <set><ref-id>asn-fia-xcu-ext-2-1-for</ref-id><value>HTTPS</value></set>     <!-- can there be other assignments ?? I think so. -->
+          <ref-id>sel-fia-xcu-ext-2-1-forAsgnd</ref-id>                               
+<!-- (not supported)         <set><ref-id>asn-fia-xcu-ext-2-1-for</ref-id><value>HTTPS</value></set>      -->
           <not><ref-id>sel-fia-xcu-ext-2-1-admauth</ref-id></not>
           <not><ref-id>sel-fia-xcu-ext-2-1-usrauth</ref-id></not>
-          <set><ref-id>asn-fia-xcu-ext-2-1-auth</ref-id><value>code signing for mobile applications</value></set>  <!-- not req to select -->
+<!-- (not supported)         <set><ref-id>asn-fia-xcu-ext-2-1-auth</ref-id><value>code signing for mobile applications</value></set>  -->
  
       </config>
     </usage>
