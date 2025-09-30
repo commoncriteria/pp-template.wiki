@@ -1,3 +1,10 @@
+## 30 September 2025
+### Table to Display Applied Technical Decisions Added
+In the event that NIAP chooses to implement the notion of "effective PPs," there is now a construct for displaying information about TDs that have been applied to a PP, Module, or Package.
+
+See, 
+
+
 ## 18 September 2025
 ### ```<include-pkg>``` tags must use specific _id_ attributes for Functional Packages
 I believe this was an undocumented assumption made by the early developers judging by the code that processes external documents. You must use _id_s as follows:
