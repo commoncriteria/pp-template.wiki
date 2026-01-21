@@ -1,4 +1,4 @@
-Updated 29 January 2024
+Updated 21 January 2026
 
 ## Terminology Sections
 
@@ -27,6 +27,18 @@ If there are boilerplate CC Terms that you do not want to appear in your documen
 ```xml
   <tech-terms>
      <suppress>Distributed TOE</suppress>
+     <term> ....
+        .
+        .
+  </tech-terms>
+```
+
+If there are multiple boilerplate terms that need suppressing, include them separated by commas' But for some reason it works only if there 
+are no spaces between the terms.
+
+```xml
+  <tech-terms>
+     <suppress>Distributed TOE,Extended Package</suppress>
      <term> ....
         .
         .
