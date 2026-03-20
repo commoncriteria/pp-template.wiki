@@ -1,4 +1,4 @@
-Updated 19 December 2023
+Updated 20 March 2026
 
 Audit Tables can be automatically generated for [Audit Events](https://github.com/commoncriteria/pp-template/wiki/Audit-Events) that are defined using the ```<audit-event>``` tag as part of a ```<f-component>``` element. This requires that the ```<audit-events-in-sfrs/>``` tag be specified in the ```<pp-preferences>``` element near the top of the XML document. Soon this will be the default. 
 
@@ -79,7 +79,7 @@ Audit tables that appear in Appendixes A and B of PPs and Packages are automatic
         <xref g="t-audit-optional"/>
         <xref g="t-audit-objective"/>
         <xref g="t-audit-sel-based"/>
-        <xref g="t-audit-impl-dep"/>
+        <xref g="t-audit-feat-based"/>   <!-- For implementation-dependent -->
 ```
 The _g_ attribute to ```<xref>``` is used only to reference these predefined tables. To reference all other tables use the _to_ attribute.
 
