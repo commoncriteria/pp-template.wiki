@@ -1,5 +1,5 @@
 ## 20 March 2025
-### Corrected error with referenced to the impl-dep audit table
+### Corrected error with references to the impl-dep audit table
 The impl-dep audit table should be referred to using the predefined id _t-audit-feat-based_.
 e.d. ```<xref g="t-audit-feat-based/>```
 
