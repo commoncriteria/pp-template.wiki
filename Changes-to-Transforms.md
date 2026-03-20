@@ -1,3 +1,8 @@
+## 20 March 2025
+### Corrected error with referenced to the impl-dep audit table
+The impl-dep audit table should be referred to using the predefined id _t-audit-feat-based_.
+e.d. ```<xref g="t-audit-feat-based/>```
+
 ## 30 September 2025
 ### Package Usage Section (Optional)
 PPs, Modules, and Packages now have an optional section that allows specification of required selections (and forbidden selections) within a Package imported by a base document. Currently, this construct merely output the information provided in the Package Usage Section. Eventually Package Usage will be supported by the automation system.
