@@ -1,7 +1,7 @@
 ## 20 March 2025
 ### Corrected error with references to the impl-dep audit table
 The impl-dep audit table should be referred to using the predefined id _t-audit-feat-based_.
-e.d. ```<xref g="t-audit-feat-based/>```
+e.g. ```<xref g="t-audit-feat-based/>```
 
 ## 30 September 2025
 ### Package Usage Section (Optional)
