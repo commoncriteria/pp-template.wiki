@@ -3,6 +3,7 @@ Updated 14 February 2024
 [Declaring a PP in XML](https://github.com/commoncriteria/pp-template/wiki/PP-XML-Declaration)
 * [PP Reference](https://github.com/commoncriteria/pp-template/wiki/PP-Reference)
 * [Revision History](https://github.com/commoncriteria/pp-template/wiki/Revision-History)
+* [TDs Applied (optional)](https://github.com/commoncriteria/pp-template/wiki/Technical-Decisions-Applied)
 * [Included Packages](https://github.com/commoncriteria/pp-template/wiki/Included-Packages)
 * [Modules Reference](https://github.com/commoncriteria/pp-template/wiki/Modules-Reference)
 * [PP Preferences](https://github.com/commoncriteria/pp-template/wiki/PP-Preferences)
