@@ -1,7 +1,16 @@
+## 14 May 2026
+### Testlist modifications
+Previously everything in a `<testlist>` would be indented in an unordered list. Modified so that only the `<test>` tags are indented and normal text nodes are not.
+
 ## 20 March 2026
 ### Corrected error with references to the impl-dep audit table
 The impl-dep audit table should be referred to using the predefined id _t-audit-feat-based_.
 e.g. ```<xref g="t-audit-feat-based/>```
+
+## 29 October 2025
+### Fixed extraneous whitespace in selectable's
+Removed extra whitespace that exists in a selectable in order to produce cleaner HTML output.
+
 
 ## 30 September 2025
 ### Package Usage Section (Optional)
