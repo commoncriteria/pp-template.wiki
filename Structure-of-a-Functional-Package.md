@@ -3,6 +3,7 @@ Updated 14 February 2024
 [Declaring an FP in XML](https://github.com/commoncriteria/pp-template/wiki/Declaring-an-FP-in-XML)
 * [PP Reference](https://github.com/commoncriteria/pp-template/wiki/PP-Reference)
 * [Revision History](https://github.com/commoncriteria/pp-template/wiki/Revision-History)
+* [TDs Applied (optional)](https://github.com/commoncriteria/pp-template/wiki/Technical-Decisions-Applied)
 * [PP Preferences](https://github.com/commoncriteria/pp-template/wiki/PP-Preferences)
 * [Introduction](https://github.com/commoncriteria/pp-template/wiki/Introduction-Section)
 * * [FP Overview](https://github.com/commoncriteria/pp-template/wiki/Package-Overview)
