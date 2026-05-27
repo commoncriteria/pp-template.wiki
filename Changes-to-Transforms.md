@@ -1,3 +1,12 @@
+## 27 May 2026
+### Added optional PP Effective Date
+Added the optional ```<PPEffDate>``` tag to the ```<ReferenceTable>``` tag. This is the information that is displayed on the title page of PPs, Modules, and Packages. The effective date is the date of the more recent TD that is applied to the document. 
+
+See [PP Reference](https://github.com/commoncriteria/pp-template/wiki/PP-Reference)
+
+### Added ```<affects>``` tag to the TD Table
+The ```<affects>``` tag contains a list of references to the __id__ attributes of the ```<f-element>``` and ```<f-component>``` tags that are modified by each TD. This information is used by the automation system and is not displayed.
+
 ## 14 May 2026
 ### Testlist modifications
 Previously everything in a `<testlist>` would be indented in an unordered list. Modified so that only the `<test>` tags are indented and normal text nodes are not. Text that prefaces a list of tests should be included within the `<testlist>` tag instead of outside of the tag, in order for automation to be able to link this text to a list of tests.
