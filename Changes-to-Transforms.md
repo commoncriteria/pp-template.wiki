@@ -7,6 +7,8 @@ See [PP Reference](https://github.com/commoncriteria/pp-template/wiki/PP-Referen
 ### Added ```<affects>``` tag to the TD Table
 The ```<affects>``` tag contains a list of references to the __id__ attributes of the ```<f-element>``` and ```<f-component>``` tags that are modified by each TD. This information is used by the automation system and is not displayed.
 
+See [Technical Decisions Applied](https://github.com/commoncriteria/pp-template/wiki/Technical-Decisions-Applied)
+
 ## 14 May 2026
 ### Testlist modifications
 Previously everything in a `<testlist>` would be indented in an unordered list. Modified so that only the `<test>` tags are indented and normal text nodes are not. Text that prefaces a list of tests should be included within the `<testlist>` tag instead of outside of the tag, in order for automation to be able to link this text to a list of tests.
