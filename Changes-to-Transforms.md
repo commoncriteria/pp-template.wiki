@@ -1,6 +1,6 @@
 ## 14 May 2026
 ### Testlist modifications
-Previously everything in a `<testlist>` would be indented in an unordered list. Modified so that only the `<test>` tags are indented and normal text nodes are not.
+Previously everything in a `<testlist>` would be indented in an unordered list. Modified so that only the `<test>` tags are indented and normal text nodes are not. Text that prefaces a list of tests should be included within the `<testlist>` tag instead of outside of the tag, in order for automation to be able to link this text to a list of tests.
 
 ## 20 March 2026
 ### Corrected error with references to the impl-dep audit table
