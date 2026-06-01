@@ -2,7 +2,7 @@
 ### Fixed bug with TOC entries for new-style Modified SFRs in Modules
 All Modules should be rebuilt with the latest transforms.
 
-### Added "v2.0" as a legal value for the cc-errata attribute under Conformance Claims.
+### Added "v1.2" as a legal value for the cc-errata attribute under Conformance Claims.
 
 ## 27 May 2026
 ### Added optional PP Effective Date
