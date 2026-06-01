@@ -1,3 +1,7 @@
+## 1 Jun 2026
+### Fixed bug with TOC entries for new-style Modified SFRs in Modules
+All Modules should be rebuilt with the latest transforms.
+
 ## 27 May 2026
 ### Added optional PP Effective Date
 Added the optional ```<PPEffDate>``` tag to the ```<ReferenceTable>``` tag. This is the information that is displayed on the title page of PPs, Modules, and Packages. The effective date is the date of the more recent TD that is applied to the document. 
