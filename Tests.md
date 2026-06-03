@@ -1,4 +1,4 @@
-10 January 2024
+3 June 2026
 
 ## The Current "Structure" for ```<Tests>```
 The ```<Tests>``` section describes tests that are intended to show that the TOE meets the associated SFR. This section has traditionally been structured fairly loosely in order to allow a wide variety of ways to describe testing. As a result, the quality of tests in NIAP protection profiles has been quite uneven. In the near future, we hope to have a more more structured format for the ```<Tests>``` section to try to force some rigor on test development, but for now the section looks something like this:
@@ -63,7 +63,8 @@ The ```<testlist>``` element can be be combined with free text.
 ### Conditional Tests
 Many PPs contain conditional tests. Often these are simply indicated by sticking "[conditional]" in front of the description of the test. Ideally, conditional tests should depend on automatable conditions, for example, a selection, use case, platform, package inclusion, or feature. This way, the conditional tests can be discarded during ST development so no evaluator or validator ever has to look at them.
 
-Conditional tests are currently expressed by using the ```<depends>``` tag at the beginning of the element that encloses the test. In this case, we use the ```<h:div>``` tag as a way to group the dependency together with the text of the test. The condition in the dependency references a platform that is declared elsewhere. See [Platforms Declaration](https://github.com/commoncriteria/pp-template/wiki/Platforms-Declaration). Currently, this construct is used only in the AppPP.
+Conditional tests are currently expressed by using the ```<depends>``` tag at the beginning of the element that encloses the test. In this case, we use the ```<h:div>``` tag as a way to group the dependency together with the text of the test. The condition in the dependency references a platform that is declared elsewhere. See [Platforms Declaration](https://github.com/commoncriteria/pp-template/wiki/Platforms-Declaration). 
+
 ```xml
 	<Tests>
 		If a container image is claimed, the evaluator shall verify that application updates are distributed as container images.
@@ -84,3 +85,16 @@ Conditional tests are currently expressed by using the ```<depends>``` tag at th
                 </h:div>
 	</Tests>
 ```
+
+Testlists can also be conditional. This can eliminate the need for the clunky ```<h:div>``` construct:
+```
+            <testlist>
+                 <depends on="something"/>
+                 <test>
+                       blah blah blah
+                 </test>
+                   . 
+                   .
+            </testlist>
+```
+
