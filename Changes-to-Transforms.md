@@ -2,7 +2,10 @@
 ### Added support for dependencies on ```<testlist>``` tags.
 So now both ```<test>``` and ```<testlist>``` tags can be conditional.
 
+### Added support for complicated document references in the Conformance Claims Section
+Eventually, the ```<include-pkg>```, ```<module>```, and ```<base-pp>``` tags will be replaced or will refer to document references in the Conformance Claims section rather  than directly reference documents themselves. This is the first step in making this happen. For the time being, both the old-style textual document specifications and the new-style references are supported in the Conformance Claims section, but the other tags (particularly the ```<base-pp>``` tag) are still needed.
 
+See [Conformance Claims](https://github.com/commoncriteria/pp-template/wiki/Conformance-Claims-2024)
 
 ## 1 Jun 2026
 ### Fixed bug with TOC entries for new-style Modified SFRs in Modules
