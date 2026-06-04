@@ -1,8 +1,30 @@
-Updated 1 April 2025
+Updated 4 June 2026
 
 The Conformance Claims section of most documents should be mostly boilerplate text. There is a new XML construct that automatically generates a Conformance Claims section based on information provided by the PP Author in the ```<CClaimsInfo>``` element. This construct is mandatory for CC:2022 documents.
 
 As of 16 December 2024, the ```<CClaimsInfo>``` tag must be used to for specifying Conformance Claims and the ```<cclaims>``` tag is no longer supported.
+
+As of 4 June 2026, the ```<PP-cc-ref>```, ```<Mod-pp-ref>```, ```<FP-cc-ref>```, ```<AP-cc-ref>```, and ```<EM-cc-ref>``` tags may contain either text or a more elaborate document reference defined below. Eventually these document references in the Conformance Claims section will replace document references in the ```<include-pkg>```, ```<module>```, and ```<base-pp>``` tags. 
+
+```
+    <FP-cc-ref conf="conformant" 
+       <cc-doc-ref id="X509"                           <!-- id attribute should be identical to the github repo name for the document --> 
+	           name="Functional Package for X.509"      <!-- technically optional, but really necessary -->
+	           version="1.0"                            <!-- technically optional, but really necessary -->
+	           short="X.509"                            <!-- totally optional --> 
+		   product=""                               <!-- totally optional -->
+		   plural="">                                <!-- totally optional --> 
+		<git>                                         <!-- optional, but often necessary -->
+		    <url>https://github.com/commoncriteria/X509</url>     <!-- path to github repo -->
+		    <branch>release-1.0</branch>                          <!-- guthub branch -->
+		</git>
+		<url><![CDATA[https://www.niap-ccevs.org/protectionprofiles/511]]></url>   <!-- path to doc on NIAP site -->
+		<depends on="some-condition"/>                     <!-- optional dependency for inclusion of document -->
+	</cc-doc-ref>
+    </FP-cc-ref>
+```
+
+Additionally, documents can be included with dependencies. For example, if a Package is included depending on a use-case or other condition, this can be specified in the ```<cc-doc-ref>``` tag. This condition is used by the Security Target Generator and is not displayed in the Conformance Claims section.
 
 ### Declaring the Conformance Claims section
 The Conformance Claims section should defined using the ```<section>``` element:
