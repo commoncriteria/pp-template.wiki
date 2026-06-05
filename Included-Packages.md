@@ -1,6 +1,8 @@
-Updated 18 September 2025
+Updated 5 June 2026
 
 The Included Packages section specifies the Functional Packages that may be claimed in an evaluation against this PP or PP-Module. 
+
+This section will eventually be deprecated replaced by references to Packages in the Conformance Claims section.
 
 Assurance Packages are currently not supported in this construct.
 
