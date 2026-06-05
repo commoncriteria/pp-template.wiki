@@ -1,4 +1,4 @@
-Updated 22 January 2024
+Updated 5 June 2026
 
 After the Terminology Sections, the Introduction can have as many other sections as the PP Author wants to write. Each new section should have the following form:
 
@@ -22,4 +22,7 @@ In addition to Use Cases, Platforms, and Features, popular topics for Other Intr
 
 Functional Packages generally have a [Compliant Targets of Evaluation](https://github.com/commoncriteria/pp-template/wiki/Compliant-Targets-of-Evaluation-for-FPs) section, but generally no others unless there is some other issue related to the Package that requires clarification or explanation. 
 
+## A Note on Section Depth
+
+Sections and headers cannot go deeper than 6 levels. This is because the code that generates the Table of Contents uses a fixed length array to track the section numbers.
 
