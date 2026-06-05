@@ -1,3 +1,7 @@
+## 5 Jun 2026
+### A Note on Section and Header Depth
+We have just discovered that Sections and headers cannot go deeper than 6 levels because the code that generates the Table of Contents uses a fixed-length array to track the section numbers. So, rather than using sections or headers for deep sections, use straight HTML paragraphs with bolded text for headers. You probably don't want the sections that deep in the TOC anyway.
+
 ## 4 Jun 2026
 ### Added support for dependencies on ```<testlist>``` tags.
 So now both ```<test>``` and ```<testlist>``` tags can be conditional.
