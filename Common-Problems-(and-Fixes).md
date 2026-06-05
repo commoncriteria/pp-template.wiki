@@ -1,3 +1,9 @@
+## QuickBuild fails with __IndexError: list index out of range__
+
+This is probably caused by going too deep on ```<sections>``` or HTML headers. The failure happens during generation of the Table of Contents if section numbers go more than 6 levels deep. The build process uses a fix length array to track section numbers.
+
+The solution is to use other XML and HTML tags besides ```<section>``` and ```<h4>``` etc.
+
 ## Forgetting to checkout the transforms ##
 
 ```bash
