@@ -1,3 +1,7 @@
+## 21 Aug 2026
+### Add ```<PPTitle>``` tag to ```<PPReference>``` for PP-Modules
+This allows us to standardize the way documents are referenced from other documents. Soon all document references will be defined in the Conformance Claims section, and then merely referenced from other places. This change also broke validation for all the PP-Modules.
+
 ## 19 Aug 2026
 ### Replace "Base-PP" with "base PP" everywhere
 This is a change made in CC:2022. Just getting around to fixing it. Not tested, but what could possibly go wrong? 
