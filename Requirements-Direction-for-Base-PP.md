@@ -1,8 +1,8 @@
-Updated 9 September 2024
+Updated 27 August 2026
 
 PP-Modules must declare at least one Base PP for them to be in a configuration with. For some reason, this is called a "Security Functional Requirements Direction." The structure in XML is as follows:
 
-* Base-PP Declaration and Reference (```<base-pp>```, ```<git>```, ```<url>```, and ```<branch>```)
+* Base-PP Declaration and Reference (```<base-pp>```)
 * * SFR Direction (```<sec-func-req-dir>```)
 * * Modified SFRs (```<modified-sfrs>```)
 * * Additional SFRs (```<additional-sfrs>```)
@@ -14,23 +14,14 @@ PP-Modules must declare at least one Base PP for them to be in a configuration w
 
 ## Base-Specific Requirements
 ### Base PP Declaration and Reference
-Base PPs are declared using the ```<base-pp>``` element. The published documents are referenced using the ```<url>``` and ```<branch>``` tags as follows:
+Base PPs are declared using the ```<base-pp>``` element. As of September 2026, the only attribute is _ref_, which should be set to the _id_ of the ```<cc-doc-ref>``` tag corresponding to the base PP in the Conformance Claims section. It is no longer allowed to point to the document from here.
+
+Note that the _id_ of the ```<cc-doc-ref>``` must be identical to the github directory name of the base PP's repo. 
+
+See [Conformance Claims](https://github.com/commoncriteria/pp-template/wiki/Conformance-Claims-2024)
+
 ```xml
-    <base-pp id="bpp-mdf"                                                # unique ID within this document
-             name="Protection Profile for Mobile Device Fundamentals"    # Full name of Base PP
-             short="mdf"                                                 # short name of Base PP
-             product="Mobile Device"                                     # Base PP Product
-             version="3.3">                                              # Base PP version
-
-      # Reference to Github repo of Base PP. 
-      # If there is none, then this is omitted
-      <git>
-	<url>https://github.com/commoncriteria/mobile-device</url>       # URL of base PP github repo 
-	<branch>release-3.3</branch>                                     # Github branch of release version 
-      </git>
-
-      # URL of Base PP on the NIAP website
-      <url>https://www.niap-ccevs.org/protectionprofiles/468</url>
+    <base-pp ref="mobile-device">
 ```
 
 ### Security Functional Requirements Direction
