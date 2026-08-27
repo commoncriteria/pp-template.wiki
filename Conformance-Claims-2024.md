@@ -1,30 +1,43 @@
-Updated 4 June 2026
+Updated 27 Aug 2026
 
 The Conformance Claims section of most documents should be mostly boilerplate text. There is a new XML construct that automatically generates a Conformance Claims section based on information provided by the PP Author in the ```<CClaimsInfo>``` element. This construct is mandatory for CC:2022 documents.
 
 As of 16 December 2024, the ```<CClaimsInfo>``` tag must be used to for specifying Conformance Claims and the ```<cclaims>``` tag is no longer supported.
 
-As of 4 June 2026, the ```<PP-cc-ref>```, ```<Mod-pp-ref>```, ```<FP-cc-ref>```, ```<AP-cc-ref>```, and ```<EM-cc-ref>``` tags may contain either text or a more elaborate document reference defined below. Eventually these document references in the Conformance Claims section will replace document references in the ```<include-pkg>```, ```<module>```, and ```<base-pp>``` tags. 
+As of September 2026, all references to other Protection Profiles, Collaborative Protection Profiles, PP Modules, Functional Packages, Assurance Packages, and Evaluation Methods documents will be defined here. These relationships will no longer be defined in ```<include-pkg>```, ```<module>```, and ```<base-pp>``` tags. 
+
+The ```cc-doc-ref``` tag replaces the above tags for defining references to external documents. This tag takes two general forms: If the referenced document has a github repo, then use the ```<git>``` subtag:
 
 ```
     <FP-cc-ref conf="conformant" 
-       <cc-doc-ref id="X509"                           <!-- id attribute should be identical to the github repo name for the document --> 
-	           name="Functional Package for X.509"      <!-- technically optional, but really necessary -->
-	           version="1.0"                            <!-- technically optional, but really necessary -->
-	           short="X.509"                            <!-- totally optional --> 
-		   product=""                               <!-- totally optional -->
-		   plural="">                                <!-- totally optional --> 
-		<git>                                         <!-- optional, but often necessary -->
+       <cc-doc-ref> 
+		<git>
 		    <url>https://github.com/commoncriteria/X509</url>     <!-- path to github repo -->
-		    <branch>release-1.0</branch>                          <!-- guthub branch -->
+		    <branch>release-1.0</branch>                          <!-- github branch -->
 		</git>
-		<url><![CDATA[https://www.niap-ccevs.org/protectionprofiles/511]]></url>   <!-- path to doc on NIAP site -->
-		<depends on="some-condition"/>                     <!-- optional dependency for inclusion of document -->
+		<url>https://www.niap-ccevs.org/protectionprofiles/511></url>   <!-- path to doc or doc folder on NIAP site -->
 	</cc-doc-ref>
     </FP-cc-ref>
 ```
 
-Additionally, documents can be included with dependencies. For example, if a Package is included depending on a use-case or other condition, this can be specified in the ```<cc-doc-ref>``` tag. This condition is used by the Security Target Generator and is not displayed in the Conformance Claims section.
+If the document does not have a git repo, then use the attributes to fill out information about the document:
+
+```
+    <AP-cc-ref conf="conformant" 
+       <cc-doc-ref id="FR"                           <!-- id attribute should be identical to the github repo directory for the document --> 
+	           name="Assurance Package for Flaw Remediation"      
+	           version="1.0"                            
+	           short="FR"                             
+		   product="Flaw Remediation"     
+		   plural="Flaw Remediations">     
+		<url>https://www.niap-ccevs.org/protectionprofiles/488</url>   <!-- path to doc on NIAP site -->
+	</cc-doc-ref>
+    </AP-cc-ref>
+```
+
+Every ```<cc-doc-ref>``` tag must take one of the above forms, but it may not take both. 
+
+It is also currently possible to use straight text instead of the ```<cc-doc-ref>``` tag. This is strictly for cases where the referenced document does not exist in either NIAP or github. Naturally, you will not be able to reference such documents from within the referencing document, so you should try to avoid this. It is valid to do this, however, if the referenced document would otherwise appear more than once in the Conformance Claims section.
 
 ### Declaring the Conformance Claims section
 The Conformance Claims section should defined using the ```<section>``` element:
