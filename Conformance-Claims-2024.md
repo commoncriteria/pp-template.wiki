@@ -6,6 +6,8 @@ As of 16 December 2024, the ```<CClaimsInfo>``` tag must be used to for specifyi
 
 As of September 2026, all references to other Protection Profiles, Collaborative Protection Profiles, PP Modules, Functional Packages, Assurance Packages, and Evaluation Methods documents will be defined here. These relationships will no longer be defined in ```<include-pkg>```, ```<module>```, and ```<base-pp>``` tags. 
 
+The ```<include-pkg>``` and ```<module>``` tags have been deprecated and will cause validation errors. The syntax of the ```<base-pp>``` tag has been modified so that it takes only a _ref_ attribute. The value of the attribute should be the _id_ of the ```<cc-doc-ref>``` tag associated with that base PP in the Conformance Claims section.
+
 The ```cc-doc-ref``` tag replaces the above tags for defining references to external documents. This tag takes two general forms: If the referenced document has a github repo, then use the ```<git>``` subtag:
 
 ```
