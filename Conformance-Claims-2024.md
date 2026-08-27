@@ -96,54 +96,64 @@ This section lists the PP that the current document is conformant to, and the PP
 ```xml
 	<cc-pp-conf/>                                 
 	<cc-pp-config-with>
-	        <PP-cc-ref>Protection Profile for Mobile Device Management Version 4.0</PP-cc-ref>
-		<Mod-cc-ref>PP-Module for File Encryption, Version 1.0</Mod-cc-ref>
-		<Mod-cc-ref>PP-Module for File Encryption Enterprise Management, Version 1.0</Mod-cc-ref>
-		<Mod-cc-ref>PP-Module for VPN Clients, Version 2.2</Mod-cc-ref>
-		<Mod-cc-ref>PP-Module for VPN Clients, Version 2.3</Mod-cc-ref>
-		<Mod-cc-ref>PP-Module for VPN Clients, Version 2.4</Mod-cc-ref>
-		<Mod-cc-ref>PP-Module for Endpoint Detection and Response, Version 1.0</Mod-cc-ref>
-		<Mod-cc-ref>PP-Module for Host Agent, Version 1.0</Mod-cc-ref>
-		<Mod-cc-ref>PP-Module for Voice and Video over IP (VVoIP), Version 1.0</Mod-cc-ref>
-		<Mod-cc-ref>PP-Module for Email Clients, Version 1.0</Mod-cc-ref>
-		<Mod-cc-ref>PP-Module for Web Browsers, Version 1.0</Mod-cc-ref>
-		<Mod-cc-ref>PP-Module for Redaction Tools, Version 1.0</Mod-cc-ref>
+          <PP-cc-ref>
+	    <cc-doc-ref id="mobile-device">
+		<git>
+		  <url>https://github.com/commoncriteria/mobile-device</url>
+		  <branch>release-4.0</branch>
+		</git>
+		<url>https://www.niap-ccevs.org/protectionprofiles/468</url>			
+	    </cc-doc-ref>		
+          </PP-cc-ref>
+	  <Mod-cc-ref>
+            <cc-doc-ref id="PSD-AO">
+	      	<git>
+		  <url>https://github.com/commoncriteria/PSD-AO</url>
+		  <branch>main</branch>
+		</git>
+		<url>https://commoncriteria.github.io/PSD-AO/main/PSD-AO.html</url>			
+	    </cc-doc-ref>
+	  </Mod-cc-ref>
 	</cc-pp-config-with>
 
 ```
-The above would result in the following text being generated:
+The above would result in the following text being generated, where each line is a link to the NIAP website:
 ```
    This PP does not claim conformance to any Protection Profile.
 
    The following PPs and PP-Modules are allowed to be specified in a PP-Configuration with this PP.
-     - Protection Profile for Mobile Device Management Version 4.0
-     - PP-Module for File Encryption, Version 1.0
-     - PP-Module for File Encryption Enterprise Management, Version 1.0
-     - PP-Module for VPN Clients, Version 2.2
-     - PP-Module for VPN Clients, Version 2.3
-     - PP-Module for VPN Clients, Version 2.4
-     - PP-Module for Endpoint Detection and Response, Version 1.0
-     - PP-Module for Host Agent, Version 1.0
-     - PP-Module for Voice and Video over IP (VVoIP), Version 1.0
-     - PP-Module for Email Clients, Version 1.0
-     - PP-Module for Web Browsers, Version 1.0
-     - PP-Module for Redaction Tools, Version 1.0
+     - Protection Profile for Mobile Device Management, version 4.0
+     - PP-Module for Analog Audio Output Devices, version 2.0
 ```
 
 ### Package Claim
 This section lists the Functional and Assurance Packages that the document may conform to. Use the ```<FP-cc-ref>``` to refer to Functional Packages, and the ```<AP-cc-ref>``` to refer to Assurance Packages. The _conf_ attribute is used to specify that the type of Package conformance:  "conformant," "augmented," or "tailored." 
 ```xml
 	<cc-pkg-claim>
-		<FP-cc-ref conf="conformant">Functional Package for TLS Version 1.1</FP-cc-ref>
-		<FP-cc-ref conf="conformant">Functional Package for TLS Version 2.0</FP-cc-ref>
-		<FP-cc-ref conf="conformant">Functional Package for SSH Version 1.0</FP-cc-ref>
-	</cc-pkg-claim>
+  	  <FP-cc-ref conf="conformant">
+	    <cc-doc-ref id="tls">
+		<git>
+	  	  <url>https://github.com/commoncriteria/tls</url>
+		  <branch>release-2.1</branch>
+		</git>
+		<url>https://www.niap-ccevs.org/protectionprofiles/519</url>			
+	    </cc-doc-ref>		
+          </FP-cc-ref>
+	  <FP-cc-ref conf="conformant">
+            <cc-doc-ref id="X509">
+		<git>
+		  <url>https://github.com/commoncriteria/X509</url>
+		  <branch>release-1.0</branch>
+		</git>
+		<url>https://www.niap-ccevs.org/protectionprofiles/511</url>			
+	    </cc-doc-ref>
+          </FP-cc-ref>		
+    </cc-pkg-claim>
 ```
 This section automatically generates some boilerplate text as well.
 ```
-   - This PP is Functional Package for TLS Version 1.1 conformant.
    - This PP is Functional Package for TLS Version 2.0 conformant.
-   - This PP is Functional Package for SSH Version 1.0 conformant.
+   - This PP is Functional Package for X.509 Version 1.0 conformant.
    - This PP does not conform to any assurance packages.
 
    The functional packages to which the PP conforms may include SFRs that are not mandatory to claim for the sake of
@@ -154,7 +164,7 @@ This section automatically generates some boilerplate text as well.
 
 ### Evaluation Methods
 This is an optional section to be used if the requirement document uses a published Evaluation Methods document for some or 
-all of its evaluation activities. 
+all of its evaluation activities. This tag also supports ```<cc-doc-ref>```, but as there are no EM documents in NIAP or github, you should use straight text to claim these.
 ```
    <cc-eval-methods>
 	<EM-cc-ref>Name of document</EM-cc-ref>
