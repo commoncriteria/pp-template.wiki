@@ -1,3 +1,12 @@
+## 1 Sep 2026
+### Major Changes to Conformance Claims Section and External Document References
+All references to PPs, cPPs, PP-Modules, Functional Packages, Assurance Packages, and Evaluation Methods documents must be fully defined in the Conformance Claims section. All references to these documents from within a document are made through references to the _id_ attribute of the associated ```<cc-doc-ref>``` tag. The ```<include-pkg>``` and ```<modules>``` tags are deprecated. The ```<base-pp>``` tag now accepts only a _ref_ attribute to the definition of the base PP in the Conformance Claims section. The seldom-used ```<from-pkg>``` tag has been changed to ```<from-doc>```.
+
+For more details see, [Conformance Claims](https://github.com/commoncriteria/pp-template/wiki/Conformance-Claims-2024). 
+
+### _t_audit-impl-dep_ depredated
+The audit table for Implementation Dependent SFRs must referenced using the _t-audit-feat-based_ identifier. 
+
 ## 21 Aug 2026
 ### Add ```<PPTitle>``` tag to ```<PPReference>``` for PP-Modules
 This allows us to standardize the way documents are referenced from other documents. Soon all document references will be defined in the Conformance Claims section, and then merely referenced from other places. This change also broke validation for all the PP-Modules.
