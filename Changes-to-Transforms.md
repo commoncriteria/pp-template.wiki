@@ -5,7 +5,7 @@ All references to PPs, cPPs, PP-Modules, Functional Packages, Assurance Packages
 For more details see, [Conformance Claims](https://github.com/commoncriteria/pp-template/wiki/Conformance-Claims-2024). 
 
 ### _t_audit-impl-dep_ deprecated
-The audit table for Implementation Dependent SFRs must referenced using the _t-audit-feat-based_ identifier. 
+The audit table for Implementation Dependent SFRs must be referenced using the _t-audit-feat-based_ identifier. 
 
 ## 21 Aug 2026
 ### Add ```<PPTitle>``` tag to ```<PPReference>``` for PP-Modules
