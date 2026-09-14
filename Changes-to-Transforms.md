@@ -1,3 +1,8 @@
+## 14 Sep 2026
+### Added ```<testlist-intro>``` and ```<testlist-outro>``` tags
+These tags allow for introduction and conclusion text to be added to ```<testlist>``` elements. Previously, all loose text inside a testlist was 
+gathered up and displayed at the top of the list. This allows text to be specified to appear at the end of the testlist.
+
 ## 1 Sep 2026
 ### Major Changes to Conformance Claims Section and External Document References
 All references to PPs, cPPs, PP-Modules, Functional Packages, Assurance Packages, and Evaluation Methods documents must be fully defined in the Conformance Claims section. All references to these documents from within a document are made through references to the _id_ attribute of the associated ```<cc-doc-ref>``` tag. The ```<include-pkg>``` and ```<modules>``` tags are deprecated. The ```<base-pp>``` tag now accepts only a _ref_ attribute to the definition of the base PP in the Conformance Claims section. The seldom-used ```<from-pkg>``` tag has been changed to ```<from-doc>```.
