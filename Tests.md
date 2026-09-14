@@ -1,4 +1,4 @@
-3 June 2026
+Updated 14 Sep 2026
 
 ## The Current "Structure" for ```<Tests>```
 The ```<Tests>``` section describes tests that are intended to show that the TOE meets the associated SFR. This section has traditionally been structured fairly loosely in order to allow a wide variety of ways to describe testing. As a result, the quality of tests in NIAP protection profiles has been quite uneven. In the near future, we hope to have a more more structured format for the ```<Tests>``` section to try to force some rigor on test development, but for now the section looks something like this:
@@ -44,7 +44,7 @@ If there are several tests for the same SFR, the ```<testlist>``` element can be
 		</test>
 	</testlist>
 ```
-The ```<testlist>``` element can be be combined with free text.
+The ```<testlist>``` element can be be combined with free text, but all text outside the ```<test>``` tags is combined and displayed at the top.
 ```xml
 	<testlist>
                 Let me explain something about these tests. There's not a lot of detail here. And nothing about test evidence. Ugh!
@@ -57,6 +57,24 @@ The ```<testlist>``` element can be be combined with free text.
 			For each authentication mechanism rule, the evaluator shall ensure that the 
 			authentication mechanism behaves accordingly.
 		</test>
+                You might think this text would be displayed at the bottom, but it won't be.
+	</testlist>
+```
+
+So now there are ```<testlist-intro>``` and ```<testlist-outro>``` elements that do what you would expect.
+```xml
+	<testlist>
+                <testlist-intro>Let me explain something about these tests. There's not a lot of detail here. Ugh!</testlist-intro>
+		<test>
+			For each authentication mechanism selected in FIA_UAU.5.1, the evaluator shall
+			enable that mechanism and verify that it can be used to authenticate the user at 
+			the specified authentication factor interfaces.
+		</test>
+		<test>
+			For each authentication mechanism rule, the evaluator shall ensure that the 
+			authentication mechanism behaves accordingly.
+		</test>
+                <testlist-outro>This text will actually be displayed at the end of the testlist. Woo-hoo!</testlist-outro>
 	</testlist>
 ```
 
