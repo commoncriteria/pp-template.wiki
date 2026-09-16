@@ -1,7 +1,7 @@
 Welcome to the PP Developers Wiki.
 
 # News
-* [Changes to Transforms (updated 14 Sep 2026)](https://github.com/commoncriteria/pp-template/wiki/Changes-to-Transforms)
+* [Changes to Transforms (updated 15 Sep 2026)](https://github.com/commoncriteria/pp-template/wiki/Changes-to-Transforms)
 
 # XML Documents 
 * [Structure of a Protection Profile in XML](https://github.com/commoncriteria/pp-template/wiki/Structure-of-a-Protection-Profile)
