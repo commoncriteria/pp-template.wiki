@@ -1,3 +1,7 @@
+## 15 Sep 2026
+### Fixed bugs in testlist and tests, removed ```<applies-if>``` tag
+Removed extra colons and bugs in test numbering. Removed ```<applies-if>``` tag from tests because no one uses it. Use ```<depends>``` instead.
+
 ## 14 Sep 2026
 ### Added ```<testlist-intro>``` and ```<testlist-outro>``` tags
 These tags allow for introduction and conclusion text to be added to ```<testlist>``` elements. Previously, all loose text inside a testlist was 
