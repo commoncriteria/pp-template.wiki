@@ -4,8 +4,6 @@ Updated 14 February 2024
 * [PP Reference](https://github.com/commoncriteria/pp-template/wiki/PP-Reference)
 * [Revision History](https://github.com/commoncriteria/pp-template/wiki/Revision-History)
 * [TDs Applied (optional)](https://github.com/commoncriteria/pp-template/wiki/Technical-Decisions-Applied)
-* [Included Packages](https://github.com/commoncriteria/pp-template/wiki/Included-Packages)
-* [Modules Reference](https://github.com/commoncriteria/pp-template/wiki/Modules-Reference)
 * [PP Preferences](https://github.com/commoncriteria/pp-template/wiki/PP-Preferences)
 * [Introduction](https://github.com/commoncriteria/pp-template/wiki/Introduction-Section)
 * * [PP Overview](https://github.com/commoncriteria/pp-template/wiki/PP-Overview)
