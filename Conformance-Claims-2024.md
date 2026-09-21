@@ -32,7 +32,8 @@ If the document does not have a git repo, then use the attributes to fill out in
 				version="4.0"                            
 				short="NDcPP"                             
 				product="network device"     
-				plural="network devices">     
+				plural="network devices"
+                                doctype="cPP">     
 				<url>https://www.niap-ccevs.org/protectionprofiles/524</url>
 			</cc-doc-ref>
 		</PP-cc-ref>
