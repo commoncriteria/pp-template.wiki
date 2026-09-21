@@ -25,16 +25,18 @@ The ```cc-doc-ref``` tag replaces the above tags for defining references to exte
 If the document does not have a git repo, then use the attributes to fill out information about the document:
 
 ```
-    <AP-cc-ref conf="conformant" 
-       <cc-doc-ref id="FR"                           <!-- id attribute should be identical to the github repo directory for the document --> 
-	           name="Assurance Package for Flaw Remediation"      
-	           version="1.0"                            
-	           short="FR"                             
-		   product="Flaw Remediation"     
-		   plural="Flaw Remediations">     
-		<url>https://www.niap-ccevs.org/protectionprofiles/488</url>   <!-- path to doc on NIAP site -->
-	</cc-doc-ref>
-    </AP-cc-ref>
+      <cc-pp-config-with>
+		<PP-cc-ref>
+			<cc-doc-ref id="ndcpp" 
+				name="Network Device collaborative Protection Profile"      
+				version="4.0"                            
+				short="NDcPP"                             
+				product="network device"     
+				plural="network devices">     
+				<url>https://www.niap-ccevs.org/protectionprofiles/524</url>
+			</cc-doc-ref>
+		</PP-cc-ref>
+	  </cc-pp-config-with>
 ```
 
 Every ```<cc-doc-ref>``` tag must take one of the above forms, but it may not take both. 
