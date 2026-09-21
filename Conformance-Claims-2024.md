@@ -12,7 +12,7 @@ The ```cc-doc-ref``` tag replaces the above tags for defining references to exte
 
 ```
     <FP-cc-ref conf="conformant" 
-       <cc-doc-ref> 
+       <cc-doc-ref id="X509"> 
 		<git>
 		    <url>https://github.com/commoncriteria/X509</url>     <!-- path to github repo -->
 		    <branch>release-1.0</branch>                          <!-- github branch -->
