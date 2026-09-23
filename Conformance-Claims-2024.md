@@ -30,7 +30,7 @@ If the document does not have a git repo, then use the attributes to fill out in
 			<cc-doc-ref id="ndcpp" 
 				name="Network Device collaborative Protection Profile"      
 				version="4.0"                            
-				short="NDcPP"                             
+				short="ND"                             
 				product="network device"     
 				plural="network devices"
                                 doctype="cPP">     
