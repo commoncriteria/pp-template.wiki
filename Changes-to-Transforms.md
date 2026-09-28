@@ -1,3 +1,7 @@
+## 28 Sep 2026
+### Fixed display of references to external documents
+The standard format is something like: "Protection Profile for Widgets, version 2.0" as opposed to "Protection Profile for Widgets Version 2.0."
+
 ## 15 Sep 2026
 ### Fixed bugs in testlist and tests, removed ```<applies-if>``` tag
 Removed extra colons and bugs in test numbering. Removed ```<applies-if>``` tag from tests because no one uses it. Use ```<depends>``` instead.
