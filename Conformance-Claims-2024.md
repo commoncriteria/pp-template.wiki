@@ -4,11 +4,11 @@ The Conformance Claims section of most documents should be mostly boilerplate te
 
 As of 16 December 2024, the ```<CClaimsInfo>``` tag must be used to for specifying Conformance Claims and the ```<cclaims>``` tag is no longer supported.
 
-As of September 2026, all references to other Protection Profiles, Collaborative Protection Profiles, PP Modules, Functional Packages, Assurance Packages, and Evaluation Methods documents will be defined here. These relationships will no longer be defined in ```<include-pkg>```, ```<module>```, and ```<base-pp>``` tags. 
+As of September 2026, all references to other Protection Profiles, Collaborative Protection Profiles, PP Modules, Functional Packages, Assurance Packages, and Evaluation Methods documents must be defined here. These relationships will no longer be defined in ```<include-pkg>```, ```<module>```, and ```<base-pp>``` tags. 
 
-The ```<include-pkg>``` and ```<module>``` tags have been deprecated and will cause validation errors. The syntax of the ```<base-pp>``` tag has been modified so that it takes only a _ref_ attribute. The value of the attribute should be the _id_ of the ```<cc-doc-ref>``` tag associated with that base PP in the Conformance Claims section.
+The ```<include-pkg>``` and ```<module>``` tags have been deprecated and will cause validation errors. The syntax of the ```<base-pp>``` tag has been modified so that it takes only a _ref_ attribute. The value of the attribute should be the _id_ of the ```<cc-doc-ref>``` tag associated with the base PP as declared in the Conformance Claims section.
 
-The ```cc-doc-ref``` tag replaces the above tags for defining references to external documents. This tag takes two general forms: If the referenced document has a github repo, then use the ```<git>``` subtag:
+The ```cc-doc-ref``` tag replaces the above tags for defining references to external documents. This tag takes three general forms: If the referenced document has a github repo, then use the ```<git>``` subtag:
 
 ```
     <FP-cc-ref conf="conformant" 
@@ -17,7 +17,7 @@ The ```cc-doc-ref``` tag replaces the above tags for defining references to exte
 		    <url>https://github.com/commoncriteria/X509</url>     <!-- path to github repo -->
 		    <branch>release-1.0</branch>                          <!-- github branch -->
 		</git>
-		<url>https://www.niap-ccevs.org/protectionprofiles/511></url>   <!-- path to doc or doc folder on NIAP site -->
+		<url>https://www.niap-ccevs.org/protectionprofiles/511></url>   <!-- path to doc folder on NIAP site -->
 	</cc-doc-ref>
     </FP-cc-ref>
 ```
@@ -40,9 +40,19 @@ If the document does not have a git repo, then use the attributes to fill out in
 	  </cc-pp-config-with>
 ```
 
+Finally, for particularly lazy PP authors, or for documents that don't really exist, simple text is allowed, but then the document can not be referenced.
+
+```
+<cc-pp-config-with>
+		<PP-cc-ref>Protection Profile for Missing Things, version 3.6</PP-cc-ref>
+</cc-pp-config-with>
+```
+
 Every ```<cc-doc-ref>``` tag must take one of the above forms, but it may not take both. 
 
-It is also currently possible to use straight text instead of the ```<cc-doc-ref>``` tag. This is strictly for cases where the referenced document does not exist in either NIAP or github. Naturally, you will not be able to reference such documents from within the referencing document, so you should try to avoid this. It is valid to do this, however, if the referenced document would otherwise appear more than once in the Conformance Claims section.
+The _id_ attribute declared in the ```<cc-doc-ref>``` tag must be the name of the directory in the github repo where the XML docs can be reached. For example, _operatingsystem_, _mobile-device_, _mdm_, _mdm-agent_, _vpnclient_, _X509_, and _PSD-KI_.
+
+Valid values for the _doctype_ attribute are: _PP_, _cPP_, _FP_, _AP_, _PP-Module_, and _EM_. 
 
 ### Declaring the Conformance Claims section
 The Conformance Claims section should defined using the ```<section>``` element:
