@@ -1,4 +1,4 @@
-Updated 27 Aug 2026
+Updated 29 Sep 2026
 
 The Conformance Claims section of most documents should be mostly boilerplate text. There is a new XML construct that automatically generates a Conformance Claims section based on information provided by the PP Author in the ```<CClaimsInfo>``` element. This construct is mandatory for CC:2022 documents.
 
