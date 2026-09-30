@@ -6,6 +6,8 @@ There will be a new tag ```<eactivity>``` to replace the current ```<aactivity>`
 
 Also, EAs will located at the component level, rather than the current element level. They will be mandatory at the component level and optional at the element level. And also optional for management functions. They probably should be required for rows of "tabularized" SFRs.
 
+Where do testlists fit in below? Do we really need them?
+
 ```xml
      <eactivity id="ea-cp-fcs-cop-1-aescbc">
         <ea-objective><words></words></ea-objective>
@@ -21,7 +23,7 @@ Also, EAs will located at the component level, rather than the current element l
                  <ea-Tests>
                      <ea-Tests-objective>(optional)
                      <ea-test>
-                        <test-objective>(optional--but should be here or above)
+                        <ea-test-objective>(optional--but should be here or above)
                         <ea-input>(format and content of inputs)
                         <ea-tools>(tools needed)(optional)
                         <ea-competencies>(optional)
@@ -45,7 +47,7 @@ It's not clear whether they need a name, but if we give them an id, then at leas
 ```xml
       <eactivity id="ea-cp-componentId"> for EAs attached to components (e.g. <eactivity id="ea-cp-fcs-ckm-1-ak">)
       <eactivity id="ea-el-elementId"> for EAs attached to elements (e.g. <eactivity id="ea-el-fcs-ckm-1-ak-1">)
-      <eactivity id="ea-el-mfId"> for EAs attached to management functions (e.g. <eactivity id="ea-mf-radio-toggle">)
+      <eactivity id="ea-mf-mfId"> for EAs attached to management functions (e.g. <eactivity id="ea-mf-radio-toggle">)
 ```
 
 ## Objective
@@ -59,6 +61,7 @@ If the EA applies to SFRs or SARs in another document, the relationship should b
 ## Dependencies on other EAs
 If the success of the EA depends on another EA, then reference the other EA here. Not sure what to do with this other than to explicitly note it. I suppose this could be in another document.
 
+# Old Ideas for EA Reform
 
 ## TSS
 This section is mandatory. If it is empty, the framework outputs something like "There are no additional TSS evaluation activities for this component/element/management function."
@@ -71,7 +74,6 @@ This section is mandatory. If it is empty, the framework outputs "There are no a
 
 ## Tests
 This section is mandatory. If it is empty the framework outputs "There are no test activities for this component/element/management function."
-
 
 
 ### How Tests Should Be Structured
@@ -104,7 +106,6 @@ There are a few other elements that may appear within a test. They are all optio
 
 * ```<test-obj>```: Describe the objective of the test
 * ```<evidence>```: Describes the expected test evidence.
-* ```<applies-if>```: Another way of doing conditional requirements that no one has ever used.
 
 ## Proposed Structure for Tests
 This structure is intended to impose some rigor on the development of tests by forcing adherence to a strict schema.
