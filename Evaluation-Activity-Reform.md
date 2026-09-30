@@ -6,6 +6,8 @@ There will be a new tag ```<eactivity>``` to replace the current ```<aactivity>`
 
 Also, EAs will located at the component level, rather than the current element level. They will be mandatory at the component level and optional at the element level. And also optional for management functions. They probably should be required for rows of "tabularized" SFRs.
 
+Or should component-level tests be located at the component level and element-level tests be located at the element level? That might make more sense.
+
 Where do testlists fit in below? Do we really need them?
 
 ```xml
@@ -22,7 +24,7 @@ Where do testlists fit in below? Do we really need them?
                  <ea-Guidance>aka AGD. Guidance about this SFR that is already not required by a SAR or something.</ea-Guidance> 
                  <ea-Tests>
                      <ea-Tests-objective>(optional)
-                     <ea-test>
+                     <ea-test> / <ea-testlist>
                         <ea-test-objective>(optional--but should be here or above)
                         <ea-input>(format and content of inputs)
                         <ea-tools>(tools needed)(optional)
@@ -39,6 +41,25 @@ Where do testlists fit in below? Do we really need them?
         </choice>
       </eactivity>
 ```
+It might make more sense to group some of  the above into ```<ea-test-pre>``` and ```<ea-test-post>``` tags, so that they can be put at the beginning or and of ```<ea-test>``` or ```<ea-testlist>```, whichever makes the most sense for the particular situation.
+
+```
+     <ea-test-pre>
+         <ea-test-objective>(optional--but should be here or above)
+         <ea-input>(format and content of inputs)
+         <ea-tools>(tools needed)(optional)
+         <ea-competencies>(optional)
+         <ea-test-setup>(if necessary)
+      </ea-test-pre>
+
+      --- tests or steps or whatever ---
+
+      <ea-test=post>
+         <ea-criteria>(for pass-fail)
+         <ea-reporting>Content and Format of test evidence</ea-reporting>
+      </ea-test-post>
+```
+
 
 ## Identifier
 CC:2022 says, "Evaluation activities shall be uniquely identified within their source document."
